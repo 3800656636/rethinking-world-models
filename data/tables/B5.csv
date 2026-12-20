@@ -1,0 +1,6 @@
+Probe input,Mean,Median,P95
+LeWM current state,14.48,13.32,30.00
+State machine current state,13.71,12.84,28.82
+"State and action [W,U]",2.11,1.10,7.77
+Proposition content F,1.25,0.90,3.54
+Prediction feedback Δ W,1.50,1.14,3.92

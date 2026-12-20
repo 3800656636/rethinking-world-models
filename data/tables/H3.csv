@@ -1,0 +1,5 @@
+Environment,Action dim.,Steps per group,Grouped dim.,Input dim.,Parameters
+Push-T,2,3,6,17,"1,800,784"
+Two-Room,2,5,10,27,"1,802,772"
+Reacher,2,5,10,27,"1,802,772"
+Cube,5,5,25,42,"1,805,802"

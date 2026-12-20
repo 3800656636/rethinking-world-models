@@ -1,0 +1,6 @@
+Probe input,Mean,Median,P95
+LeWM world state,4.13,3.52,9.23
+State machine world state,0.18,0.13,0.48
+Random visual encoder,0.63,0.35,2.07
+Proposition content F,0.74,0.52,2.06
+Prediction feedback Δ W,2.09,1.63,5.52

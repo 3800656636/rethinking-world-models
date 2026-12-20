@@ -1,0 +1,17 @@
+Component,Setting
+World dimension,192
+Action dimension,192
+Context width,384
+Context length,3
+Transformer layers,4
+Attention heads,6
+Feedforward width,"1,536"
+Activation,GELU
+Dropout,0.1
+Proposition content dimension,192
+Memory groups,3
+Internal rounds,5
+Writer,1352→ 1544→ 192
+World generator,576→ 1024→ 192
+Compressor,576→ 184→ 576
+Gating network,768→ 198→ 6

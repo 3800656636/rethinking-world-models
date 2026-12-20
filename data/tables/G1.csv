@@ -1,0 +1,11 @@
+State machine,Autoregressive language model
+Initial conditions,Input text and initial context
+Reader,Attention and context processing
+Generator,Language model with shared parameters and a decoder
+Intermediate proposition,Generated token or intermediate text
+Proposition space,Visible context and associated state
+Comparator,Accept the token selected by the decoding rule
+Write operation,Append the new token to the context
+Compression and retention,Keep all tokens or apply the existing window update rule
+Recursion,Invoke the same language model repeatedly
+Stopping rule,End token or length limit

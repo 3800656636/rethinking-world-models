@@ -1,0 +1,15 @@
+Setting,Value
+Input image,224×224×3
+Spatial resolution,8×8
+Spatial positions N,64
+World dimension d_W,24
+Action dimension d_U,48
+Content dimension d_F,120
+Full proposition dimension d_P,192
+Memory groups G,3
+Memory dimension per position,576
+Time encoding dimension,8
+Internal depth K,5
+Rollout horizon H,5
+History frames,4
+Internal depth for masked prediction,2

@@ -1,0 +1,6 @@
+Module,Input,Hidden,Bottleneck,Output
+Action encoder (Push-T),17,192,64,48
+Observation writer,96,192,96,120
+Recursive writer,848,336,160,120
+Compressor,576,48,64,576
+Gating network,776,80,80,6

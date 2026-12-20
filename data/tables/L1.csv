@@ -1,0 +1,7 @@
+ID,Pred,Mask,Hinge,Imitate,Original,New R1,New final
+A0,Yes,Yes,Yes,Yes,99%,80%,84%
+C1,Yes,—,Yes,Yes,100%,82%,83%
+C2,Yes,Yes,—,Yes,100%,80%,85%
+C3,Yes,Yes,Yes,—,100%,82%,82%
+C4,Yes,Yes,—,—,100%,79%,82%
+C5,Yes,—,—,—,100%,80%,82%

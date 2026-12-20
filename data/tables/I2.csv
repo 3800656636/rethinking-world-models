@@ -1,0 +1,5 @@
+Environment,Original,New,Step limit,Success criterion
+Push-T,100,100,30,Position and angle thresholds met jointly
+Two-Room,100,100,50,Goal distance <16 px
+Reacher,50,100,50,Both joint errors <0.05
+Cube,50,100,50,3D goal distance ≤ 0.04 m

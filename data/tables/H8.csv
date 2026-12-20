@@ -1,0 +1,14 @@
+Hyperparameter,Value
+Trainable parameters,"10,791,360"
+Frozen parameters,"7,243,118"
+Training windows,"782,605"
+Transitions per window,6
+Physical steps per world step,5
+Batch size,64
+Updates per epoch,"12,229"
+Fine-tuning epochs,5
+Optimizer,AdamW
+Learning rate,5× 10^-5
+Weight decay,0.001
+Gradient norm clipping,1.0
+Objective,Next-state MSE

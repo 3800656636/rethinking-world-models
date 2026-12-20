@@ -1,0 +1,9 @@
+Setting,Push-T,Two-Room,Reacher,Cube
+Candidates per iteration,300,300,300,300
+Elites,30,30,30,30
+CEM iterations,30,30,30,30
+Physical steps per plan,15,25,25,25
+World steps per plan,5,5,5,5
+Candidates per plan,"9,000","9,000","9,000","9,000"
+Maximum planning rounds,2,2,2,2
+Interaction budget,30,50,50,50

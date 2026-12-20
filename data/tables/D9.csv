@@ -1,0 +1,3 @@
+Model,Updates that improve prediction,Spearman
+Full model,67.5%,0.157
+"A4, no comparator supervision",58.0%,0.001

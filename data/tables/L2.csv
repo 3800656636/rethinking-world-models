@@ -1,0 +1,6 @@
+Model,Epoch,Original,New R1,New final
+LeWM,Official,84%,35%,48%
+Prediction only,1,100%,80%,82%
+Full objective,1,99%,80%,84%
+Prediction only,2,100%,83%,84%
+Full objective,2,99%,87%,87%

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rethinking World Models: Turning Intermediate Results into Premises</title>
+<meta name="description" content="A visual world model that turns intermediate results into premises. Explore 700 control tasks and replay matched Cube trajectories from the paper.">
+<link rel="stylesheet" href="style.css"><script defer src="scores.js"></script><script defer src="site.js"></script>
+</head><body id="top">
+<header><nav><a class="brand" href="#top"><svg width="34" height="30" viewBox="0 0 34 30" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M8 20a9 9 0 0 1 0-15h17l-4-4m4 4-4 4M25 10a9 9 0 0 1 0 15H8l4 4m-4-4 4-4"/><circle cx="17" cy="15" r="3" fill="currentColor"/></svg> State Machine</a><div><a href="#replay">Rollouts</a><a href="#results">Results</a><a href="#method">Method</a><a href="#data">Data</a><a href="#cite">Cite</a></div></nav></header>
+<main>
+<section id="intro">
+<div class="tag">Visual world models &nbsp; / &nbsp; Preprint</div>
+<h1>Rethinking World Models:<em>Turning Intermediate Results into Premises</em></h1>
+<p class="author">Anonymous</p>
+<p class="lead">What if a world model could turn its own intermediate results into premises? Our state machine generates propositions, evaluates how they affect later predictions, and reuses them to reason about the next state of the world.</p>
+<div class="links"><a class="primary" href="paper.pdf">Read the paper ↗</a><a href="https://github.com/3800656636/rethinking-world-models/tree/main/research">GitHub code ↗</a><a href="source.zip" download>LaTeX source ↓</a><a href="data.zip" download>Experiment data ↓</a></div>
+</section>
+<section id="replay" class="dark">
+<div class="row"><div><div class="tag">01 &nbsp; / &nbsp; Cube &nbsp; · &nbsp; Generalization</div><h2>Same start. Same goal.</h2></div>
+<div class="row controls"><label>Case<select id="case"></select></label><label>State machine<select id="epoch"><option value="e1">E1 · 1 epoch</option><option value="e2">E2 · 2 epochs</option></select></label></div></div>
+<div class="frames">
+<figure><figcaption><b id="smname">SM E1</b><small id="smhit"></small></figcaption><img id="sm" alt="State machine executing actions in Cube" width="224" height="224"><p id="smd"></p></figure>
+<figure><figcaption><b>LeWM</b><small id="lehit"></small></figcaption><img id="le" alt="LeWM executing actions on the same Cube task" width="224" height="224"><p id="led"></p></figure>
+<figure><figcaption><b>Goal</b><small>Reference</small></figcaption><img id="goal" alt="Target observation" width="224" height="224"><p>Target radius &nbsp; 4 cm</p></figure>
+</div>
+<div id="timeline"><button id="play" type="button">▶ Play</button><input aria-label="Physical step" id="time" type="range" min="0" max="50" value="24"><output id="step" for="time"></output></div>
+<svg id="plot" role="img" aria-label="Cube distance to goal in centimeters over 50 steps, dotted threshold at 4 cm" viewBox="0 0 780 94"></svg>
+<p class="note">Distance from cube to target in centimeters. The first step within 4 cm counts as success, even if the cube moves away later. These are simulator renderings of recorded states after executed actions. <a id="trace" download>Trajectory JSON ↓</a></p>
+</section>
+<section id="results"><div class="tag">02 &nbsp; / &nbsp; Table 1</div><h2>Four environments, 700 tasks</h2>
+<p class="lead">With 1.8M parameters and one epoch of training, the state machine solves 82% of the 400 generalization tasks. LeWM solves 65.75%. The largest differences are on Cube (+41 points) and Two-Room (+36 points).</p>
+<div id="overview"></div>
+<p class="note">Generalization success · 100 tasks per environment · RTX 4090 D. The comparison uses observation history. See Appendix J for the effect of evaluation hardware on Push-T.</p>
+<h3>Compare individual tasks</h3>
+<div id="tasks" class="tabs"></div>
+<div class="row controls"><label>Evaluation set<select id="split"><option>Generalization</option><option>Original</option></select></label><label>Model A<select id="modela"></select></label><label>Model B<select id="modelb"></select></label></div>
+<div class="compare"><div><div id="summary"></div><div id="legend"></div></div><div><div id="grid"></div>
+<div id="detail" aria-live="polite"></div><div id="curves" hidden><svg viewBox="0 0 620 134" role="img" aria-label="Distance from cube to goal for this task"></svg><div id="curvelegend"></div><a href="data/cube/positions.csv" download>XYZ positions for 100 Cube tasks ↓</a></div></div></div>
+<p class="note" id="protocol"></p><div class="row"><a id="export" download>Download this comparison ↓</a><a href="data/cases.csv" download>All 5,150 results ↓</a></div>
+</section>
+<section id="method"><div class="tag">03 &nbsp; / &nbsp; Paper overview</div><h2>Turning intermediate results into premises</h2>
+<div class="two"><div><p>Each internal round produces a proposition and a candidate prediction. Both feed into the next round, while the observed world and action stay fixed. Only the last candidate advances the predicted world.</p><p>During training we compare the next prediction with and without a proposed update. This gives the machine a way to learn which information to retain, compress, and write without a human label for each intermediate result.</p></div><a href="figures/machine.png"><img src="figures/machine.png" alt="Reader, generator, comparator and proposition memory"></a></div>
+<details open><summary>How does the model use its propositions?</summary><p>On Push-T, the same frozen model solves 69 of 100 generalization tasks. Holding propositions fixed reduces this to 40. Exchanging them across samples reduces it to 9. Replaying identical actions also increases the endpoint prediction error under both interventions.</p><a href="figures/evolution.png"><img src="figures/evolution.png" alt="Evolution of propositions and decoded frames over internal rounds"></a><a href="data/tables/4.csv" download>Table 4 · Intervention results ↓</a></details>
+<details><summary>Can prediction alone train the state machine?</summary><p>On Two-Room the prediction-only model reaches 82% generalization success after one epoch. The full objective reaches 84% and the variant without the hinge term reaches 85%. On Push-T with frozen LeWM representations, fine-tuning uses next-state MSE alone.</p><a href="data/tables/L1.csv" download>Table L1 · Loss ablations ↓</a> &nbsp; <a href="data/loss_cases.csv" download>Individual outcomes ↓</a></details>
+<details><summary>What changes when the representations are shared?</summary><p>We freeze the official LeWM encoders and projection heads and fit only the state machine predictor. In this separate, parameter-matched Push-T comparison, generalization success peaks at 88% after three epochs of fine-tuning, against 76% for the paired LeWM baseline.</p><a href="figures/transfer.png"><img src="figures/transfer.png" alt="Open-loop prediction errors and closed-loop success over fine-tuning epochs"></a><a href="data/tables/2.csv" download>Table 2 · Shared representations ↓</a></details>
+</section>
+<section id="data"><div class="tag">04 &nbsp; / &nbsp; Research materials</div><h2>From paper to data</h2><p>The archive links each paper table to its CSV file. Table 1 also includes individual outcomes. All 100 new Cube tasks include 3D block positions. Five also include actions, full states and frames for both state machine checkpoints and LeWM.</p>
+<div class="links"><a class="primary" href="data.zip" download>Full data archive ↓</a><a href="data/README.md">Data guide ↗</a><a href="data/results.csv" download>Results CSV ↓</a></div>
+<label class="list">Browse paper tables<select id="tables"></select></label><div id="preview"></div><a id="gettable" download>Download selected table ↓</a>
+</section>
+<section id="cite"><div class="row"><h2>Citation</h2><button id="copy">Copy BibTeX</button></div><pre id="bib">@misc{anonymous2026rethinking,
+  title = {Rethinking World Models: Turning Intermediate Results into Premises},
+  author = {Anonymous},
+  year = {2026},
+  url = {https://github.com/3800656636/rethinking-world-models},
+  note = {Preprint}
+}</pre></section>
+</main><footer><span>Anonymous</span><a href="#top">Back to top ↑</a></footer>
+</body></html>

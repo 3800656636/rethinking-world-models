@@ -1,0 +1,6 @@
+Environment,Model,RTX 4090 D,RTX 5060 Laptop
+Push-T,LeWM,77%,71%
+Push-T,SM E1,69%,76%
+Push-T,SM E2,73%,75%
+Two-Room,LeWM,48%,50%
+Two-Room,SM E2,87%,88%

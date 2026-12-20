@@ -1,0 +1,5 @@
+Update,Next-step MSE,Full update wins
+Full update,0.2915,—
+Keep previous memory,0.3179,67.50%
+Compress with β=0,0.3173,65.75%
+Zero only F in the write term,0.3022,67.75%

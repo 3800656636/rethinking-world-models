@@ -1,0 +1,5151 @@
+task,split,case_id,model,first_hit_step,success
+Push-T,Original,1,Random,0,0
+Push-T,Original,2,Random,0,0
+Push-T,Original,3,Random,0,0
+Push-T,Original,4,Random,2,1
+Push-T,Original,5,Random,0,0
+Push-T,Original,6,Random,0,0
+Push-T,Original,7,Random,0,0
+Push-T,Original,8,Random,0,0
+Push-T,Original,9,Random,0,0
+Push-T,Original,10,Random,0,0
+Push-T,Original,11,Random,0,0
+Push-T,Original,12,Random,0,0
+Push-T,Original,13,Random,0,0
+Push-T,Original,14,Random,0,0
+Push-T,Original,15,Random,0,0
+Push-T,Original,16,Random,0,0
+Push-T,Original,17,Random,0,0
+Push-T,Original,18,Random,0,0
+Push-T,Original,19,Random,6,1
+Push-T,Original,20,Random,0,0
+Push-T,Original,21,Random,0,0
+Push-T,Original,22,Random,0,0
+Push-T,Original,23,Random,0,0
+Push-T,Original,24,Random,0,0
+Push-T,Original,25,Random,0,0
+Push-T,Original,26,Random,0,0
+Push-T,Original,27,Random,0,0
+Push-T,Original,28,Random,0,0
+Push-T,Original,29,Random,0,0
+Push-T,Original,30,Random,0,0
+Push-T,Original,31,Random,0,0
+Push-T,Original,32,Random,0,0
+Push-T,Original,33,Random,0,0
+Push-T,Original,34,Random,0,0
+Push-T,Original,35,Random,0,0
+Push-T,Original,36,Random,0,0
+Push-T,Original,37,Random,0,0
+Push-T,Original,38,Random,0,0
+Push-T,Original,39,Random,0,0
+Push-T,Original,40,Random,0,0
+Push-T,Original,41,Random,0,0
+Push-T,Original,42,Random,0,0
+Push-T,Original,43,Random,0,0
+Push-T,Original,44,Random,0,0
+Push-T,Original,45,Random,0,0
+Push-T,Original,46,Random,0,0
+Push-T,Original,47,Random,0,0
+Push-T,Original,48,Random,0,0
+Push-T,Original,49,Random,0,0
+Push-T,Original,50,Random,6,1
+Push-T,Original,51,Random,0,0
+Push-T,Original,52,Random,0,0
+Push-T,Original,53,Random,0,0
+Push-T,Original,54,Random,0,0
+Push-T,Original,55,Random,0,0
+Push-T,Original,56,Random,0,0
+Push-T,Original,57,Random,0,0
+Push-T,Original,58,Random,0,0
+Push-T,Original,59,Random,0,0
+Push-T,Original,60,Random,0,0
+Push-T,Original,61,Random,0,0
+Push-T,Original,62,Random,18,1
+Push-T,Original,63,Random,0,0
+Push-T,Original,64,Random,0,0
+Push-T,Original,65,Random,0,0
+Push-T,Original,66,Random,0,0
+Push-T,Original,67,Random,0,0
+Push-T,Original,68,Random,0,0
+Push-T,Original,69,Random,0,0
+Push-T,Original,70,Random,0,0
+Push-T,Original,71,Random,0,0
+Push-T,Original,72,Random,1,1
+Push-T,Original,73,Random,0,0
+Push-T,Original,74,Random,9,1
+Push-T,Original,75,Random,0,0
+Push-T,Original,76,Random,0,0
+Push-T,Original,77,Random,0,0
+Push-T,Original,78,Random,0,0
+Push-T,Original,79,Random,0,0
+Push-T,Original,80,Random,0,0
+Push-T,Original,81,Random,0,0
+Push-T,Original,82,Random,0,0
+Push-T,Original,83,Random,0,0
+Push-T,Original,84,Random,0,0
+Push-T,Original,85,Random,0,0
+Push-T,Original,86,Random,0,0
+Push-T,Original,87,Random,0,0
+Push-T,Original,88,Random,0,0
+Push-T,Original,89,Random,0,0
+Push-T,Original,90,Random,0,0
+Push-T,Original,91,Random,0,0
+Push-T,Original,92,Random,0,0
+Push-T,Original,93,Random,10,1
+Push-T,Original,94,Random,0,0
+Push-T,Original,95,Random,0,0
+Push-T,Original,96,Random,0,0
+Push-T,Original,97,Random,0,0
+Push-T,Original,98,Random,0,0
+Push-T,Original,99,Random,0,0
+Push-T,Original,100,Random,4,1
+Push-T,Original,1,GCBC,0,0
+Push-T,Original,2,GCBC,17,1
+Push-T,Original,3,GCBC,13,1
+Push-T,Original,4,GCBC,6,1
+Push-T,Original,5,GCBC,13,1
+Push-T,Original,6,GCBC,10,1
+Push-T,Original,7,GCBC,19,1
+Push-T,Original,8,GCBC,15,1
+Push-T,Original,9,GCBC,14,1
+Push-T,Original,10,GCBC,15,1
+Push-T,Original,11,GCBC,11,1
+Push-T,Original,12,GCBC,17,1
+Push-T,Original,13,GCBC,0,0
+Push-T,Original,14,GCBC,0,0
+Push-T,Original,15,GCBC,14,1
+Push-T,Original,16,GCBC,0,0
+Push-T,Original,17,GCBC,0,0
+Push-T,Original,18,GCBC,13,1
+Push-T,Original,19,GCBC,21,1
+Push-T,Original,20,GCBC,9,1
+Push-T,Original,21,GCBC,13,1
+Push-T,Original,22,GCBC,12,1
+Push-T,Original,23,GCBC,12,1
+Push-T,Original,24,GCBC,0,0
+Push-T,Original,25,GCBC,14,1
+Push-T,Original,26,GCBC,18,1
+Push-T,Original,27,GCBC,26,1
+Push-T,Original,28,GCBC,14,1
+Push-T,Original,29,GCBC,22,1
+Push-T,Original,30,GCBC,17,1
+Push-T,Original,31,GCBC,15,1
+Push-T,Original,32,GCBC,16,1
+Push-T,Original,33,GCBC,14,1
+Push-T,Original,34,GCBC,15,1
+Push-T,Original,35,GCBC,6,1
+Push-T,Original,36,GCBC,10,1
+Push-T,Original,37,GCBC,15,1
+Push-T,Original,38,GCBC,12,1
+Push-T,Original,39,GCBC,0,0
+Push-T,Original,40,GCBC,14,1
+Push-T,Original,41,GCBC,11,1
+Push-T,Original,42,GCBC,14,1
+Push-T,Original,43,GCBC,15,1
+Push-T,Original,44,GCBC,0,0
+Push-T,Original,45,GCBC,13,1
+Push-T,Original,46,GCBC,13,1
+Push-T,Original,47,GCBC,14,1
+Push-T,Original,48,GCBC,15,1
+Push-T,Original,49,GCBC,16,1
+Push-T,Original,50,GCBC,0,0
+Push-T,Original,51,GCBC,14,1
+Push-T,Original,52,GCBC,19,1
+Push-T,Original,53,GCBC,12,1
+Push-T,Original,54,GCBC,15,1
+Push-T,Original,55,GCBC,19,1
+Push-T,Original,56,GCBC,14,1
+Push-T,Original,57,GCBC,16,1
+Push-T,Original,58,GCBC,12,1
+Push-T,Original,59,GCBC,17,1
+Push-T,Original,60,GCBC,13,1
+Push-T,Original,61,GCBC,16,1
+Push-T,Original,62,GCBC,12,1
+Push-T,Original,63,GCBC,12,1
+Push-T,Original,64,GCBC,14,1
+Push-T,Original,65,GCBC,14,1
+Push-T,Original,66,GCBC,0,0
+Push-T,Original,67,GCBC,0,0
+Push-T,Original,68,GCBC,15,1
+Push-T,Original,69,GCBC,0,0
+Push-T,Original,70,GCBC,16,1
+Push-T,Original,71,GCBC,12,1
+Push-T,Original,72,GCBC,7,1
+Push-T,Original,73,GCBC,13,1
+Push-T,Original,74,GCBC,4,1
+Push-T,Original,75,GCBC,0,0
+Push-T,Original,76,GCBC,11,1
+Push-T,Original,77,GCBC,14,1
+Push-T,Original,78,GCBC,0,0
+Push-T,Original,79,GCBC,22,1
+Push-T,Original,80,GCBC,17,1
+Push-T,Original,81,GCBC,25,1
+Push-T,Original,82,GCBC,20,1
+Push-T,Original,83,GCBC,15,1
+Push-T,Original,84,GCBC,13,1
+Push-T,Original,85,GCBC,20,1
+Push-T,Original,86,GCBC,0,0
+Push-T,Original,87,GCBC,0,0
+Push-T,Original,88,GCBC,27,1
+Push-T,Original,89,GCBC,11,1
+Push-T,Original,90,GCBC,0,0
+Push-T,Original,91,GCBC,14,1
+Push-T,Original,92,GCBC,0,0
+Push-T,Original,93,GCBC,8,1
+Push-T,Original,94,GCBC,16,1
+Push-T,Original,95,GCBC,15,1
+Push-T,Original,96,GCBC,10,1
+Push-T,Original,97,GCBC,26,1
+Push-T,Original,98,GCBC,13,1
+Push-T,Original,99,GCBC,14,1
+Push-T,Original,100,GCBC,27,1
+Push-T,Original,1,GCIQL,0,0
+Push-T,Original,2,GCIQL,9,1
+Push-T,Original,3,GCIQL,10,1
+Push-T,Original,4,GCIQL,5,1
+Push-T,Original,5,GCIQL,13,1
+Push-T,Original,6,GCIQL,0,0
+Push-T,Original,7,GCIQL,9,1
+Push-T,Original,8,GCIQL,12,1
+Push-T,Original,9,GCIQL,10,1
+Push-T,Original,10,GCIQL,0,0
+Push-T,Original,11,GCIQL,9,1
+Push-T,Original,12,GCIQL,0,0
+Push-T,Original,13,GCIQL,17,1
+Push-T,Original,14,GCIQL,10,1
+Push-T,Original,15,GCIQL,0,0
+Push-T,Original,16,GCIQL,0,0
+Push-T,Original,17,GCIQL,0,0
+Push-T,Original,18,GCIQL,13,1
+Push-T,Original,19,GCIQL,11,1
+Push-T,Original,20,GCIQL,9,1
+Push-T,Original,21,GCIQL,17,1
+Push-T,Original,22,GCIQL,17,1
+Push-T,Original,23,GCIQL,9,1
+Push-T,Original,24,GCIQL,30,1
+Push-T,Original,25,GCIQL,17,1
+Push-T,Original,26,GCIQL,4,1
+Push-T,Original,27,GCIQL,19,1
+Push-T,Original,28,GCIQL,0,0
+Push-T,Original,29,GCIQL,0,0
+Push-T,Original,30,GCIQL,13,1
+Push-T,Original,31,GCIQL,0,0
+Push-T,Original,32,GCIQL,0,0
+Push-T,Original,33,GCIQL,12,1
+Push-T,Original,34,GCIQL,0,0
+Push-T,Original,35,GCIQL,0,0
+Push-T,Original,36,GCIQL,0,0
+Push-T,Original,37,GCIQL,0,0
+Push-T,Original,38,GCIQL,8,1
+Push-T,Original,39,GCIQL,10,1
+Push-T,Original,40,GCIQL,11,1
+Push-T,Original,41,GCIQL,11,1
+Push-T,Original,42,GCIQL,0,0
+Push-T,Original,43,GCIQL,0,0
+Push-T,Original,44,GCIQL,0,0
+Push-T,Original,45,GCIQL,0,0
+Push-T,Original,46,GCIQL,17,1
+Push-T,Original,47,GCIQL,9,1
+Push-T,Original,48,GCIQL,19,1
+Push-T,Original,49,GCIQL,0,0
+Push-T,Original,50,GCIQL,0,0
+Push-T,Original,51,GCIQL,0,0
+Push-T,Original,52,GCIQL,18,1
+Push-T,Original,53,GCIQL,11,1
+Push-T,Original,54,GCIQL,0,0
+Push-T,Original,55,GCIQL,0,0
+Push-T,Original,56,GCIQL,0,0
+Push-T,Original,57,GCIQL,13,1
+Push-T,Original,58,GCIQL,11,1
+Push-T,Original,59,GCIQL,14,1
+Push-T,Original,60,GCIQL,0,0
+Push-T,Original,61,GCIQL,19,1
+Push-T,Original,62,GCIQL,9,1
+Push-T,Original,63,GCIQL,13,1
+Push-T,Original,64,GCIQL,12,1
+Push-T,Original,65,GCIQL,15,1
+Push-T,Original,66,GCIQL,0,0
+Push-T,Original,67,GCIQL,0,0
+Push-T,Original,68,GCIQL,30,1
+Push-T,Original,69,GCIQL,0,0
+Push-T,Original,70,GCIQL,0,0
+Push-T,Original,71,GCIQL,7,1
+Push-T,Original,72,GCIQL,8,1
+Push-T,Original,73,GCIQL,0,0
+Push-T,Original,74,GCIQL,3,1
+Push-T,Original,75,GCIQL,0,0
+Push-T,Original,76,GCIQL,0,0
+Push-T,Original,77,GCIQL,11,1
+Push-T,Original,78,GCIQL,0,0
+Push-T,Original,79,GCIQL,12,1
+Push-T,Original,80,GCIQL,12,1
+Push-T,Original,81,GCIQL,17,1
+Push-T,Original,82,GCIQL,0,0
+Push-T,Original,83,GCIQL,13,1
+Push-T,Original,84,GCIQL,7,1
+Push-T,Original,85,GCIQL,11,1
+Push-T,Original,86,GCIQL,0,0
+Push-T,Original,87,GCIQL,11,1
+Push-T,Original,88,GCIQL,11,1
+Push-T,Original,89,GCIQL,11,1
+Push-T,Original,90,GCIQL,27,1
+Push-T,Original,91,GCIQL,8,1
+Push-T,Original,92,GCIQL,0,0
+Push-T,Original,93,GCIQL,25,1
+Push-T,Original,94,GCIQL,0,0
+Push-T,Original,95,GCIQL,0,0
+Push-T,Original,96,GCIQL,10,1
+Push-T,Original,97,GCIQL,0,0
+Push-T,Original,98,GCIQL,0,0
+Push-T,Original,99,GCIQL,15,1
+Push-T,Original,100,GCIQL,9,1
+Push-T,Original,1,GCIVL,0,0
+Push-T,Original,2,GCIVL,9,1
+Push-T,Original,3,GCIVL,5,1
+Push-T,Original,4,GCIVL,5,1
+Push-T,Original,5,GCIVL,11,1
+Push-T,Original,6,GCIVL,8,1
+Push-T,Original,7,GCIVL,0,0
+Push-T,Original,8,GCIVL,0,0
+Push-T,Original,9,GCIVL,0,0
+Push-T,Original,10,GCIVL,12,1
+Push-T,Original,11,GCIVL,9,1
+Push-T,Original,12,GCIVL,15,1
+Push-T,Original,13,GCIVL,14,1
+Push-T,Original,14,GCIVL,0,0
+Push-T,Original,15,GCIVL,0,0
+Push-T,Original,16,GCIVL,0,0
+Push-T,Original,17,GCIVL,0,0
+Push-T,Original,18,GCIVL,0,0
+Push-T,Original,19,GCIVL,10,1
+Push-T,Original,20,GCIVL,10,1
+Push-T,Original,21,GCIVL,13,1
+Push-T,Original,22,GCIVL,14,1
+Push-T,Original,23,GCIVL,11,1
+Push-T,Original,24,GCIVL,13,1
+Push-T,Original,25,GCIVL,14,1
+Push-T,Original,26,GCIVL,7,1
+Push-T,Original,27,GCIVL,19,1
+Push-T,Original,28,GCIVL,13,1
+Push-T,Original,29,GCIVL,0,0
+Push-T,Original,30,GCIVL,12,1
+Push-T,Original,31,GCIVL,0,0
+Push-T,Original,32,GCIVL,0,0
+Push-T,Original,33,GCIVL,12,1
+Push-T,Original,34,GCIVL,0,0
+Push-T,Original,35,GCIVL,5,1
+Push-T,Original,36,GCIVL,23,1
+Push-T,Original,37,GCIVL,11,1
+Push-T,Original,38,GCIVL,15,1
+Push-T,Original,39,GCIVL,14,1
+Push-T,Original,40,GCIVL,0,0
+Push-T,Original,41,GCIVL,12,1
+Push-T,Original,42,GCIVL,13,1
+Push-T,Original,43,GCIVL,13,1
+Push-T,Original,44,GCIVL,20,1
+Push-T,Original,45,GCIVL,0,0
+Push-T,Original,46,GCIVL,0,0
+Push-T,Original,47,GCIVL,9,1
+Push-T,Original,48,GCIVL,15,1
+Push-T,Original,49,GCIVL,16,1
+Push-T,Original,50,GCIVL,0,0
+Push-T,Original,51,GCIVL,12,1
+Push-T,Original,52,GCIVL,18,1
+Push-T,Original,53,GCIVL,13,1
+Push-T,Original,54,GCIVL,16,1
+Push-T,Original,55,GCIVL,0,0
+Push-T,Original,56,GCIVL,17,1
+Push-T,Original,57,GCIVL,15,1
+Push-T,Original,58,GCIVL,10,1
+Push-T,Original,59,GCIVL,13,1
+Push-T,Original,60,GCIVL,13,1
+Push-T,Original,61,GCIVL,14,1
+Push-T,Original,62,GCIVL,0,0
+Push-T,Original,63,GCIVL,11,1
+Push-T,Original,64,GCIVL,13,1
+Push-T,Original,65,GCIVL,14,1
+Push-T,Original,66,GCIVL,13,1
+Push-T,Original,67,GCIVL,0,0
+Push-T,Original,68,GCIVL,9,1
+Push-T,Original,69,GCIVL,0,0
+Push-T,Original,70,GCIVL,13,1
+Push-T,Original,71,GCIVL,9,1
+Push-T,Original,72,GCIVL,12,1
+Push-T,Original,73,GCIVL,15,1
+Push-T,Original,74,GCIVL,4,1
+Push-T,Original,75,GCIVL,15,1
+Push-T,Original,76,GCIVL,13,1
+Push-T,Original,77,GCIVL,13,1
+Push-T,Original,78,GCIVL,0,0
+Push-T,Original,79,GCIVL,14,1
+Push-T,Original,80,GCIVL,11,1
+Push-T,Original,81,GCIVL,12,1
+Push-T,Original,82,GCIVL,8,1
+Push-T,Original,83,GCIVL,12,1
+Push-T,Original,84,GCIVL,0,0
+Push-T,Original,85,GCIVL,14,1
+Push-T,Original,86,GCIVL,5,1
+Push-T,Original,87,GCIVL,7,1
+Push-T,Original,88,GCIVL,13,1
+Push-T,Original,89,GCIVL,10,1
+Push-T,Original,90,GCIVL,14,1
+Push-T,Original,91,GCIVL,0,0
+Push-T,Original,92,GCIVL,25,1
+Push-T,Original,93,GCIVL,8,1
+Push-T,Original,94,GCIVL,12,1
+Push-T,Original,95,GCIVL,0,0
+Push-T,Original,96,GCIVL,9,1
+Push-T,Original,97,GCIVL,0,0
+Push-T,Original,98,GCIVL,0,0
+Push-T,Original,99,GCIVL,14,1
+Push-T,Original,100,GCIVL,8,1
+Push-T,Original,1,PLDM,12,1
+Push-T,Original,2,PLDM,15,1
+Push-T,Original,3,PLDM,11,1
+Push-T,Original,4,PLDM,4,1
+Push-T,Original,5,PLDM,14,1
+Push-T,Original,6,PLDM,6,1
+Push-T,Original,7,PLDM,12,1
+Push-T,Original,8,PLDM,14,1
+Push-T,Original,9,PLDM,14,1
+Push-T,Original,10,PLDM,13,1
+Push-T,Original,11,PLDM,13,1
+Push-T,Original,12,PLDM,13,1
+Push-T,Original,13,PLDM,12,1
+Push-T,Original,14,PLDM,12,1
+Push-T,Original,15,PLDM,15,1
+Push-T,Original,16,PLDM,15,1
+Push-T,Original,17,PLDM,28,1
+Push-T,Original,18,PLDM,13,1
+Push-T,Original,19,PLDM,8,1
+Push-T,Original,20,PLDM,14,1
+Push-T,Original,21,PLDM,14,1
+Push-T,Original,22,PLDM,9,1
+Push-T,Original,23,PLDM,13,1
+Push-T,Original,24,PLDM,15,1
+Push-T,Original,25,PLDM,15,1
+Push-T,Original,26,PLDM,14,1
+Push-T,Original,27,PLDM,29,1
+Push-T,Original,28,PLDM,13,1
+Push-T,Original,29,PLDM,14,1
+Push-T,Original,30,PLDM,12,1
+Push-T,Original,31,PLDM,14,1
+Push-T,Original,32,PLDM,14,1
+Push-T,Original,33,PLDM,15,1
+Push-T,Original,34,PLDM,0,0
+Push-T,Original,35,PLDM,8,1
+Push-T,Original,36,PLDM,13,1
+Push-T,Original,37,PLDM,14,1
+Push-T,Original,38,PLDM,10,1
+Push-T,Original,39,PLDM,14,1
+Push-T,Original,40,PLDM,0,0
+Push-T,Original,41,PLDM,12,1
+Push-T,Original,42,PLDM,14,1
+Push-T,Original,43,PLDM,13,1
+Push-T,Original,44,PLDM,14,1
+Push-T,Original,45,PLDM,14,1
+Push-T,Original,46,PLDM,12,1
+Push-T,Original,47,PLDM,11,1
+Push-T,Original,48,PLDM,14,1
+Push-T,Original,49,PLDM,13,1
+Push-T,Original,50,PLDM,14,1
+Push-T,Original,51,PLDM,30,1
+Push-T,Original,52,PLDM,14,1
+Push-T,Original,53,PLDM,15,1
+Push-T,Original,54,PLDM,14,1
+Push-T,Original,55,PLDM,12,1
+Push-T,Original,56,PLDM,13,1
+Push-T,Original,57,PLDM,14,1
+Push-T,Original,58,PLDM,15,1
+Push-T,Original,59,PLDM,12,1
+Push-T,Original,60,PLDM,12,1
+Push-T,Original,61,PLDM,14,1
+Push-T,Original,62,PLDM,14,1
+Push-T,Original,63,PLDM,13,1
+Push-T,Original,64,PLDM,14,1
+Push-T,Original,65,PLDM,14,1
+Push-T,Original,66,PLDM,15,1
+Push-T,Original,67,PLDM,14,1
+Push-T,Original,68,PLDM,12,1
+Push-T,Original,69,PLDM,13,1
+Push-T,Original,70,PLDM,13,1
+Push-T,Original,71,PLDM,11,1
+Push-T,Original,72,PLDM,6,1
+Push-T,Original,73,PLDM,15,1
+Push-T,Original,74,PLDM,11,1
+Push-T,Original,75,PLDM,11,1
+Push-T,Original,76,PLDM,15,1
+Push-T,Original,77,PLDM,13,1
+Push-T,Original,78,PLDM,10,1
+Push-T,Original,79,PLDM,12,1
+Push-T,Original,80,PLDM,14,1
+Push-T,Original,81,PLDM,14,1
+Push-T,Original,82,PLDM,15,1
+Push-T,Original,83,PLDM,13,1
+Push-T,Original,84,PLDM,12,1
+Push-T,Original,85,PLDM,13,1
+Push-T,Original,86,PLDM,13,1
+Push-T,Original,87,PLDM,14,1
+Push-T,Original,88,PLDM,16,1
+Push-T,Original,89,PLDM,13,1
+Push-T,Original,90,PLDM,14,1
+Push-T,Original,91,PLDM,7,1
+Push-T,Original,92,PLDM,21,1
+Push-T,Original,93,PLDM,9,1
+Push-T,Original,94,PLDM,12,1
+Push-T,Original,95,PLDM,23,1
+Push-T,Original,96,PLDM,15,1
+Push-T,Original,97,PLDM,14,1
+Push-T,Original,98,PLDM,14,1
+Push-T,Original,99,PLDM,13,1
+Push-T,Original,100,PLDM,13,1
+Push-T,Original,1,LeWM,11,1
+Push-T,Original,2,LeWM,14,1
+Push-T,Original,3,LeWM,8,1
+Push-T,Original,4,LeWM,13,1
+Push-T,Original,5,LeWM,14,1
+Push-T,Original,6,LeWM,10,1
+Push-T,Original,7,LeWM,10,1
+Push-T,Original,8,LeWM,14,1
+Push-T,Original,9,LeWM,14,1
+Push-T,Original,10,LeWM,14,1
+Push-T,Original,11,LeWM,13,1
+Push-T,Original,12,LeWM,11,1
+Push-T,Original,13,LeWM,12,1
+Push-T,Original,14,LeWM,13,1
+Push-T,Original,15,LeWM,13,1
+Push-T,Original,16,LeWM,12,1
+Push-T,Original,17,LeWM,0,0
+Push-T,Original,18,LeWM,23,1
+Push-T,Original,19,LeWM,7,1
+Push-T,Original,20,LeWM,12,1
+Push-T,Original,21,LeWM,14,1
+Push-T,Original,22,LeWM,13,1
+Push-T,Original,23,LeWM,13,1
+Push-T,Original,24,LeWM,15,1
+Push-T,Original,25,LeWM,14,1
+Push-T,Original,26,LeWM,5,1
+Push-T,Original,27,LeWM,13,1
+Push-T,Original,28,LeWM,14,1
+Push-T,Original,29,LeWM,12,1
+Push-T,Original,30,LeWM,13,1
+Push-T,Original,31,LeWM,14,1
+Push-T,Original,32,LeWM,13,1
+Push-T,Original,33,LeWM,13,1
+Push-T,Original,34,LeWM,0,0
+Push-T,Original,35,LeWM,5,1
+Push-T,Original,36,LeWM,14,1
+Push-T,Original,37,LeWM,15,1
+Push-T,Original,38,LeWM,2,1
+Push-T,Original,39,LeWM,15,1
+Push-T,Original,40,LeWM,7,1
+Push-T,Original,41,LeWM,13,1
+Push-T,Original,42,LeWM,15,1
+Push-T,Original,43,LeWM,14,1
+Push-T,Original,44,LeWM,7,1
+Push-T,Original,45,LeWM,13,1
+Push-T,Original,46,LeWM,13,1
+Push-T,Original,47,LeWM,13,1
+Push-T,Original,48,LeWM,14,1
+Push-T,Original,49,LeWM,14,1
+Push-T,Original,50,LeWM,14,1
+Push-T,Original,51,LeWM,15,1
+Push-T,Original,52,LeWM,15,1
+Push-T,Original,53,LeWM,13,1
+Push-T,Original,54,LeWM,0,0
+Push-T,Original,55,LeWM,15,1
+Push-T,Original,56,LeWM,12,1
+Push-T,Original,57,LeWM,14,1
+Push-T,Original,58,LeWM,13,1
+Push-T,Original,59,LeWM,14,1
+Push-T,Original,60,LeWM,13,1
+Push-T,Original,61,LeWM,14,1
+Push-T,Original,62,LeWM,14,1
+Push-T,Original,63,LeWM,14,1
+Push-T,Original,64,LeWM,15,1
+Push-T,Original,65,LeWM,15,1
+Push-T,Original,66,LeWM,14,1
+Push-T,Original,67,LeWM,15,1
+Push-T,Original,68,LeWM,13,1
+Push-T,Original,69,LeWM,14,1
+Push-T,Original,70,LeWM,15,1
+Push-T,Original,71,LeWM,13,1
+Push-T,Original,72,LeWM,8,1
+Push-T,Original,73,LeWM,15,1
+Push-T,Original,74,LeWM,9,1
+Push-T,Original,75,LeWM,14,1
+Push-T,Original,76,LeWM,15,1
+Push-T,Original,77,LeWM,14,1
+Push-T,Original,78,LeWM,13,1
+Push-T,Original,79,LeWM,11,1
+Push-T,Original,80,LeWM,15,1
+Push-T,Original,81,LeWM,13,1
+Push-T,Original,82,LeWM,11,1
+Push-T,Original,83,LeWM,15,1
+Push-T,Original,84,LeWM,13,1
+Push-T,Original,85,LeWM,14,1
+Push-T,Original,86,LeWM,9,1
+Push-T,Original,87,LeWM,14,1
+Push-T,Original,88,LeWM,16,1
+Push-T,Original,89,LeWM,13,1
+Push-T,Original,90,LeWM,14,1
+Push-T,Original,91,LeWM,14,1
+Push-T,Original,92,LeWM,15,1
+Push-T,Original,93,LeWM,10,1
+Push-T,Original,94,LeWM,14,1
+Push-T,Original,95,LeWM,0,0
+Push-T,Original,96,LeWM,15,1
+Push-T,Original,97,LeWM,14,1
+Push-T,Original,98,LeWM,15,1
+Push-T,Original,99,LeWM,14,1
+Push-T,Original,100,LeWM,13,1
+Push-T,Original,1,SM E1,14,1
+Push-T,Original,2,SM E1,12,1
+Push-T,Original,3,SM E1,10,1
+Push-T,Original,4,SM E1,5,1
+Push-T,Original,5,SM E1,0,0
+Push-T,Original,6,SM E1,6,1
+Push-T,Original,7,SM E1,22,1
+Push-T,Original,8,SM E1,14,1
+Push-T,Original,9,SM E1,14,1
+Push-T,Original,10,SM E1,12,1
+Push-T,Original,11,SM E1,15,1
+Push-T,Original,12,SM E1,14,1
+Push-T,Original,13,SM E1,15,1
+Push-T,Original,14,SM E1,8,1
+Push-T,Original,15,SM E1,0,0
+Push-T,Original,16,SM E1,15,1
+Push-T,Original,17,SM E1,0,0
+Push-T,Original,18,SM E1,0,0
+Push-T,Original,19,SM E1,10,1
+Push-T,Original,20,SM E1,14,1
+Push-T,Original,21,SM E1,11,1
+Push-T,Original,22,SM E1,11,1
+Push-T,Original,23,SM E1,14,1
+Push-T,Original,24,SM E1,13,1
+Push-T,Original,25,SM E1,0,0
+Push-T,Original,26,SM E1,13,1
+Push-T,Original,27,SM E1,14,1
+Push-T,Original,28,SM E1,14,1
+Push-T,Original,29,SM E1,13,1
+Push-T,Original,30,SM E1,13,1
+Push-T,Original,31,SM E1,12,1
+Push-T,Original,32,SM E1,14,1
+Push-T,Original,33,SM E1,13,1
+Push-T,Original,34,SM E1,0,0
+Push-T,Original,35,SM E1,9,1
+Push-T,Original,36,SM E1,0,0
+Push-T,Original,37,SM E1,12,1
+Push-T,Original,38,SM E1,2,1
+Push-T,Original,39,SM E1,13,1
+Push-T,Original,40,SM E1,13,1
+Push-T,Original,41,SM E1,13,1
+Push-T,Original,42,SM E1,14,1
+Push-T,Original,43,SM E1,12,1
+Push-T,Original,44,SM E1,9,1
+Push-T,Original,45,SM E1,30,1
+Push-T,Original,46,SM E1,0,0
+Push-T,Original,47,SM E1,13,1
+Push-T,Original,48,SM E1,13,1
+Push-T,Original,49,SM E1,28,1
+Push-T,Original,50,SM E1,13,1
+Push-T,Original,51,SM E1,16,1
+Push-T,Original,52,SM E1,0,0
+Push-T,Original,53,SM E1,14,1
+Push-T,Original,54,SM E1,0,0
+Push-T,Original,55,SM E1,15,1
+Push-T,Original,56,SM E1,13,1
+Push-T,Original,57,SM E1,0,0
+Push-T,Original,58,SM E1,12,1
+Push-T,Original,59,SM E1,0,0
+Push-T,Original,60,SM E1,12,1
+Push-T,Original,61,SM E1,12,1
+Push-T,Original,62,SM E1,10,1
+Push-T,Original,63,SM E1,13,1
+Push-T,Original,64,SM E1,15,1
+Push-T,Original,65,SM E1,14,1
+Push-T,Original,66,SM E1,12,1
+Push-T,Original,67,SM E1,15,1
+Push-T,Original,68,SM E1,13,1
+Push-T,Original,69,SM E1,16,1
+Push-T,Original,70,SM E1,27,1
+Push-T,Original,71,SM E1,13,1
+Push-T,Original,72,SM E1,14,1
+Push-T,Original,73,SM E1,0,0
+Push-T,Original,74,SM E1,8,1
+Push-T,Original,75,SM E1,15,1
+Push-T,Original,76,SM E1,10,1
+Push-T,Original,77,SM E1,12,1
+Push-T,Original,78,SM E1,13,1
+Push-T,Original,79,SM E1,11,1
+Push-T,Original,80,SM E1,12,1
+Push-T,Original,81,SM E1,13,1
+Push-T,Original,82,SM E1,11,1
+Push-T,Original,83,SM E1,13,1
+Push-T,Original,84,SM E1,13,1
+Push-T,Original,85,SM E1,13,1
+Push-T,Original,86,SM E1,3,1
+Push-T,Original,87,SM E1,13,1
+Push-T,Original,88,SM E1,0,0
+Push-T,Original,89,SM E1,11,1
+Push-T,Original,90,SM E1,14,1
+Push-T,Original,91,SM E1,13,1
+Push-T,Original,92,SM E1,23,1
+Push-T,Original,93,SM E1,15,1
+Push-T,Original,94,SM E1,12,1
+Push-T,Original,95,SM E1,14,1
+Push-T,Original,96,SM E1,13,1
+Push-T,Original,97,SM E1,29,1
+Push-T,Original,98,SM E1,14,1
+Push-T,Original,99,SM E1,13,1
+Push-T,Original,100,SM E1,7,1
+Push-T,Original,1,SM E2,14,1
+Push-T,Original,2,SM E2,12,1
+Push-T,Original,3,SM E2,11,1
+Push-T,Original,4,SM E2,4,1
+Push-T,Original,5,SM E2,0,0
+Push-T,Original,6,SM E2,7,1
+Push-T,Original,7,SM E2,15,1
+Push-T,Original,8,SM E2,14,1
+Push-T,Original,9,SM E2,14,1
+Push-T,Original,10,SM E2,11,1
+Push-T,Original,11,SM E2,15,1
+Push-T,Original,12,SM E2,14,1
+Push-T,Original,13,SM E2,11,1
+Push-T,Original,14,SM E2,10,1
+Push-T,Original,15,SM E2,0,0
+Push-T,Original,16,SM E2,15,1
+Push-T,Original,17,SM E2,0,0
+Push-T,Original,18,SM E2,0,0
+Push-T,Original,19,SM E2,10,1
+Push-T,Original,20,SM E2,14,1
+Push-T,Original,21,SM E2,11,1
+Push-T,Original,22,SM E2,12,1
+Push-T,Original,23,SM E2,14,1
+Push-T,Original,24,SM E2,13,1
+Push-T,Original,25,SM E2,0,0
+Push-T,Original,26,SM E2,7,1
+Push-T,Original,27,SM E2,10,1
+Push-T,Original,28,SM E2,14,1
+Push-T,Original,29,SM E2,14,1
+Push-T,Original,30,SM E2,12,1
+Push-T,Original,31,SM E2,10,1
+Push-T,Original,32,SM E2,13,1
+Push-T,Original,33,SM E2,13,1
+Push-T,Original,34,SM E2,0,0
+Push-T,Original,35,SM E2,10,1
+Push-T,Original,36,SM E2,27,1
+Push-T,Original,37,SM E2,12,1
+Push-T,Original,38,SM E2,2,1
+Push-T,Original,39,SM E2,13,1
+Push-T,Original,40,SM E2,14,1
+Push-T,Original,41,SM E2,12,1
+Push-T,Original,42,SM E2,14,1
+Push-T,Original,43,SM E2,12,1
+Push-T,Original,44,SM E2,9,1
+Push-T,Original,45,SM E2,13,1
+Push-T,Original,46,SM E2,0,0
+Push-T,Original,47,SM E2,13,1
+Push-T,Original,48,SM E2,12,1
+Push-T,Original,49,SM E2,13,1
+Push-T,Original,50,SM E2,13,1
+Push-T,Original,51,SM E2,16,1
+Push-T,Original,52,SM E2,0,0
+Push-T,Original,53,SM E2,11,1
+Push-T,Original,54,SM E2,0,0
+Push-T,Original,55,SM E2,14,1
+Push-T,Original,56,SM E2,13,1
+Push-T,Original,57,SM E2,0,0
+Push-T,Original,58,SM E2,12,1
+Push-T,Original,59,SM E2,29,1
+Push-T,Original,60,SM E2,13,1
+Push-T,Original,61,SM E2,12,1
+Push-T,Original,62,SM E2,9,1
+Push-T,Original,63,SM E2,13,1
+Push-T,Original,64,SM E2,15,1
+Push-T,Original,65,SM E2,14,1
+Push-T,Original,66,SM E2,12,1
+Push-T,Original,67,SM E2,15,1
+Push-T,Original,68,SM E2,14,1
+Push-T,Original,69,SM E2,9,1
+Push-T,Original,70,SM E2,15,1
+Push-T,Original,71,SM E2,13,1
+Push-T,Original,72,SM E2,0,0
+Push-T,Original,73,SM E2,0,0
+Push-T,Original,74,SM E2,9,1
+Push-T,Original,75,SM E2,15,1
+Push-T,Original,76,SM E2,11,1
+Push-T,Original,77,SM E2,13,1
+Push-T,Original,78,SM E2,12,1
+Push-T,Original,79,SM E2,11,1
+Push-T,Original,80,SM E2,12,1
+Push-T,Original,81,SM E2,13,1
+Push-T,Original,82,SM E2,11,1
+Push-T,Original,83,SM E2,13,1
+Push-T,Original,84,SM E2,12,1
+Push-T,Original,85,SM E2,12,1
+Push-T,Original,86,SM E2,3,1
+Push-T,Original,87,SM E2,12,1
+Push-T,Original,88,SM E2,0,0
+Push-T,Original,89,SM E2,11,1
+Push-T,Original,90,SM E2,14,1
+Push-T,Original,91,SM E2,12,1
+Push-T,Original,92,SM E2,8,1
+Push-T,Original,93,SM E2,15,1
+Push-T,Original,94,SM E2,13,1
+Push-T,Original,95,SM E2,14,1
+Push-T,Original,96,SM E2,13,1
+Push-T,Original,97,SM E2,28,1
+Push-T,Original,98,SM E2,13,1
+Push-T,Original,99,SM E2,13,1
+Push-T,Original,100,SM E2,9,1
+Two-Room,Original,1,Random,0,0
+Two-Room,Original,2,Random,0,0
+Two-Room,Original,3,Random,1,1
+Two-Room,Original,4,Random,0,0
+Two-Room,Original,5,Random,6,1
+Two-Room,Original,6,Random,0,0
+Two-Room,Original,7,Random,0,0
+Two-Room,Original,8,Random,0,0
+Two-Room,Original,9,Random,0,0
+Two-Room,Original,10,Random,0,0
+Two-Room,Original,11,Random,0,0
+Two-Room,Original,12,Random,0,0
+Two-Room,Original,13,Random,36,1
+Two-Room,Original,14,Random,29,1
+Two-Room,Original,15,Random,0,0
+Two-Room,Original,16,Random,0,0
+Two-Room,Original,17,Random,0,0
+Two-Room,Original,18,Random,0,0
+Two-Room,Original,19,Random,0,0
+Two-Room,Original,20,Random,0,0
+Two-Room,Original,21,Random,0,0
+Two-Room,Original,22,Random,0,0
+Two-Room,Original,23,Random,0,0
+Two-Room,Original,24,Random,0,0
+Two-Room,Original,25,Random,0,0
+Two-Room,Original,26,Random,1,1
+Two-Room,Original,27,Random,0,0
+Two-Room,Original,28,Random,0,0
+Two-Room,Original,29,Random,0,0
+Two-Room,Original,30,Random,0,0
+Two-Room,Original,31,Random,0,0
+Two-Room,Original,32,Random,0,0
+Two-Room,Original,33,Random,4,1
+Two-Room,Original,34,Random,0,0
+Two-Room,Original,35,Random,9,1
+Two-Room,Original,36,Random,0,0
+Two-Room,Original,37,Random,0,0
+Two-Room,Original,38,Random,20,1
+Two-Room,Original,39,Random,0,0
+Two-Room,Original,40,Random,0,0
+Two-Room,Original,41,Random,0,0
+Two-Room,Original,42,Random,0,0
+Two-Room,Original,43,Random,1,1
+Two-Room,Original,44,Random,0,0
+Two-Room,Original,45,Random,0,0
+Two-Room,Original,46,Random,0,0
+Two-Room,Original,47,Random,0,0
+Two-Room,Original,48,Random,33,1
+Two-Room,Original,49,Random,0,0
+Two-Room,Original,50,Random,0,0
+Two-Room,Original,51,Random,0,0
+Two-Room,Original,52,Random,0,0
+Two-Room,Original,53,Random,0,0
+Two-Room,Original,54,Random,0,0
+Two-Room,Original,55,Random,0,0
+Two-Room,Original,56,Random,0,0
+Two-Room,Original,57,Random,0,0
+Two-Room,Original,58,Random,0,0
+Two-Room,Original,59,Random,0,0
+Two-Room,Original,60,Random,0,0
+Two-Room,Original,61,Random,0,0
+Two-Room,Original,62,Random,0,0
+Two-Room,Original,63,Random,0,0
+Two-Room,Original,64,Random,0,0
+Two-Room,Original,65,Random,10,1
+Two-Room,Original,66,Random,0,0
+Two-Room,Original,67,Random,0,0
+Two-Room,Original,68,Random,0,0
+Two-Room,Original,69,Random,0,0
+Two-Room,Original,70,Random,0,0
+Two-Room,Original,71,Random,0,0
+Two-Room,Original,72,Random,0,0
+Two-Room,Original,73,Random,0,0
+Two-Room,Original,74,Random,0,0
+Two-Room,Original,75,Random,0,0
+Two-Room,Original,76,Random,0,0
+Two-Room,Original,77,Random,3,1
+Two-Room,Original,78,Random,0,0
+Two-Room,Original,79,Random,0,0
+Two-Room,Original,80,Random,0,0
+Two-Room,Original,81,Random,0,0
+Two-Room,Original,82,Random,0,0
+Two-Room,Original,83,Random,1,1
+Two-Room,Original,84,Random,0,0
+Two-Room,Original,85,Random,0,0
+Two-Room,Original,86,Random,0,0
+Two-Room,Original,87,Random,0,0
+Two-Room,Original,88,Random,27,1
+Two-Room,Original,89,Random,0,0
+Two-Room,Original,90,Random,0,0
+Two-Room,Original,91,Random,1,1
+Two-Room,Original,92,Random,20,1
+Two-Room,Original,93,Random,0,0
+Two-Room,Original,94,Random,0,0
+Two-Room,Original,95,Random,0,0
+Two-Room,Original,96,Random,1,1
+Two-Room,Original,97,Random,0,0
+Two-Room,Original,98,Random,0,0
+Two-Room,Original,99,Random,1,1
+Two-Room,Original,100,Random,0,0
+Two-Room,Original,1,GCBC,11,1
+Two-Room,Original,2,GCBC,21,1
+Two-Room,Original,3,GCBC,1,1
+Two-Room,Original,4,GCBC,19,1
+Two-Room,Original,5,GCBC,1,1
+Two-Room,Original,6,GCBC,28,1
+Two-Room,Original,7,GCBC,8,1
+Two-Room,Original,8,GCBC,18,1
+Two-Room,Original,9,GCBC,26,1
+Two-Room,Original,10,GCBC,6,1
+Two-Room,Original,11,GCBC,11,1
+Two-Room,Original,12,GCBC,7,1
+Two-Room,Original,13,GCBC,5,1
+Two-Room,Original,14,GCBC,8,1
+Two-Room,Original,15,GCBC,19,1
+Two-Room,Original,16,GCBC,9,1
+Two-Room,Original,17,GCBC,7,1
+Two-Room,Original,18,GCBC,21,1
+Two-Room,Original,19,GCBC,9,1
+Two-Room,Original,20,GCBC,10,1
+Two-Room,Original,21,GCBC,14,1
+Two-Room,Original,22,GCBC,2,1
+Two-Room,Original,23,GCBC,19,1
+Two-Room,Original,24,GCBC,6,1
+Two-Room,Original,25,GCBC,10,1
+Two-Room,Original,26,GCBC,1,1
+Two-Room,Original,27,GCBC,3,1
+Two-Room,Original,28,GCBC,10,1
+Two-Room,Original,29,GCBC,20,1
+Two-Room,Original,30,GCBC,14,1
+Two-Room,Original,31,GCBC,14,1
+Two-Room,Original,32,GCBC,26,1
+Two-Room,Original,33,GCBC,1,1
+Two-Room,Original,34,GCBC,10,1
+Two-Room,Original,35,GCBC,5,1
+Two-Room,Original,36,GCBC,16,1
+Two-Room,Original,37,GCBC,8,1
+Two-Room,Original,38,GCBC,5,1
+Two-Room,Original,39,GCBC,19,1
+Two-Room,Original,40,GCBC,23,1
+Two-Room,Original,41,GCBC,15,1
+Two-Room,Original,42,GCBC,16,1
+Two-Room,Original,43,GCBC,1,1
+Two-Room,Original,44,GCBC,10,1
+Two-Room,Original,45,GCBC,8,1
+Two-Room,Original,46,GCBC,25,1
+Two-Room,Original,47,GCBC,4,1
+Two-Room,Original,48,GCBC,8,1
+Two-Room,Original,49,GCBC,16,1
+Two-Room,Original,50,GCBC,2,1
+Two-Room,Original,51,GCBC,1,1
+Two-Room,Original,52,GCBC,19,1
+Two-Room,Original,53,GCBC,21,1
+Two-Room,Original,54,GCBC,9,1
+Two-Room,Original,55,GCBC,5,1
+Two-Room,Original,56,GCBC,13,1
+Two-Room,Original,57,GCBC,19,1
+Two-Room,Original,58,GCBC,26,1
+Two-Room,Original,59,GCBC,21,1
+Two-Room,Original,60,GCBC,15,1
+Two-Room,Original,61,GCBC,12,1
+Two-Room,Original,62,GCBC,10,1
+Two-Room,Original,63,GCBC,20,1
+Two-Room,Original,64,GCBC,18,1
+Two-Room,Original,65,GCBC,7,1
+Two-Room,Original,66,GCBC,11,1
+Two-Room,Original,67,GCBC,34,1
+Two-Room,Original,68,GCBC,15,1
+Two-Room,Original,69,GCBC,20,1
+Two-Room,Original,70,GCBC,11,1
+Two-Room,Original,71,GCBC,13,1
+Two-Room,Original,72,GCBC,19,1
+Two-Room,Original,73,GCBC,13,1
+Two-Room,Original,74,GCBC,19,1
+Two-Room,Original,75,GCBC,15,1
+Two-Room,Original,76,GCBC,6,1
+Two-Room,Original,77,GCBC,1,1
+Two-Room,Original,78,GCBC,9,1
+Two-Room,Original,79,GCBC,8,1
+Two-Room,Original,80,GCBC,6,1
+Two-Room,Original,81,GCBC,12,1
+Two-Room,Original,82,GCBC,24,1
+Two-Room,Original,83,GCBC,1,1
+Two-Room,Original,84,GCBC,18,1
+Two-Room,Original,85,GCBC,14,1
+Two-Room,Original,86,GCBC,16,1
+Two-Room,Original,87,GCBC,24,1
+Two-Room,Original,88,GCBC,10,1
+Two-Room,Original,89,GCBC,14,1
+Two-Room,Original,90,GCBC,8,1
+Two-Room,Original,91,GCBC,1,1
+Two-Room,Original,92,GCBC,7,1
+Two-Room,Original,93,GCBC,27,1
+Two-Room,Original,94,GCBC,13,1
+Two-Room,Original,95,GCBC,13,1
+Two-Room,Original,96,GCBC,1,1
+Two-Room,Original,97,GCBC,8,1
+Two-Room,Original,98,GCBC,22,1
+Two-Room,Original,99,GCBC,1,1
+Two-Room,Original,100,GCBC,11,1
+Two-Room,Original,1,GCIQL,5,1
+Two-Room,Original,2,GCIQL,11,1
+Two-Room,Original,3,GCIQL,1,1
+Two-Room,Original,4,GCIQL,9,1
+Two-Room,Original,5,GCIQL,1,1
+Two-Room,Original,6,GCIQL,11,1
+Two-Room,Original,7,GCIQL,4,1
+Two-Room,Original,8,GCIQL,7,1
+Two-Room,Original,9,GCIQL,9,1
+Two-Room,Original,10,GCIQL,3,1
+Two-Room,Original,11,GCIQL,5,1
+Two-Room,Original,12,GCIQL,3,1
+Two-Room,Original,13,GCIQL,3,1
+Two-Room,Original,14,GCIQL,4,1
+Two-Room,Original,15,GCIQL,12,1
+Two-Room,Original,16,GCIQL,5,1
+Two-Room,Original,17,GCIQL,4,1
+Two-Room,Original,18,GCIQL,9,1
+Two-Room,Original,19,GCIQL,4,1
+Two-Room,Original,20,GCIQL,5,1
+Two-Room,Original,21,GCIQL,7,1
+Two-Room,Original,22,GCIQL,2,1
+Two-Room,Original,23,GCIQL,9,1
+Two-Room,Original,24,GCIQL,3,1
+Two-Room,Original,25,GCIQL,4,1
+Two-Room,Original,26,GCIQL,1,1
+Two-Room,Original,27,GCIQL,2,1
+Two-Room,Original,28,GCIQL,4,1
+Two-Room,Original,29,GCIQL,8,1
+Two-Room,Original,30,GCIQL,7,1
+Two-Room,Original,31,GCIQL,8,1
+Two-Room,Original,32,GCIQL,10,1
+Two-Room,Original,33,GCIQL,1,1
+Two-Room,Original,34,GCIQL,5,1
+Two-Room,Original,35,GCIQL,2,1
+Two-Room,Original,36,GCIQL,7,1
+Two-Room,Original,37,GCIQL,3,1
+Two-Room,Original,38,GCIQL,3,1
+Two-Room,Original,39,GCIQL,8,1
+Two-Room,Original,40,GCIQL,11,1
+Two-Room,Original,41,GCIQL,6,1
+Two-Room,Original,42,GCIQL,7,1
+Two-Room,Original,43,GCIQL,1,1
+Two-Room,Original,44,GCIQL,4,1
+Two-Room,Original,45,GCIQL,4,1
+Two-Room,Original,46,GCIQL,11,1
+Two-Room,Original,47,GCIQL,2,1
+Two-Room,Original,48,GCIQL,3,1
+Two-Room,Original,49,GCIQL,6,1
+Two-Room,Original,50,GCIQL,1,1
+Two-Room,Original,51,GCIQL,1,1
+Two-Room,Original,52,GCIQL,8,1
+Two-Room,Original,53,GCIQL,10,1
+Two-Room,Original,54,GCIQL,4,1
+Two-Room,Original,55,GCIQL,3,1
+Two-Room,Original,56,GCIQL,5,1
+Two-Room,Original,57,GCIQL,8,1
+Two-Room,Original,58,GCIQL,10,1
+Two-Room,Original,59,GCIQL,8,1
+Two-Room,Original,60,GCIQL,7,1
+Two-Room,Original,61,GCIQL,6,1
+Two-Room,Original,62,GCIQL,4,1
+Two-Room,Original,63,GCIQL,8,1
+Two-Room,Original,64,GCIQL,8,1
+Two-Room,Original,65,GCIQL,3,1
+Two-Room,Original,66,GCIQL,6,1
+Two-Room,Original,67,GCIQL,12,1
+Two-Room,Original,68,GCIQL,6,1
+Two-Room,Original,69,GCIQL,8,1
+Two-Room,Original,70,GCIQL,6,1
+Two-Room,Original,71,GCIQL,5,1
+Two-Room,Original,72,GCIQL,7,1
+Two-Room,Original,73,GCIQL,6,1
+Two-Room,Original,74,GCIQL,9,1
+Two-Room,Original,75,GCIQL,6,1
+Two-Room,Original,76,GCIQL,3,1
+Two-Room,Original,77,GCIQL,1,1
+Two-Room,Original,78,GCIQL,4,1
+Two-Room,Original,79,GCIQL,4,1
+Two-Room,Original,80,GCIQL,3,1
+Two-Room,Original,81,GCIQL,5,1
+Two-Room,Original,82,GCIQL,9,1
+Two-Room,Original,83,GCIQL,1,1
+Two-Room,Original,84,GCIQL,8,1
+Two-Room,Original,85,GCIQL,7,1
+Two-Room,Original,86,GCIQL,6,1
+Two-Room,Original,87,GCIQL,11,1
+Two-Room,Original,88,GCIQL,4,1
+Two-Room,Original,89,GCIQL,6,1
+Two-Room,Original,90,GCIQL,3,1
+Two-Room,Original,91,GCIQL,1,1
+Two-Room,Original,92,GCIQL,3,1
+Two-Room,Original,93,GCIQL,12,1
+Two-Room,Original,94,GCIQL,6,1
+Two-Room,Original,95,GCIQL,7,1
+Two-Room,Original,96,GCIQL,1,1
+Two-Room,Original,97,GCIQL,4,1
+Two-Room,Original,98,GCIQL,8,1
+Two-Room,Original,99,GCIQL,1,1
+Two-Room,Original,100,GCIQL,5,1
+Two-Room,Original,1,GCIVL,5,1
+Two-Room,Original,2,GCIVL,11,1
+Two-Room,Original,3,GCIVL,1,1
+Two-Room,Original,4,GCIVL,9,1
+Two-Room,Original,5,GCIVL,1,1
+Two-Room,Original,6,GCIVL,11,1
+Two-Room,Original,7,GCIVL,4,1
+Two-Room,Original,8,GCIVL,7,1
+Two-Room,Original,9,GCIVL,9,1
+Two-Room,Original,10,GCIVL,3,1
+Two-Room,Original,11,GCIVL,5,1
+Two-Room,Original,12,GCIVL,3,1
+Two-Room,Original,13,GCIVL,3,1
+Two-Room,Original,14,GCIVL,4,1
+Two-Room,Original,15,GCIVL,8,1
+Two-Room,Original,16,GCIVL,4,1
+Two-Room,Original,17,GCIVL,4,1
+Two-Room,Original,18,GCIVL,9,1
+Two-Room,Original,19,GCIVL,4,1
+Two-Room,Original,20,GCIVL,5,1
+Two-Room,Original,21,GCIVL,7,1
+Two-Room,Original,22,GCIVL,2,1
+Two-Room,Original,23,GCIVL,9,1
+Two-Room,Original,24,GCIVL,3,1
+Two-Room,Original,25,GCIVL,4,1
+Two-Room,Original,26,GCIVL,1,1
+Two-Room,Original,27,GCIVL,2,1
+Two-Room,Original,28,GCIVL,4,1
+Two-Room,Original,29,GCIVL,8,1
+Two-Room,Original,30,GCIVL,7,1
+Two-Room,Original,31,GCIVL,8,1
+Two-Room,Original,32,GCIVL,11,1
+Two-Room,Original,33,GCIVL,1,1
+Two-Room,Original,34,GCIVL,5,1
+Two-Room,Original,35,GCIVL,2,1
+Two-Room,Original,36,GCIVL,7,1
+Two-Room,Original,37,GCIVL,3,1
+Two-Room,Original,38,GCIVL,2,1
+Two-Room,Original,39,GCIVL,8,1
+Two-Room,Original,40,GCIVL,11,1
+Two-Room,Original,41,GCIVL,6,1
+Two-Room,Original,42,GCIVL,7,1
+Two-Room,Original,43,GCIVL,1,1
+Two-Room,Original,44,GCIVL,4,1
+Two-Room,Original,45,GCIVL,4,1
+Two-Room,Original,46,GCIVL,11,1
+Two-Room,Original,47,GCIVL,2,1
+Two-Room,Original,48,GCIVL,3,1
+Two-Room,Original,49,GCIVL,6,1
+Two-Room,Original,50,GCIVL,1,1
+Two-Room,Original,51,GCIVL,1,1
+Two-Room,Original,52,GCIVL,9,1
+Two-Room,Original,53,GCIVL,10,1
+Two-Room,Original,54,GCIVL,4,1
+Two-Room,Original,55,GCIVL,3,1
+Two-Room,Original,56,GCIVL,5,1
+Two-Room,Original,57,GCIVL,8,1
+Two-Room,Original,58,GCIVL,10,1
+Two-Room,Original,59,GCIVL,7,1
+Two-Room,Original,60,GCIVL,10,1
+Two-Room,Original,61,GCIVL,6,1
+Two-Room,Original,62,GCIVL,4,1
+Two-Room,Original,63,GCIVL,8,1
+Two-Room,Original,64,GCIVL,8,1
+Two-Room,Original,65,GCIVL,3,1
+Two-Room,Original,66,GCIVL,6,1
+Two-Room,Original,67,GCIVL,13,1
+Two-Room,Original,68,GCIVL,6,1
+Two-Room,Original,69,GCIVL,8,1
+Two-Room,Original,70,GCIVL,6,1
+Two-Room,Original,71,GCIVL,5,1
+Two-Room,Original,72,GCIVL,7,1
+Two-Room,Original,73,GCIVL,6,1
+Two-Room,Original,74,GCIVL,9,1
+Two-Room,Original,75,GCIVL,6,1
+Two-Room,Original,76,GCIVL,3,1
+Two-Room,Original,77,GCIVL,1,1
+Two-Room,Original,78,GCIVL,5,1
+Two-Room,Original,79,GCIVL,4,1
+Two-Room,Original,80,GCIVL,3,1
+Two-Room,Original,81,GCIVL,5,1
+Two-Room,Original,82,GCIVL,9,1
+Two-Room,Original,83,GCIVL,1,1
+Two-Room,Original,84,GCIVL,8,1
+Two-Room,Original,85,GCIVL,7,1
+Two-Room,Original,86,GCIVL,6,1
+Two-Room,Original,87,GCIVL,11,1
+Two-Room,Original,88,GCIVL,4,1
+Two-Room,Original,89,GCIVL,6,1
+Two-Room,Original,90,GCIVL,3,1
+Two-Room,Original,91,GCIVL,1,1
+Two-Room,Original,92,GCIVL,3,1
+Two-Room,Original,93,GCIVL,11,1
+Two-Room,Original,94,GCIVL,6,1
+Two-Room,Original,95,GCIVL,7,1
+Two-Room,Original,96,GCIVL,1,1
+Two-Room,Original,97,GCIVL,4,1
+Two-Room,Original,98,GCIVL,8,1
+Two-Room,Original,99,GCIVL,1,1
+Two-Room,Original,100,GCIVL,5,1
+Two-Room,Original,1,PLDM,10,1
+Two-Room,Original,2,PLDM,13,1
+Two-Room,Original,3,PLDM,1,1
+Two-Room,Original,4,PLDM,23,1
+Two-Room,Original,5,PLDM,1,1
+Two-Room,Original,6,PLDM,0,0
+Two-Room,Original,7,PLDM,7,1
+Two-Room,Original,8,PLDM,22,1
+Two-Room,Original,9,PLDM,44,1
+Two-Room,Original,10,PLDM,15,1
+Two-Room,Original,11,PLDM,13,1
+Two-Room,Original,12,PLDM,15,1
+Two-Room,Original,13,PLDM,13,1
+Two-Room,Original,14,PLDM,7,1
+Two-Room,Original,15,PLDM,0,0
+Two-Room,Original,16,PLDM,11,1
+Two-Room,Original,17,PLDM,12,1
+Two-Room,Original,18,PLDM,19,1
+Two-Room,Original,19,PLDM,7,1
+Two-Room,Original,20,PLDM,21,1
+Two-Room,Original,21,PLDM,23,1
+Two-Room,Original,22,PLDM,2,1
+Two-Room,Original,23,PLDM,19,1
+Two-Room,Original,24,PLDM,17,1
+Two-Room,Original,25,PLDM,19,1
+Two-Room,Original,26,PLDM,1,1
+Two-Room,Original,27,PLDM,3,1
+Two-Room,Original,28,PLDM,19,1
+Two-Room,Original,29,PLDM,19,1
+Two-Room,Original,30,PLDM,17,1
+Two-Room,Original,31,PLDM,13,1
+Two-Room,Original,32,PLDM,0,0
+Two-Room,Original,33,PLDM,2,1
+Two-Room,Original,34,PLDM,19,1
+Two-Room,Original,35,PLDM,4,1
+Two-Room,Original,36,PLDM,23,1
+Two-Room,Original,37,PLDM,11,1
+Two-Room,Original,38,PLDM,8,1
+Two-Room,Original,39,PLDM,18,1
+Two-Room,Original,40,PLDM,0,0
+Two-Room,Original,41,PLDM,11,1
+Two-Room,Original,42,PLDM,10,1
+Two-Room,Original,43,PLDM,1,1
+Two-Room,Original,44,PLDM,17,1
+Two-Room,Original,45,PLDM,22,1
+Two-Room,Original,46,PLDM,18,1
+Two-Room,Original,47,PLDM,12,1
+Two-Room,Original,48,PLDM,7,1
+Two-Room,Original,49,PLDM,19,1
+Two-Room,Original,50,PLDM,6,1
+Two-Room,Original,51,PLDM,1,1
+Two-Room,Original,52,PLDM,20,1
+Two-Room,Original,53,PLDM,20,1
+Two-Room,Original,54,PLDM,10,1
+Two-Room,Original,55,PLDM,7,1
+Two-Room,Original,56,PLDM,12,1
+Two-Room,Original,57,PLDM,19,1
+Two-Room,Original,58,PLDM,0,0
+Two-Room,Original,59,PLDM,19,1
+Two-Room,Original,60,PLDM,19,1
+Two-Room,Original,61,PLDM,17,1
+Two-Room,Original,62,PLDM,7,1
+Two-Room,Original,63,PLDM,0,0
+Two-Room,Original,64,PLDM,18,1
+Two-Room,Original,65,PLDM,16,1
+Two-Room,Original,66,PLDM,21,1
+Two-Room,Original,67,PLDM,0,0
+Two-Room,Original,68,PLDM,13,1
+Two-Room,Original,69,PLDM,22,1
+Two-Room,Original,70,PLDM,10,1
+Two-Room,Original,71,PLDM,14,1
+Two-Room,Original,72,PLDM,0,0
+Two-Room,Original,73,PLDM,21,1
+Two-Room,Original,74,PLDM,0,0
+Two-Room,Original,75,PLDM,14,1
+Two-Room,Original,76,PLDM,22,1
+Two-Room,Original,77,PLDM,10,1
+Two-Room,Original,78,PLDM,21,1
+Two-Room,Original,79,PLDM,22,1
+Two-Room,Original,80,PLDM,22,1
+Two-Room,Original,81,PLDM,17,1
+Two-Room,Original,82,PLDM,0,0
+Two-Room,Original,83,PLDM,1,1
+Two-Room,Original,84,PLDM,17,1
+Two-Room,Original,85,PLDM,20,1
+Two-Room,Original,86,PLDM,18,1
+Two-Room,Original,87,PLDM,0,0
+Two-Room,Original,88,PLDM,13,1
+Two-Room,Original,89,PLDM,13,1
+Two-Room,Original,90,PLDM,4,1
+Two-Room,Original,91,PLDM,1,1
+Two-Room,Original,92,PLDM,7,1
+Two-Room,Original,93,PLDM,24,1
+Two-Room,Original,94,PLDM,24,1
+Two-Room,Original,95,PLDM,0,0
+Two-Room,Original,96,PLDM,5,1
+Two-Room,Original,97,PLDM,21,1
+Two-Room,Original,98,PLDM,21,1
+Two-Room,Original,99,PLDM,1,1
+Two-Room,Original,100,PLDM,18,1
+Two-Room,Original,1,LeWM,20,1
+Two-Room,Original,2,LeWM,0,0
+Two-Room,Original,3,LeWM,1,1
+Two-Room,Original,4,LeWM,0,0
+Two-Room,Original,5,LeWM,3,1
+Two-Room,Original,6,LeWM,44,1
+Two-Room,Original,7,LeWM,18,1
+Two-Room,Original,8,LeWM,0,0
+Two-Room,Original,9,LeWM,15,1
+Two-Room,Original,10,LeWM,14,1
+Two-Room,Original,11,LeWM,19,1
+Two-Room,Original,12,LeWM,10,1
+Two-Room,Original,13,LeWM,9,1
+Two-Room,Original,14,LeWM,17,1
+Two-Room,Original,15,LeWM,20,1
+Two-Room,Original,16,LeWM,23,1
+Two-Room,Original,17,LeWM,18,1
+Two-Room,Original,18,LeWM,0,0
+Two-Room,Original,19,LeWM,13,1
+Two-Room,Original,20,LeWM,14,1
+Two-Room,Original,21,LeWM,21,1
+Two-Room,Original,22,LeWM,2,1
+Two-Room,Original,23,LeWM,16,1
+Two-Room,Original,24,LeWM,8,1
+Two-Room,Original,25,LeWM,22,1
+Two-Room,Original,26,LeWM,1,1
+Two-Room,Original,27,LeWM,3,1
+Two-Room,Original,28,LeWM,13,1
+Two-Room,Original,29,LeWM,0,0
+Two-Room,Original,30,LeWM,18,1
+Two-Room,Original,31,LeWM,17,1
+Two-Room,Original,32,LeWM,0,0
+Two-Room,Original,33,LeWM,22,1
+Two-Room,Original,34,LeWM,0,0
+Two-Room,Original,35,LeWM,4,1
+Two-Room,Original,36,LeWM,0,0
+Two-Room,Original,37,LeWM,20,1
+Two-Room,Original,38,LeWM,5,1
+Two-Room,Original,39,LeWM,0,0
+Two-Room,Original,40,LeWM,0,0
+Two-Room,Original,41,LeWM,10,1
+Two-Room,Original,42,LeWM,13,1
+Two-Room,Original,43,LeWM,1,1
+Two-Room,Original,44,LeWM,16,1
+Two-Room,Original,45,LeWM,20,1
+Two-Room,Original,46,LeWM,17,1
+Two-Room,Original,47,LeWM,18,1
+Two-Room,Original,48,LeWM,16,1
+Two-Room,Original,49,LeWM,14,1
+Two-Room,Original,50,LeWM,5,1
+Two-Room,Original,51,LeWM,1,1
+Two-Room,Original,52,LeWM,20,1
+Two-Room,Original,53,LeWM,20,1
+Two-Room,Original,54,LeWM,0,0
+Two-Room,Original,55,LeWM,8,1
+Two-Room,Original,56,LeWM,19,1
+Two-Room,Original,57,LeWM,13,1
+Two-Room,Original,58,LeWM,17,1
+Two-Room,Original,59,LeWM,19,1
+Two-Room,Original,60,LeWM,19,1
+Two-Room,Original,61,LeWM,17,1
+Two-Room,Original,62,LeWM,21,1
+Two-Room,Original,63,LeWM,23,1
+Two-Room,Original,64,LeWM,0,0
+Two-Room,Original,65,LeWM,12,1
+Two-Room,Original,66,LeWM,0,0
+Two-Room,Original,67,LeWM,20,1
+Two-Room,Original,68,LeWM,20,1
+Two-Room,Original,69,LeWM,20,1
+Two-Room,Original,70,LeWM,16,1
+Two-Room,Original,71,LeWM,9,1
+Two-Room,Original,72,LeWM,23,1
+Two-Room,Original,73,LeWM,12,1
+Two-Room,Original,74,LeWM,0,0
+Two-Room,Original,75,LeWM,9,1
+Two-Room,Original,76,LeWM,21,1
+Two-Room,Original,77,LeWM,21,1
+Two-Room,Original,78,LeWM,15,1
+Two-Room,Original,79,LeWM,19,1
+Two-Room,Original,80,LeWM,17,1
+Two-Room,Original,81,LeWM,11,1
+Two-Room,Original,82,LeWM,23,1
+Two-Room,Original,83,LeWM,1,1
+Two-Room,Original,84,LeWM,19,1
+Two-Room,Original,85,LeWM,20,1
+Two-Room,Original,86,LeWM,22,1
+Two-Room,Original,87,LeWM,0,0
+Two-Room,Original,88,LeWM,10,1
+Two-Room,Original,89,LeWM,23,1
+Two-Room,Original,90,LeWM,12,1
+Two-Room,Original,91,LeWM,1,1
+Two-Room,Original,92,LeWM,7,1
+Two-Room,Original,93,LeWM,22,1
+Two-Room,Original,94,LeWM,21,1
+Two-Room,Original,95,LeWM,20,1
+Two-Room,Original,96,LeWM,1,1
+Two-Room,Original,97,LeWM,0,0
+Two-Room,Original,98,LeWM,23,1
+Two-Room,Original,99,LeWM,1,1
+Two-Room,Original,100,LeWM,18,1
+Two-Room,Original,1,SM E1,21,1
+Two-Room,Original,2,SM E1,22,1
+Two-Room,Original,3,SM E1,1,1
+Two-Room,Original,4,SM E1,22,1
+Two-Room,Original,5,SM E1,1,1
+Two-Room,Original,6,SM E1,22,1
+Two-Room,Original,7,SM E1,19,1
+Two-Room,Original,8,SM E1,17,1
+Two-Room,Original,9,SM E1,17,1
+Two-Room,Original,10,SM E1,20,1
+Two-Room,Original,11,SM E1,18,1
+Two-Room,Original,12,SM E1,24,1
+Two-Room,Original,13,SM E1,6,1
+Two-Room,Original,14,SM E1,19,1
+Two-Room,Original,15,SM E1,21,1
+Two-Room,Original,16,SM E1,22,1
+Two-Room,Original,17,SM E1,21,1
+Two-Room,Original,18,SM E1,21,1
+Two-Room,Original,19,SM E1,18,1
+Two-Room,Original,20,SM E1,18,1
+Two-Room,Original,21,SM E1,23,1
+Two-Room,Original,22,SM E1,4,1
+Two-Room,Original,23,SM E1,19,1
+Two-Room,Original,24,SM E1,18,1
+Two-Room,Original,25,SM E1,18,1
+Two-Room,Original,26,SM E1,1,1
+Two-Room,Original,27,SM E1,2,1
+Two-Room,Original,28,SM E1,12,1
+Two-Room,Original,29,SM E1,20,1
+Two-Room,Original,30,SM E1,17,1
+Two-Room,Original,31,SM E1,26,1
+Two-Room,Original,32,SM E1,19,1
+Two-Room,Original,33,SM E1,22,1
+Two-Room,Original,34,SM E1,21,1
+Two-Room,Original,35,SM E1,3,1
+Two-Room,Original,36,SM E1,24,1
+Two-Room,Original,37,SM E1,9,1
+Two-Room,Original,38,SM E1,12,1
+Two-Room,Original,39,SM E1,22,1
+Two-Room,Original,40,SM E1,0,0
+Two-Room,Original,41,SM E1,21,1
+Two-Room,Original,42,SM E1,22,1
+Two-Room,Original,43,SM E1,1,1
+Two-Room,Original,44,SM E1,15,1
+Two-Room,Original,45,SM E1,22,1
+Two-Room,Original,46,SM E1,21,1
+Two-Room,Original,47,SM E1,20,1
+Two-Room,Original,48,SM E1,21,1
+Two-Room,Original,49,SM E1,16,1
+Two-Room,Original,50,SM E1,2,1
+Two-Room,Original,51,SM E1,20,1
+Two-Room,Original,52,SM E1,21,1
+Two-Room,Original,53,SM E1,15,1
+Two-Room,Original,54,SM E1,22,1
+Two-Room,Original,55,SM E1,13,1
+Two-Room,Original,56,SM E1,19,1
+Two-Room,Original,57,SM E1,22,1
+Two-Room,Original,58,SM E1,24,1
+Two-Room,Original,59,SM E1,23,1
+Two-Room,Original,60,SM E1,18,1
+Two-Room,Original,61,SM E1,18,1
+Two-Room,Original,62,SM E1,22,1
+Two-Room,Original,63,SM E1,18,1
+Two-Room,Original,64,SM E1,22,1
+Two-Room,Original,65,SM E1,5,1
+Two-Room,Original,66,SM E1,13,1
+Two-Room,Original,67,SM E1,21,1
+Two-Room,Original,68,SM E1,21,1
+Two-Room,Original,69,SM E1,21,1
+Two-Room,Original,70,SM E1,14,1
+Two-Room,Original,71,SM E1,10,1
+Two-Room,Original,72,SM E1,22,1
+Two-Room,Original,73,SM E1,15,1
+Two-Room,Original,74,SM E1,21,1
+Two-Room,Original,75,SM E1,20,1
+Two-Room,Original,76,SM E1,22,1
+Two-Room,Original,77,SM E1,21,1
+Two-Room,Original,78,SM E1,13,1
+Two-Room,Original,79,SM E1,22,1
+Two-Room,Original,80,SM E1,20,1
+Two-Room,Original,81,SM E1,18,1
+Two-Room,Original,82,SM E1,22,1
+Two-Room,Original,83,SM E1,1,1
+Two-Room,Original,84,SM E1,21,1
+Two-Room,Original,85,SM E1,22,1
+Two-Room,Original,86,SM E1,19,1
+Two-Room,Original,87,SM E1,24,1
+Two-Room,Original,88,SM E1,21,1
+Two-Room,Original,89,SM E1,18,1
+Two-Room,Original,90,SM E1,4,1
+Two-Room,Original,91,SM E1,1,1
+Two-Room,Original,92,SM E1,6,1
+Two-Room,Original,93,SM E1,22,1
+Two-Room,Original,94,SM E1,17,1
+Two-Room,Original,95,SM E1,13,1
+Two-Room,Original,96,SM E1,1,1
+Two-Room,Original,97,SM E1,14,1
+Two-Room,Original,98,SM E1,20,1
+Two-Room,Original,99,SM E1,1,1
+Two-Room,Original,100,SM E1,21,1
+Two-Room,Original,1,SM E2,22,1
+Two-Room,Original,2,SM E2,23,1
+Two-Room,Original,3,SM E2,1,1
+Two-Room,Original,4,SM E2,14,1
+Two-Room,Original,5,SM E2,3,1
+Two-Room,Original,6,SM E2,23,1
+Two-Room,Original,7,SM E2,19,1
+Two-Room,Original,8,SM E2,21,1
+Two-Room,Original,9,SM E2,19,1
+Two-Room,Original,10,SM E2,22,1
+Two-Room,Original,11,SM E2,21,1
+Two-Room,Original,12,SM E2,17,1
+Two-Room,Original,13,SM E2,11,1
+Two-Room,Original,14,SM E2,10,1
+Two-Room,Original,15,SM E2,21,1
+Two-Room,Original,16,SM E2,15,1
+Two-Room,Original,17,SM E2,22,1
+Two-Room,Original,18,SM E2,19,1
+Two-Room,Original,19,SM E2,18,1
+Two-Room,Original,20,SM E2,20,1
+Two-Room,Original,21,SM E2,18,1
+Two-Room,Original,22,SM E2,22,1
+Two-Room,Original,23,SM E2,19,1
+Two-Room,Original,24,SM E2,20,1
+Two-Room,Original,25,SM E2,17,1
+Two-Room,Original,26,SM E2,1,1
+Two-Room,Original,27,SM E2,4,1
+Two-Room,Original,28,SM E2,18,1
+Two-Room,Original,29,SM E2,20,1
+Two-Room,Original,30,SM E2,20,1
+Two-Room,Original,31,SM E2,24,1
+Two-Room,Original,32,SM E2,17,1
+Two-Room,Original,33,SM E2,1,1
+Two-Room,Original,34,SM E2,20,1
+Two-Room,Original,35,SM E2,4,1
+Two-Room,Original,36,SM E2,23,1
+Two-Room,Original,37,SM E2,8,1
+Two-Room,Original,38,SM E2,5,1
+Two-Room,Original,39,SM E2,23,1
+Two-Room,Original,40,SM E2,0,0
+Two-Room,Original,41,SM E2,21,1
+Two-Room,Original,42,SM E2,22,1
+Two-Room,Original,43,SM E2,1,1
+Two-Room,Original,44,SM E2,14,1
+Two-Room,Original,45,SM E2,20,1
+Two-Room,Original,46,SM E2,18,1
+Two-Room,Original,47,SM E2,20,1
+Two-Room,Original,48,SM E2,8,1
+Two-Room,Original,49,SM E2,20,1
+Two-Room,Original,50,SM E2,6,1
+Two-Room,Original,51,SM E2,19,1
+Two-Room,Original,52,SM E2,20,1
+Two-Room,Original,53,SM E2,21,1
+Two-Room,Original,54,SM E2,21,1
+Two-Room,Original,55,SM E2,18,1
+Two-Room,Original,56,SM E2,19,1
+Two-Room,Original,57,SM E2,21,1
+Two-Room,Original,58,SM E2,22,1
+Two-Room,Original,59,SM E2,19,1
+Two-Room,Original,60,SM E2,18,1
+Two-Room,Original,61,SM E2,11,1
+Two-Room,Original,62,SM E2,20,1
+Two-Room,Original,63,SM E2,21,1
+Two-Room,Original,64,SM E2,22,1
+Two-Room,Original,65,SM E2,5,1
+Two-Room,Original,66,SM E2,19,1
+Two-Room,Original,67,SM E2,21,1
+Two-Room,Original,68,SM E2,15,1
+Two-Room,Original,69,SM E2,21,1
+Two-Room,Original,70,SM E2,27,1
+Two-Room,Original,71,SM E2,11,1
+Two-Room,Original,72,SM E2,22,1
+Two-Room,Original,73,SM E2,15,1
+Two-Room,Original,74,SM E2,17,1
+Two-Room,Original,75,SM E2,17,1
+Two-Room,Original,76,SM E2,22,1
+Two-Room,Original,77,SM E2,20,1
+Two-Room,Original,78,SM E2,9,1
+Two-Room,Original,79,SM E2,18,1
+Two-Room,Original,80,SM E2,20,1
+Two-Room,Original,81,SM E2,16,1
+Two-Room,Original,82,SM E2,22,1
+Two-Room,Original,83,SM E2,1,1
+Two-Room,Original,84,SM E2,18,1
+Two-Room,Original,85,SM E2,19,1
+Two-Room,Original,86,SM E2,20,1
+Two-Room,Original,87,SM E2,22,1
+Two-Room,Original,88,SM E2,22,1
+Two-Room,Original,89,SM E2,22,1
+Two-Room,Original,90,SM E2,4,1
+Two-Room,Original,91,SM E2,1,1
+Two-Room,Original,92,SM E2,12,1
+Two-Room,Original,93,SM E2,23,1
+Two-Room,Original,94,SM E2,20,1
+Two-Room,Original,95,SM E2,11,1
+Two-Room,Original,96,SM E2,1,1
+Two-Room,Original,97,SM E2,14,1
+Two-Room,Original,98,SM E2,20,1
+Two-Room,Original,99,SM E2,1,1
+Two-Room,Original,100,SM E2,12,1
+Reacher,Original,1,Random,0,0
+Reacher,Original,2,Random,0,0
+Reacher,Original,3,Random,0,0
+Reacher,Original,4,Random,0,0
+Reacher,Original,5,Random,0,0
+Reacher,Original,6,Random,0,0
+Reacher,Original,7,Random,0,0
+Reacher,Original,8,Random,0,0
+Reacher,Original,9,Random,0,0
+Reacher,Original,10,Random,0,0
+Reacher,Original,11,Random,0,0
+Reacher,Original,12,Random,0,0
+Reacher,Original,13,Random,0,0
+Reacher,Original,14,Random,0,0
+Reacher,Original,15,Random,0,0
+Reacher,Original,16,Random,0,0
+Reacher,Original,17,Random,0,0
+Reacher,Original,18,Random,0,0
+Reacher,Original,19,Random,0,0
+Reacher,Original,20,Random,0,0
+Reacher,Original,21,Random,32,1
+Reacher,Original,22,Random,18,1
+Reacher,Original,23,Random,0,0
+Reacher,Original,24,Random,0,0
+Reacher,Original,25,Random,0,0
+Reacher,Original,26,Random,0,0
+Reacher,Original,27,Random,0,0
+Reacher,Original,28,Random,0,0
+Reacher,Original,29,Random,0,0
+Reacher,Original,30,Random,0,0
+Reacher,Original,31,Random,0,0
+Reacher,Original,32,Random,0,0
+Reacher,Original,33,Random,0,0
+Reacher,Original,34,Random,0,0
+Reacher,Original,35,Random,0,0
+Reacher,Original,36,Random,0,0
+Reacher,Original,37,Random,0,0
+Reacher,Original,38,Random,41,1
+Reacher,Original,39,Random,0,0
+Reacher,Original,40,Random,0,0
+Reacher,Original,41,Random,0,0
+Reacher,Original,42,Random,0,0
+Reacher,Original,43,Random,0,0
+Reacher,Original,44,Random,0,0
+Reacher,Original,45,Random,0,0
+Reacher,Original,46,Random,0,0
+Reacher,Original,47,Random,0,0
+Reacher,Original,48,Random,0,0
+Reacher,Original,49,Random,0,0
+Reacher,Original,50,Random,0,0
+Reacher,Original,1,PLDM,16,1
+Reacher,Original,2,PLDM,25,1
+Reacher,Original,3,PLDM,16,1
+Reacher,Original,4,PLDM,24,1
+Reacher,Original,5,PLDM,25,1
+Reacher,Original,6,PLDM,13,1
+Reacher,Original,7,PLDM,26,1
+Reacher,Original,8,PLDM,24,1
+Reacher,Original,9,PLDM,19,1
+Reacher,Original,10,PLDM,28,1
+Reacher,Original,11,PLDM,20,1
+Reacher,Original,12,PLDM,25,1
+Reacher,Original,13,PLDM,24,1
+Reacher,Original,14,PLDM,25,1
+Reacher,Original,15,PLDM,24,1
+Reacher,Original,16,PLDM,8,1
+Reacher,Original,17,PLDM,23,1
+Reacher,Original,18,PLDM,25,1
+Reacher,Original,19,PLDM,25,1
+Reacher,Original,20,PLDM,25,1
+Reacher,Original,21,PLDM,25,1
+Reacher,Original,22,PLDM,49,1
+Reacher,Original,23,PLDM,9,1
+Reacher,Original,24,PLDM,25,1
+Reacher,Original,25,PLDM,45,1
+Reacher,Original,26,PLDM,25,1
+Reacher,Original,27,PLDM,25,1
+Reacher,Original,28,PLDM,50,1
+Reacher,Original,29,PLDM,25,1
+Reacher,Original,30,PLDM,25,1
+Reacher,Original,31,PLDM,14,1
+Reacher,Original,32,PLDM,50,1
+Reacher,Original,33,PLDM,23,1
+Reacher,Original,34,PLDM,19,1
+Reacher,Original,35,PLDM,25,1
+Reacher,Original,36,PLDM,24,1
+Reacher,Original,37,PLDM,25,1
+Reacher,Original,38,PLDM,16,1
+Reacher,Original,39,PLDM,14,1
+Reacher,Original,40,PLDM,26,1
+Reacher,Original,41,PLDM,7,1
+Reacher,Original,42,PLDM,25,1
+Reacher,Original,43,PLDM,17,1
+Reacher,Original,44,PLDM,25,1
+Reacher,Original,45,PLDM,25,1
+Reacher,Original,46,PLDM,0,0
+Reacher,Original,47,PLDM,25,1
+Reacher,Original,48,PLDM,50,1
+Reacher,Original,49,PLDM,0,0
+Reacher,Original,50,PLDM,45,1
+Reacher,Original,1,LeWM,25,1
+Reacher,Original,2,LeWM,50,1
+Reacher,Original,3,LeWM,24,1
+Reacher,Original,4,LeWM,25,1
+Reacher,Original,5,LeWM,26,1
+Reacher,Original,6,LeWM,21,1
+Reacher,Original,7,LeWM,25,1
+Reacher,Original,8,LeWM,25,1
+Reacher,Original,9,LeWM,24,1
+Reacher,Original,10,LeWM,48,1
+Reacher,Original,11,LeWM,24,1
+Reacher,Original,12,LeWM,22,1
+Reacher,Original,13,LeWM,35,1
+Reacher,Original,14,LeWM,25,1
+Reacher,Original,15,LeWM,26,1
+Reacher,Original,16,LeWM,17,1
+Reacher,Original,17,LeWM,25,1
+Reacher,Original,18,LeWM,47,1
+Reacher,Original,19,LeWM,24,1
+Reacher,Original,20,LeWM,26,1
+Reacher,Original,21,LeWM,25,1
+Reacher,Original,22,LeWM,25,1
+Reacher,Original,23,LeWM,11,1
+Reacher,Original,24,LeWM,23,1
+Reacher,Original,25,LeWM,25,1
+Reacher,Original,26,LeWM,26,1
+Reacher,Original,27,LeWM,49,1
+Reacher,Original,28,LeWM,25,1
+Reacher,Original,29,LeWM,26,1
+Reacher,Original,30,LeWM,25,1
+Reacher,Original,31,LeWM,49,1
+Reacher,Original,32,LeWM,50,1
+Reacher,Original,33,LeWM,25,1
+Reacher,Original,34,LeWM,19,1
+Reacher,Original,35,LeWM,10,1
+Reacher,Original,36,LeWM,24,1
+Reacher,Original,37,LeWM,25,1
+Reacher,Original,38,LeWM,25,1
+Reacher,Original,39,LeWM,24,1
+Reacher,Original,40,LeWM,17,1
+Reacher,Original,41,LeWM,17,1
+Reacher,Original,42,LeWM,25,1
+Reacher,Original,43,LeWM,25,1
+Reacher,Original,44,LeWM,28,1
+Reacher,Original,45,LeWM,26,1
+Reacher,Original,46,LeWM,24,1
+Reacher,Original,47,LeWM,25,1
+Reacher,Original,48,LeWM,26,1
+Reacher,Original,49,LeWM,26,1
+Reacher,Original,50,LeWM,25,1
+Reacher,Original,1,SM E1,24,1
+Reacher,Original,2,SM E1,41,1
+Reacher,Original,3,SM E1,24,1
+Reacher,Original,4,SM E1,0,0
+Reacher,Original,5,SM E1,50,1
+Reacher,Original,6,SM E1,25,1
+Reacher,Original,7,SM E1,25,1
+Reacher,Original,8,SM E1,23,1
+Reacher,Original,9,SM E1,17,1
+Reacher,Original,10,SM E1,32,1
+Reacher,Original,11,SM E1,23,1
+Reacher,Original,12,SM E1,5,1
+Reacher,Original,13,SM E1,22,1
+Reacher,Original,14,SM E1,23,1
+Reacher,Original,15,SM E1,24,1
+Reacher,Original,16,SM E1,27,1
+Reacher,Original,17,SM E1,34,1
+Reacher,Original,18,SM E1,25,1
+Reacher,Original,19,SM E1,25,1
+Reacher,Original,20,SM E1,24,1
+Reacher,Original,21,SM E1,17,1
+Reacher,Original,22,SM E1,25,1
+Reacher,Original,23,SM E1,25,1
+Reacher,Original,24,SM E1,0,0
+Reacher,Original,25,SM E1,21,1
+Reacher,Original,26,SM E1,50,1
+Reacher,Original,27,SM E1,33,1
+Reacher,Original,28,SM E1,0,0
+Reacher,Original,29,SM E1,24,1
+Reacher,Original,30,SM E1,25,1
+Reacher,Original,31,SM E1,22,1
+Reacher,Original,32,SM E1,47,1
+Reacher,Original,33,SM E1,19,1
+Reacher,Original,34,SM E1,25,1
+Reacher,Original,35,SM E1,23,1
+Reacher,Original,36,SM E1,25,1
+Reacher,Original,37,SM E1,25,1
+Reacher,Original,38,SM E1,23,1
+Reacher,Original,39,SM E1,23,1
+Reacher,Original,40,SM E1,21,1
+Reacher,Original,41,SM E1,24,1
+Reacher,Original,42,SM E1,24,1
+Reacher,Original,43,SM E1,31,1
+Reacher,Original,44,SM E1,0,0
+Reacher,Original,45,SM E1,26,1
+Reacher,Original,46,SM E1,0,0
+Reacher,Original,47,SM E1,23,1
+Reacher,Original,48,SM E1,27,1
+Reacher,Original,49,SM E1,31,1
+Reacher,Original,50,SM E1,28,1
+Reacher,Original,1,SM E2,24,1
+Reacher,Original,2,SM E2,27,1
+Reacher,Original,3,SM E2,18,1
+Reacher,Original,4,SM E2,25,1
+Reacher,Original,5,SM E2,22,1
+Reacher,Original,6,SM E2,23,1
+Reacher,Original,7,SM E2,50,1
+Reacher,Original,8,SM E2,24,1
+Reacher,Original,9,SM E2,25,1
+Reacher,Original,10,SM E2,24,1
+Reacher,Original,11,SM E2,49,1
+Reacher,Original,12,SM E2,7,1
+Reacher,Original,13,SM E2,26,1
+Reacher,Original,14,SM E2,50,1
+Reacher,Original,15,SM E2,24,1
+Reacher,Original,16,SM E2,22,1
+Reacher,Original,17,SM E2,23,1
+Reacher,Original,18,SM E2,49,1
+Reacher,Original,19,SM E2,24,1
+Reacher,Original,20,SM E2,26,1
+Reacher,Original,21,SM E2,23,1
+Reacher,Original,22,SM E2,25,1
+Reacher,Original,23,SM E2,21,1
+Reacher,Original,24,SM E2,0,0
+Reacher,Original,25,SM E2,23,1
+Reacher,Original,26,SM E2,28,1
+Reacher,Original,27,SM E2,25,1
+Reacher,Original,28,SM E2,26,1
+Reacher,Original,29,SM E2,24,1
+Reacher,Original,30,SM E2,27,1
+Reacher,Original,31,SM E2,21,1
+Reacher,Original,32,SM E2,26,1
+Reacher,Original,33,SM E2,20,1
+Reacher,Original,34,SM E2,39,1
+Reacher,Original,35,SM E2,23,1
+Reacher,Original,36,SM E2,25,1
+Reacher,Original,37,SM E2,26,1
+Reacher,Original,38,SM E2,24,1
+Reacher,Original,39,SM E2,15,1
+Reacher,Original,40,SM E2,25,1
+Reacher,Original,41,SM E2,11,1
+Reacher,Original,42,SM E2,25,1
+Reacher,Original,43,SM E2,25,1
+Reacher,Original,44,SM E2,24,1
+Reacher,Original,45,SM E2,24,1
+Reacher,Original,46,SM E2,24,1
+Reacher,Original,47,SM E2,23,1
+Reacher,Original,48,SM E2,26,1
+Reacher,Original,49,SM E2,37,1
+Reacher,Original,50,SM E2,29,1
+Cube,Original,1,Random,0,0
+Cube,Original,2,Random,0,0
+Cube,Original,3,Random,1,1
+Cube,Original,4,Random,1,1
+Cube,Original,5,Random,3,1
+Cube,Original,6,Random,0,0
+Cube,Original,7,Random,0,0
+Cube,Original,8,Random,0,0
+Cube,Original,9,Random,1,1
+Cube,Original,10,Random,0,0
+Cube,Original,11,Random,2,1
+Cube,Original,12,Random,0,0
+Cube,Original,13,Random,0,0
+Cube,Original,14,Random,1,1
+Cube,Original,15,Random,0,0
+Cube,Original,16,Random,1,1
+Cube,Original,17,Random,0,0
+Cube,Original,18,Random,0,0
+Cube,Original,19,Random,1,1
+Cube,Original,20,Random,0,0
+Cube,Original,21,Random,1,1
+Cube,Original,22,Random,1,1
+Cube,Original,23,Random,0,0
+Cube,Original,24,Random,0,0
+Cube,Original,25,Random,0,0
+Cube,Original,26,Random,0,0
+Cube,Original,27,Random,0,0
+Cube,Original,28,Random,0,0
+Cube,Original,29,Random,1,1
+Cube,Original,30,Random,0,0
+Cube,Original,31,Random,1,1
+Cube,Original,32,Random,0,0
+Cube,Original,33,Random,0,0
+Cube,Original,34,Random,1,1
+Cube,Original,35,Random,3,1
+Cube,Original,36,Random,0,0
+Cube,Original,37,Random,4,1
+Cube,Original,38,Random,2,1
+Cube,Original,39,Random,0,0
+Cube,Original,40,Random,1,1
+Cube,Original,41,Random,1,1
+Cube,Original,42,Random,0,0
+Cube,Original,43,Random,3,1
+Cube,Original,44,Random,2,1
+Cube,Original,45,Random,0,0
+Cube,Original,46,Random,0,0
+Cube,Original,47,Random,0,0
+Cube,Original,48,Random,1,1
+Cube,Original,49,Random,1,1
+Cube,Original,50,Random,1,1
+Cube,Original,1,GCBC,24,1
+Cube,Original,2,GCBC,21,1
+Cube,Original,3,GCBC,1,1
+Cube,Original,4,GCBC,1,1
+Cube,Original,5,GCBC,2,1
+Cube,Original,6,GCBC,21,1
+Cube,Original,7,GCBC,32,1
+Cube,Original,8,GCBC,20,1
+Cube,Original,9,GCBC,1,1
+Cube,Original,10,GCBC,0,0
+Cube,Original,11,GCBC,2,1
+Cube,Original,12,GCBC,17,1
+Cube,Original,13,GCBC,21,1
+Cube,Original,14,GCBC,1,1
+Cube,Original,15,GCBC,24,1
+Cube,Original,16,GCBC,1,1
+Cube,Original,17,GCBC,10,1
+Cube,Original,18,GCBC,27,1
+Cube,Original,19,GCBC,1,1
+Cube,Original,20,GCBC,12,1
+Cube,Original,21,GCBC,1,1
+Cube,Original,22,GCBC,1,1
+Cube,Original,23,GCBC,27,1
+Cube,Original,24,GCBC,15,1
+Cube,Original,25,GCBC,24,1
+Cube,Original,26,GCBC,10,1
+Cube,Original,27,GCBC,19,1
+Cube,Original,28,GCBC,25,1
+Cube,Original,29,GCBC,1,1
+Cube,Original,30,GCBC,6,1
+Cube,Original,31,GCBC,1,1
+Cube,Original,32,GCBC,23,1
+Cube,Original,33,GCBC,22,1
+Cube,Original,34,GCBC,1,1
+Cube,Original,35,GCBC,7,1
+Cube,Original,36,GCBC,22,1
+Cube,Original,37,GCBC,3,1
+Cube,Original,38,GCBC,2,1
+Cube,Original,39,GCBC,27,1
+Cube,Original,40,GCBC,1,1
+Cube,Original,41,GCBC,1,1
+Cube,Original,42,GCBC,20,1
+Cube,Original,43,GCBC,2,1
+Cube,Original,44,GCBC,1,1
+Cube,Original,45,GCBC,23,1
+Cube,Original,46,GCBC,7,1
+Cube,Original,47,GCBC,23,1
+Cube,Original,48,GCBC,1,1
+Cube,Original,49,GCBC,1,1
+Cube,Original,50,GCBC,1,1
+Cube,Original,1,GCIQL,23,1
+Cube,Original,2,GCIQL,41,1
+Cube,Original,3,GCIQL,1,1
+Cube,Original,4,GCIQL,1,1
+Cube,Original,5,GCIQL,2,1
+Cube,Original,6,GCIQL,17,1
+Cube,Original,7,GCIQL,31,1
+Cube,Original,8,GCIQL,17,1
+Cube,Original,9,GCIQL,1,1
+Cube,Original,10,GCIQL,0,0
+Cube,Original,11,GCIQL,2,1
+Cube,Original,12,GCIQL,16,1
+Cube,Original,13,GCIQL,18,1
+Cube,Original,14,GCIQL,1,1
+Cube,Original,15,GCIQL,23,1
+Cube,Original,16,GCIQL,1,1
+Cube,Original,17,GCIQL,10,1
+Cube,Original,18,GCIQL,0,0
+Cube,Original,19,GCIQL,1,1
+Cube,Original,20,GCIQL,12,1
+Cube,Original,21,GCIQL,1,1
+Cube,Original,22,GCIQL,1,1
+Cube,Original,23,GCIQL,50,1
+Cube,Original,24,GCIQL,14,1
+Cube,Original,25,GCIQL,20,1
+Cube,Original,26,GCIQL,10,1
+Cube,Original,27,GCIQL,18,1
+Cube,Original,28,GCIQL,23,1
+Cube,Original,29,GCIQL,1,1
+Cube,Original,30,GCIQL,6,1
+Cube,Original,31,GCIQL,1,1
+Cube,Original,32,GCIQL,22,1
+Cube,Original,33,GCIQL,25,1
+Cube,Original,34,GCIQL,1,1
+Cube,Original,35,GCIQL,7,1
+Cube,Original,36,GCIQL,18,1
+Cube,Original,37,GCIQL,3,1
+Cube,Original,38,GCIQL,2,1
+Cube,Original,39,GCIQL,25,1
+Cube,Original,40,GCIQL,1,1
+Cube,Original,41,GCIQL,1,1
+Cube,Original,42,GCIQL,17,1
+Cube,Original,43,GCIQL,2,1
+Cube,Original,44,GCIQL,1,1
+Cube,Original,45,GCIQL,20,1
+Cube,Original,46,GCIQL,7,1
+Cube,Original,47,GCIQL,0,0
+Cube,Original,48,GCIQL,1,1
+Cube,Original,49,GCIQL,1,1
+Cube,Original,50,GCIQL,1,1
+Cube,Original,1,GCIVL,24,1
+Cube,Original,2,GCIVL,20,1
+Cube,Original,3,GCIVL,1,1
+Cube,Original,4,GCIVL,1,1
+Cube,Original,5,GCIVL,3,1
+Cube,Original,6,GCIVL,0,0
+Cube,Original,7,GCIVL,30,1
+Cube,Original,8,GCIVL,18,1
+Cube,Original,9,GCIVL,1,1
+Cube,Original,10,GCIVL,0,0
+Cube,Original,11,GCIVL,2,1
+Cube,Original,12,GCIVL,16,1
+Cube,Original,13,GCIVL,18,1
+Cube,Original,14,GCIVL,1,1
+Cube,Original,15,GCIVL,23,1
+Cube,Original,16,GCIVL,1,1
+Cube,Original,17,GCIVL,10,1
+Cube,Original,18,GCIVL,0,0
+Cube,Original,19,GCIVL,1,1
+Cube,Original,20,GCIVL,13,1
+Cube,Original,21,GCIVL,1,1
+Cube,Original,22,GCIVL,1,1
+Cube,Original,23,GCIVL,0,0
+Cube,Original,24,GCIVL,15,1
+Cube,Original,25,GCIVL,22,1
+Cube,Original,26,GCIVL,11,1
+Cube,Original,27,GCIVL,18,1
+Cube,Original,28,GCIVL,24,1
+Cube,Original,29,GCIVL,1,1
+Cube,Original,30,GCIVL,6,1
+Cube,Original,31,GCIVL,1,1
+Cube,Original,32,GCIVL,22,1
+Cube,Original,33,GCIVL,21,1
+Cube,Original,34,GCIVL,1,1
+Cube,Original,35,GCIVL,7,1
+Cube,Original,36,GCIVL,17,1
+Cube,Original,37,GCIVL,3,1
+Cube,Original,38,GCIVL,2,1
+Cube,Original,39,GCIVL,26,1
+Cube,Original,40,GCIVL,1,1
+Cube,Original,41,GCIVL,1,1
+Cube,Original,42,GCIVL,0,0
+Cube,Original,43,GCIVL,3,1
+Cube,Original,44,GCIVL,1,1
+Cube,Original,45,GCIVL,22,1
+Cube,Original,46,GCIVL,8,1
+Cube,Original,47,GCIVL,23,1
+Cube,Original,48,GCIVL,1,1
+Cube,Original,49,GCIVL,1,1
+Cube,Original,50,GCIVL,1,1
+Cube,Original,1,PLDM,0,0
+Cube,Original,2,PLDM,0,0
+Cube,Original,3,PLDM,1,1
+Cube,Original,4,PLDM,1,1
+Cube,Original,5,PLDM,7,1
+Cube,Original,6,PLDM,12,1
+Cube,Original,7,PLDM,0,0
+Cube,Original,8,PLDM,0,0
+Cube,Original,9,PLDM,1,1
+Cube,Original,10,PLDM,0,0
+Cube,Original,11,PLDM,2,1
+Cube,Original,12,PLDM,0,0
+Cube,Original,13,PLDM,0,0
+Cube,Original,14,PLDM,1,1
+Cube,Original,15,PLDM,0,0
+Cube,Original,16,PLDM,1,1
+Cube,Original,17,PLDM,0,0
+Cube,Original,18,PLDM,0,0
+Cube,Original,19,PLDM,1,1
+Cube,Original,20,PLDM,0,0
+Cube,Original,21,PLDM,1,1
+Cube,Original,22,PLDM,1,1
+Cube,Original,23,PLDM,0,0
+Cube,Original,24,PLDM,24,1
+Cube,Original,25,PLDM,16,1
+Cube,Original,26,PLDM,0,0
+Cube,Original,27,PLDM,0,0
+Cube,Original,28,PLDM,0,0
+Cube,Original,29,PLDM,1,1
+Cube,Original,30,PLDM,0,0
+Cube,Original,31,PLDM,1,1
+Cube,Original,32,PLDM,0,0
+Cube,Original,33,PLDM,0,0
+Cube,Original,34,PLDM,1,1
+Cube,Original,35,PLDM,4,1
+Cube,Original,36,PLDM,7,1
+Cube,Original,37,PLDM,3,1
+Cube,Original,38,PLDM,5,1
+Cube,Original,39,PLDM,0,0
+Cube,Original,40,PLDM,1,1
+Cube,Original,41,PLDM,1,1
+Cube,Original,42,PLDM,6,1
+Cube,Original,43,PLDM,2,1
+Cube,Original,44,PLDM,1,1
+Cube,Original,45,PLDM,10,1
+Cube,Original,46,PLDM,7,1
+Cube,Original,47,PLDM,0,0
+Cube,Original,48,PLDM,1,1
+Cube,Original,49,PLDM,1,1
+Cube,Original,50,PLDM,1,1
+Cube,Original,1,LeWM,25,1
+Cube,Original,2,LeWM,0,0
+Cube,Original,3,LeWM,1,1
+Cube,Original,4,LeWM,1,1
+Cube,Original,5,LeWM,2,1
+Cube,Original,6,LeWM,0,0
+Cube,Original,7,LeWM,22,1
+Cube,Original,8,LeWM,19,1
+Cube,Original,9,LeWM,1,1
+Cube,Original,10,LeWM,0,0
+Cube,Original,11,LeWM,2,1
+Cube,Original,12,LeWM,0,0
+Cube,Original,13,LeWM,8,1
+Cube,Original,14,LeWM,1,1
+Cube,Original,15,LeWM,0,0
+Cube,Original,16,LeWM,1,1
+Cube,Original,17,LeWM,23,1
+Cube,Original,18,LeWM,0,0
+Cube,Original,19,LeWM,1,1
+Cube,Original,20,LeWM,4,1
+Cube,Original,21,LeWM,1,1
+Cube,Original,22,LeWM,1,1
+Cube,Original,23,LeWM,0,0
+Cube,Original,24,LeWM,23,1
+Cube,Original,25,LeWM,0,0
+Cube,Original,26,LeWM,13,1
+Cube,Original,27,LeWM,24,1
+Cube,Original,28,LeWM,0,0
+Cube,Original,29,LeWM,1,1
+Cube,Original,30,LeWM,19,1
+Cube,Original,31,LeWM,1,1
+Cube,Original,32,LeWM,24,1
+Cube,Original,33,LeWM,25,1
+Cube,Original,34,LeWM,1,1
+Cube,Original,35,LeWM,0,0
+Cube,Original,36,LeWM,6,1
+Cube,Original,37,LeWM,4,1
+Cube,Original,38,LeWM,3,1
+Cube,Original,39,LeWM,0,0
+Cube,Original,40,LeWM,1,1
+Cube,Original,41,LeWM,1,1
+Cube,Original,42,LeWM,12,1
+Cube,Original,43,LeWM,3,1
+Cube,Original,44,LeWM,3,1
+Cube,Original,45,LeWM,17,1
+Cube,Original,46,LeWM,4,1
+Cube,Original,47,LeWM,25,1
+Cube,Original,48,LeWM,1,1
+Cube,Original,49,LeWM,1,1
+Cube,Original,50,LeWM,1,1
+Cube,Original,1,SM E1,25,1
+Cube,Original,2,SM E1,25,1
+Cube,Original,3,SM E1,1,1
+Cube,Original,4,SM E1,1,1
+Cube,Original,5,SM E1,3,1
+Cube,Original,6,SM E1,18,1
+Cube,Original,7,SM E1,24,1
+Cube,Original,8,SM E1,19,1
+Cube,Original,9,SM E1,1,1
+Cube,Original,10,SM E1,22,1
+Cube,Original,11,SM E1,3,1
+Cube,Original,12,SM E1,0,0
+Cube,Original,13,SM E1,15,1
+Cube,Original,14,SM E1,1,1
+Cube,Original,15,SM E1,0,0
+Cube,Original,16,SM E1,1,1
+Cube,Original,17,SM E1,23,1
+Cube,Original,18,SM E1,0,0
+Cube,Original,19,SM E1,1,1
+Cube,Original,20,SM E1,18,1
+Cube,Original,21,SM E1,1,1
+Cube,Original,22,SM E1,1,1
+Cube,Original,23,SM E1,24,1
+Cube,Original,24,SM E1,22,1
+Cube,Original,25,SM E1,16,1
+Cube,Original,26,SM E1,12,1
+Cube,Original,27,SM E1,24,1
+Cube,Original,28,SM E1,0,0
+Cube,Original,29,SM E1,1,1
+Cube,Original,30,SM E1,17,1
+Cube,Original,31,SM E1,1,1
+Cube,Original,32,SM E1,27,1
+Cube,Original,33,SM E1,24,1
+Cube,Original,34,SM E1,1,1
+Cube,Original,35,SM E1,10,1
+Cube,Original,36,SM E1,9,1
+Cube,Original,37,SM E1,5,1
+Cube,Original,38,SM E1,4,1
+Cube,Original,39,SM E1,0,0
+Cube,Original,40,SM E1,1,1
+Cube,Original,41,SM E1,1,1
+Cube,Original,42,SM E1,17,1
+Cube,Original,43,SM E1,2,1
+Cube,Original,44,SM E1,1,1
+Cube,Original,45,SM E1,18,1
+Cube,Original,46,SM E1,7,1
+Cube,Original,47,SM E1,20,1
+Cube,Original,48,SM E1,1,1
+Cube,Original,49,SM E1,1,1
+Cube,Original,50,SM E1,1,1
+Cube,Original,1,SM E2,25,1
+Cube,Original,2,SM E2,24,1
+Cube,Original,3,SM E2,1,1
+Cube,Original,4,SM E2,1,1
+Cube,Original,5,SM E2,2,1
+Cube,Original,6,SM E2,21,1
+Cube,Original,7,SM E2,25,1
+Cube,Original,8,SM E2,0,0
+Cube,Original,9,SM E2,1,1
+Cube,Original,10,SM E2,23,1
+Cube,Original,11,SM E2,3,1
+Cube,Original,12,SM E2,0,0
+Cube,Original,13,SM E2,17,1
+Cube,Original,14,SM E2,1,1
+Cube,Original,15,SM E2,0,0
+Cube,Original,16,SM E2,1,1
+Cube,Original,17,SM E2,23,1
+Cube,Original,18,SM E2,0,0
+Cube,Original,19,SM E2,1,1
+Cube,Original,20,SM E2,20,1
+Cube,Original,21,SM E2,1,1
+Cube,Original,22,SM E2,1,1
+Cube,Original,23,SM E2,23,1
+Cube,Original,24,SM E2,23,1
+Cube,Original,25,SM E2,0,0
+Cube,Original,26,SM E2,14,1
+Cube,Original,27,SM E2,24,1
+Cube,Original,28,SM E2,0,0
+Cube,Original,29,SM E2,1,1
+Cube,Original,30,SM E2,23,1
+Cube,Original,31,SM E2,1,1
+Cube,Original,32,SM E2,24,1
+Cube,Original,33,SM E2,23,1
+Cube,Original,34,SM E2,1,1
+Cube,Original,35,SM E2,10,1
+Cube,Original,36,SM E2,9,1
+Cube,Original,37,SM E2,5,1
+Cube,Original,38,SM E2,4,1
+Cube,Original,39,SM E2,0,0
+Cube,Original,40,SM E2,1,1
+Cube,Original,41,SM E2,1,1
+Cube,Original,42,SM E2,23,1
+Cube,Original,43,SM E2,2,1
+Cube,Original,44,SM E2,1,1
+Cube,Original,45,SM E2,18,1
+Cube,Original,46,SM E2,15,1
+Cube,Original,47,SM E2,21,1
+Cube,Original,48,SM E2,1,1
+Cube,Original,49,SM E2,1,1
+Cube,Original,50,SM E2,1,1
+Push-T,Generalization,1,Random,0,0
+Push-T,Generalization,2,Random,0,0
+Push-T,Generalization,3,Random,0,0
+Push-T,Generalization,4,Random,0,0
+Push-T,Generalization,5,Random,0,0
+Push-T,Generalization,6,Random,0,0
+Push-T,Generalization,7,Random,0,0
+Push-T,Generalization,8,Random,0,0
+Push-T,Generalization,9,Random,0,0
+Push-T,Generalization,10,Random,0,0
+Push-T,Generalization,11,Random,0,0
+Push-T,Generalization,12,Random,0,0
+Push-T,Generalization,13,Random,0,0
+Push-T,Generalization,14,Random,0,0
+Push-T,Generalization,15,Random,0,0
+Push-T,Generalization,16,Random,0,0
+Push-T,Generalization,17,Random,0,0
+Push-T,Generalization,18,Random,0,0
+Push-T,Generalization,19,Random,0,0
+Push-T,Generalization,20,Random,0,0
+Push-T,Generalization,21,Random,0,0
+Push-T,Generalization,22,Random,0,0
+Push-T,Generalization,23,Random,0,0
+Push-T,Generalization,24,Random,0,0
+Push-T,Generalization,25,Random,0,0
+Push-T,Generalization,26,Random,0,0
+Push-T,Generalization,27,Random,0,0
+Push-T,Generalization,28,Random,0,0
+Push-T,Generalization,29,Random,15,1
+Push-T,Generalization,30,Random,0,0
+Push-T,Generalization,31,Random,0,0
+Push-T,Generalization,32,Random,0,0
+Push-T,Generalization,33,Random,0,0
+Push-T,Generalization,34,Random,0,0
+Push-T,Generalization,35,Random,0,0
+Push-T,Generalization,36,Random,0,0
+Push-T,Generalization,37,Random,0,0
+Push-T,Generalization,38,Random,0,0
+Push-T,Generalization,39,Random,0,0
+Push-T,Generalization,40,Random,0,0
+Push-T,Generalization,41,Random,0,0
+Push-T,Generalization,42,Random,0,0
+Push-T,Generalization,43,Random,0,0
+Push-T,Generalization,44,Random,0,0
+Push-T,Generalization,45,Random,0,0
+Push-T,Generalization,46,Random,0,0
+Push-T,Generalization,47,Random,0,0
+Push-T,Generalization,48,Random,0,0
+Push-T,Generalization,49,Random,0,0
+Push-T,Generalization,50,Random,0,0
+Push-T,Generalization,51,Random,0,0
+Push-T,Generalization,52,Random,0,0
+Push-T,Generalization,53,Random,0,0
+Push-T,Generalization,54,Random,0,0
+Push-T,Generalization,55,Random,0,0
+Push-T,Generalization,56,Random,0,0
+Push-T,Generalization,57,Random,0,0
+Push-T,Generalization,58,Random,0,0
+Push-T,Generalization,59,Random,0,0
+Push-T,Generalization,60,Random,0,0
+Push-T,Generalization,61,Random,0,0
+Push-T,Generalization,62,Random,0,0
+Push-T,Generalization,63,Random,0,0
+Push-T,Generalization,64,Random,0,0
+Push-T,Generalization,65,Random,0,0
+Push-T,Generalization,66,Random,0,0
+Push-T,Generalization,67,Random,0,0
+Push-T,Generalization,68,Random,0,0
+Push-T,Generalization,69,Random,0,0
+Push-T,Generalization,70,Random,0,0
+Push-T,Generalization,71,Random,0,0
+Push-T,Generalization,72,Random,0,0
+Push-T,Generalization,73,Random,0,0
+Push-T,Generalization,74,Random,0,0
+Push-T,Generalization,75,Random,0,0
+Push-T,Generalization,76,Random,0,0
+Push-T,Generalization,77,Random,0,0
+Push-T,Generalization,78,Random,0,0
+Push-T,Generalization,79,Random,0,0
+Push-T,Generalization,80,Random,0,0
+Push-T,Generalization,81,Random,0,0
+Push-T,Generalization,82,Random,0,0
+Push-T,Generalization,83,Random,0,0
+Push-T,Generalization,84,Random,0,0
+Push-T,Generalization,85,Random,0,0
+Push-T,Generalization,86,Random,0,0
+Push-T,Generalization,87,Random,0,0
+Push-T,Generalization,88,Random,0,0
+Push-T,Generalization,89,Random,0,0
+Push-T,Generalization,90,Random,0,0
+Push-T,Generalization,91,Random,0,0
+Push-T,Generalization,92,Random,0,0
+Push-T,Generalization,93,Random,0,0
+Push-T,Generalization,94,Random,0,0
+Push-T,Generalization,95,Random,0,0
+Push-T,Generalization,96,Random,0,0
+Push-T,Generalization,97,Random,0,0
+Push-T,Generalization,98,Random,0,0
+Push-T,Generalization,99,Random,0,0
+Push-T,Generalization,100,Random,0,0
+Push-T,Generalization,1,GCBC,0,0
+Push-T,Generalization,2,GCBC,22,1
+Push-T,Generalization,3,GCBC,18,1
+Push-T,Generalization,4,GCBC,29,1
+Push-T,Generalization,5,GCBC,0,0
+Push-T,Generalization,6,GCBC,0,0
+Push-T,Generalization,7,GCBC,0,0
+Push-T,Generalization,8,GCBC,0,0
+Push-T,Generalization,9,GCBC,0,0
+Push-T,Generalization,10,GCBC,0,0
+Push-T,Generalization,11,GCBC,0,0
+Push-T,Generalization,12,GCBC,0,0
+Push-T,Generalization,13,GCBC,0,0
+Push-T,Generalization,14,GCBC,0,0
+Push-T,Generalization,15,GCBC,0,0
+Push-T,Generalization,16,GCBC,0,0
+Push-T,Generalization,17,GCBC,18,1
+Push-T,Generalization,18,GCBC,0,0
+Push-T,Generalization,19,GCBC,0,0
+Push-T,Generalization,20,GCBC,26,1
+Push-T,Generalization,21,GCBC,0,0
+Push-T,Generalization,22,GCBC,0,0
+Push-T,Generalization,23,GCBC,0,0
+Push-T,Generalization,24,GCBC,0,0
+Push-T,Generalization,25,GCBC,0,0
+Push-T,Generalization,26,GCBC,0,0
+Push-T,Generalization,27,GCBC,0,0
+Push-T,Generalization,28,GCBC,0,0
+Push-T,Generalization,29,GCBC,0,0
+Push-T,Generalization,30,GCBC,0,0
+Push-T,Generalization,31,GCBC,0,0
+Push-T,Generalization,32,GCBC,0,0
+Push-T,Generalization,33,GCBC,0,0
+Push-T,Generalization,34,GCBC,0,0
+Push-T,Generalization,35,GCBC,0,0
+Push-T,Generalization,36,GCBC,21,1
+Push-T,Generalization,37,GCBC,0,0
+Push-T,Generalization,38,GCBC,21,1
+Push-T,Generalization,39,GCBC,0,0
+Push-T,Generalization,40,GCBC,0,0
+Push-T,Generalization,41,GCBC,0,0
+Push-T,Generalization,42,GCBC,0,0
+Push-T,Generalization,43,GCBC,0,0
+Push-T,Generalization,44,GCBC,0,0
+Push-T,Generalization,45,GCBC,21,1
+Push-T,Generalization,46,GCBC,0,0
+Push-T,Generalization,47,GCBC,0,0
+Push-T,Generalization,48,GCBC,0,0
+Push-T,Generalization,49,GCBC,0,0
+Push-T,Generalization,50,GCBC,0,0
+Push-T,Generalization,51,GCBC,0,0
+Push-T,Generalization,52,GCBC,0,0
+Push-T,Generalization,53,GCBC,0,0
+Push-T,Generalization,54,GCBC,0,0
+Push-T,Generalization,55,GCBC,0,0
+Push-T,Generalization,56,GCBC,0,0
+Push-T,Generalization,57,GCBC,0,0
+Push-T,Generalization,58,GCBC,0,0
+Push-T,Generalization,59,GCBC,0,0
+Push-T,Generalization,60,GCBC,0,0
+Push-T,Generalization,61,GCBC,0,0
+Push-T,Generalization,62,GCBC,0,0
+Push-T,Generalization,63,GCBC,0,0
+Push-T,Generalization,64,GCBC,0,0
+Push-T,Generalization,65,GCBC,0,0
+Push-T,Generalization,66,GCBC,0,0
+Push-T,Generalization,67,GCBC,0,0
+Push-T,Generalization,68,GCBC,0,0
+Push-T,Generalization,69,GCBC,0,0
+Push-T,Generalization,70,GCBC,0,0
+Push-T,Generalization,71,GCBC,0,0
+Push-T,Generalization,72,GCBC,0,0
+Push-T,Generalization,73,GCBC,0,0
+Push-T,Generalization,74,GCBC,0,0
+Push-T,Generalization,75,GCBC,0,0
+Push-T,Generalization,76,GCBC,0,0
+Push-T,Generalization,77,GCBC,0,0
+Push-T,Generalization,78,GCBC,0,0
+Push-T,Generalization,79,GCBC,0,0
+Push-T,Generalization,80,GCBC,0,0
+Push-T,Generalization,81,GCBC,26,1
+Push-T,Generalization,82,GCBC,0,0
+Push-T,Generalization,83,GCBC,0,0
+Push-T,Generalization,84,GCBC,0,0
+Push-T,Generalization,85,GCBC,21,1
+Push-T,Generalization,86,GCBC,0,0
+Push-T,Generalization,87,GCBC,0,0
+Push-T,Generalization,88,GCBC,0,0
+Push-T,Generalization,89,GCBC,24,1
+Push-T,Generalization,90,GCBC,0,0
+Push-T,Generalization,91,GCBC,14,1
+Push-T,Generalization,92,GCBC,0,0
+Push-T,Generalization,93,GCBC,0,0
+Push-T,Generalization,94,GCBC,0,0
+Push-T,Generalization,95,GCBC,0,0
+Push-T,Generalization,96,GCBC,0,0
+Push-T,Generalization,97,GCBC,0,0
+Push-T,Generalization,98,GCBC,0,0
+Push-T,Generalization,99,GCBC,0,0
+Push-T,Generalization,100,GCBC,0,0
+Push-T,Generalization,1,GCIQL,0,0
+Push-T,Generalization,2,GCIQL,0,0
+Push-T,Generalization,3,GCIQL,0,0
+Push-T,Generalization,4,GCIQL,0,0
+Push-T,Generalization,5,GCIQL,0,0
+Push-T,Generalization,6,GCIQL,0,0
+Push-T,Generalization,7,GCIQL,0,0
+Push-T,Generalization,8,GCIQL,0,0
+Push-T,Generalization,9,GCIQL,0,0
+Push-T,Generalization,10,GCIQL,0,0
+Push-T,Generalization,11,GCIQL,18,1
+Push-T,Generalization,12,GCIQL,0,0
+Push-T,Generalization,13,GCIQL,0,0
+Push-T,Generalization,14,GCIQL,0,0
+Push-T,Generalization,15,GCIQL,0,0
+Push-T,Generalization,16,GCIQL,0,0
+Push-T,Generalization,17,GCIQL,0,0
+Push-T,Generalization,18,GCIQL,0,0
+Push-T,Generalization,19,GCIQL,0,0
+Push-T,Generalization,20,GCIQL,0,0
+Push-T,Generalization,21,GCIQL,0,0
+Push-T,Generalization,22,GCIQL,0,0
+Push-T,Generalization,23,GCIQL,18,1
+Push-T,Generalization,24,GCIQL,0,0
+Push-T,Generalization,25,GCIQL,0,0
+Push-T,Generalization,26,GCIQL,0,0
+Push-T,Generalization,27,GCIQL,0,0
+Push-T,Generalization,28,GCIQL,0,0
+Push-T,Generalization,29,GCIQL,0,0
+Push-T,Generalization,30,GCIQL,0,0
+Push-T,Generalization,31,GCIQL,0,0
+Push-T,Generalization,32,GCIQL,0,0
+Push-T,Generalization,33,GCIQL,0,0
+Push-T,Generalization,34,GCIQL,0,0
+Push-T,Generalization,35,GCIQL,0,0
+Push-T,Generalization,36,GCIQL,0,0
+Push-T,Generalization,37,GCIQL,0,0
+Push-T,Generalization,38,GCIQL,18,1
+Push-T,Generalization,39,GCIQL,20,1
+Push-T,Generalization,40,GCIQL,0,0
+Push-T,Generalization,41,GCIQL,0,0
+Push-T,Generalization,42,GCIQL,0,0
+Push-T,Generalization,43,GCIQL,0,0
+Push-T,Generalization,44,GCIQL,0,0
+Push-T,Generalization,45,GCIQL,0,0
+Push-T,Generalization,46,GCIQL,0,0
+Push-T,Generalization,47,GCIQL,0,0
+Push-T,Generalization,48,GCIQL,0,0
+Push-T,Generalization,49,GCIQL,0,0
+Push-T,Generalization,50,GCIQL,0,0
+Push-T,Generalization,51,GCIQL,0,0
+Push-T,Generalization,52,GCIQL,0,0
+Push-T,Generalization,53,GCIQL,0,0
+Push-T,Generalization,54,GCIQL,0,0
+Push-T,Generalization,55,GCIQL,0,0
+Push-T,Generalization,56,GCIQL,0,0
+Push-T,Generalization,57,GCIQL,0,0
+Push-T,Generalization,58,GCIQL,0,0
+Push-T,Generalization,59,GCIQL,0,0
+Push-T,Generalization,60,GCIQL,0,0
+Push-T,Generalization,61,GCIQL,0,0
+Push-T,Generalization,62,GCIQL,0,0
+Push-T,Generalization,63,GCIQL,0,0
+Push-T,Generalization,64,GCIQL,0,0
+Push-T,Generalization,65,GCIQL,0,0
+Push-T,Generalization,66,GCIQL,0,0
+Push-T,Generalization,67,GCIQL,0,0
+Push-T,Generalization,68,GCIQL,0,0
+Push-T,Generalization,69,GCIQL,17,1
+Push-T,Generalization,70,GCIQL,23,1
+Push-T,Generalization,71,GCIQL,0,0
+Push-T,Generalization,72,GCIQL,0,0
+Push-T,Generalization,73,GCIQL,0,0
+Push-T,Generalization,74,GCIQL,0,0
+Push-T,Generalization,75,GCIQL,17,1
+Push-T,Generalization,76,GCIQL,12,1
+Push-T,Generalization,77,GCIQL,0,0
+Push-T,Generalization,78,GCIQL,0,0
+Push-T,Generalization,79,GCIQL,0,0
+Push-T,Generalization,80,GCIQL,0,0
+Push-T,Generalization,81,GCIQL,0,0
+Push-T,Generalization,82,GCIQL,0,0
+Push-T,Generalization,83,GCIQL,0,0
+Push-T,Generalization,84,GCIQL,0,0
+Push-T,Generalization,85,GCIQL,19,1
+Push-T,Generalization,86,GCIQL,0,0
+Push-T,Generalization,87,GCIQL,11,1
+Push-T,Generalization,88,GCIQL,0,0
+Push-T,Generalization,89,GCIQL,0,0
+Push-T,Generalization,90,GCIQL,26,1
+Push-T,Generalization,91,GCIQL,14,1
+Push-T,Generalization,92,GCIQL,0,0
+Push-T,Generalization,93,GCIQL,0,0
+Push-T,Generalization,94,GCIQL,29,1
+Push-T,Generalization,95,GCIQL,15,1
+Push-T,Generalization,96,GCIQL,0,0
+Push-T,Generalization,97,GCIQL,0,0
+Push-T,Generalization,98,GCIQL,0,0
+Push-T,Generalization,99,GCIQL,0,0
+Push-T,Generalization,100,GCIQL,0,0
+Push-T,Generalization,1,GCIVL,0,0
+Push-T,Generalization,2,GCIVL,0,0
+Push-T,Generalization,3,GCIVL,20,1
+Push-T,Generalization,4,GCIVL,20,1
+Push-T,Generalization,5,GCIVL,0,0
+Push-T,Generalization,6,GCIVL,0,0
+Push-T,Generalization,7,GCIVL,0,0
+Push-T,Generalization,8,GCIVL,0,0
+Push-T,Generalization,9,GCIVL,17,1
+Push-T,Generalization,10,GCIVL,0,0
+Push-T,Generalization,11,GCIVL,13,1
+Push-T,Generalization,12,GCIVL,0,0
+Push-T,Generalization,13,GCIVL,8,1
+Push-T,Generalization,14,GCIVL,24,1
+Push-T,Generalization,15,GCIVL,24,1
+Push-T,Generalization,16,GCIVL,0,0
+Push-T,Generalization,17,GCIVL,0,0
+Push-T,Generalization,18,GCIVL,0,0
+Push-T,Generalization,19,GCIVL,10,1
+Push-T,Generalization,20,GCIVL,15,1
+Push-T,Generalization,21,GCIVL,0,0
+Push-T,Generalization,22,GCIVL,0,0
+Push-T,Generalization,23,GCIVL,0,0
+Push-T,Generalization,24,GCIVL,0,0
+Push-T,Generalization,25,GCIVL,0,0
+Push-T,Generalization,26,GCIVL,0,0
+Push-T,Generalization,27,GCIVL,0,0
+Push-T,Generalization,28,GCIVL,0,0
+Push-T,Generalization,29,GCIVL,0,0
+Push-T,Generalization,30,GCIVL,0,0
+Push-T,Generalization,31,GCIVL,15,1
+Push-T,Generalization,32,GCIVL,0,0
+Push-T,Generalization,33,GCIVL,0,0
+Push-T,Generalization,34,GCIVL,0,0
+Push-T,Generalization,35,GCIVL,0,0
+Push-T,Generalization,36,GCIVL,13,1
+Push-T,Generalization,37,GCIVL,0,0
+Push-T,Generalization,38,GCIVL,0,0
+Push-T,Generalization,39,GCIVL,0,0
+Push-T,Generalization,40,GCIVL,0,0
+Push-T,Generalization,41,GCIVL,0,0
+Push-T,Generalization,42,GCIVL,0,0
+Push-T,Generalization,43,GCIVL,0,0
+Push-T,Generalization,44,GCIVL,0,0
+Push-T,Generalization,45,GCIVL,18,1
+Push-T,Generalization,46,GCIVL,21,1
+Push-T,Generalization,47,GCIVL,0,0
+Push-T,Generalization,48,GCIVL,20,1
+Push-T,Generalization,49,GCIVL,0,0
+Push-T,Generalization,50,GCIVL,0,0
+Push-T,Generalization,51,GCIVL,22,1
+Push-T,Generalization,52,GCIVL,0,0
+Push-T,Generalization,53,GCIVL,0,0
+Push-T,Generalization,54,GCIVL,0,0
+Push-T,Generalization,55,GCIVL,0,0
+Push-T,Generalization,56,GCIVL,26,1
+Push-T,Generalization,57,GCIVL,0,0
+Push-T,Generalization,58,GCIVL,18,1
+Push-T,Generalization,59,GCIVL,0,0
+Push-T,Generalization,60,GCIVL,0,0
+Push-T,Generalization,61,GCIVL,0,0
+Push-T,Generalization,62,GCIVL,0,0
+Push-T,Generalization,63,GCIVL,19,1
+Push-T,Generalization,64,GCIVL,0,0
+Push-T,Generalization,65,GCIVL,0,0
+Push-T,Generalization,66,GCIVL,20,1
+Push-T,Generalization,67,GCIVL,0,0
+Push-T,Generalization,68,GCIVL,0,0
+Push-T,Generalization,69,GCIVL,20,1
+Push-T,Generalization,70,GCIVL,16,1
+Push-T,Generalization,71,GCIVL,0,0
+Push-T,Generalization,72,GCIVL,0,0
+Push-T,Generalization,73,GCIVL,0,0
+Push-T,Generalization,74,GCIVL,0,0
+Push-T,Generalization,75,GCIVL,0,0
+Push-T,Generalization,76,GCIVL,0,0
+Push-T,Generalization,77,GCIVL,18,1
+Push-T,Generalization,78,GCIVL,0,0
+Push-T,Generalization,79,GCIVL,0,0
+Push-T,Generalization,80,GCIVL,0,0
+Push-T,Generalization,81,GCIVL,15,1
+Push-T,Generalization,82,GCIVL,21,1
+Push-T,Generalization,83,GCIVL,0,0
+Push-T,Generalization,84,GCIVL,21,1
+Push-T,Generalization,85,GCIVL,0,0
+Push-T,Generalization,86,GCIVL,0,0
+Push-T,Generalization,87,GCIVL,13,1
+Push-T,Generalization,88,GCIVL,13,1
+Push-T,Generalization,89,GCIVL,0,0
+Push-T,Generalization,90,GCIVL,0,0
+Push-T,Generalization,91,GCIVL,0,0
+Push-T,Generalization,92,GCIVL,0,0
+Push-T,Generalization,93,GCIVL,0,0
+Push-T,Generalization,94,GCIVL,20,1
+Push-T,Generalization,95,GCIVL,0,0
+Push-T,Generalization,96,GCIVL,28,1
+Push-T,Generalization,97,GCIVL,0,0
+Push-T,Generalization,98,GCIVL,0,0
+Push-T,Generalization,99,GCIVL,0,0
+Push-T,Generalization,100,GCIVL,0,0
+Push-T,Generalization,1,PLDM,10,1
+Push-T,Generalization,2,PLDM,17,1
+Push-T,Generalization,3,PLDM,12,1
+Push-T,Generalization,4,PLDM,14,1
+Push-T,Generalization,5,PLDM,0,0
+Push-T,Generalization,6,PLDM,15,1
+Push-T,Generalization,7,PLDM,0,0
+Push-T,Generalization,8,PLDM,0,0
+Push-T,Generalization,9,PLDM,30,1
+Push-T,Generalization,10,PLDM,0,0
+Push-T,Generalization,11,PLDM,30,1
+Push-T,Generalization,12,PLDM,15,1
+Push-T,Generalization,13,PLDM,12,1
+Push-T,Generalization,14,PLDM,0,0
+Push-T,Generalization,15,PLDM,0,0
+Push-T,Generalization,16,PLDM,12,1
+Push-T,Generalization,17,PLDM,0,0
+Push-T,Generalization,18,PLDM,5,1
+Push-T,Generalization,19,PLDM,15,1
+Push-T,Generalization,20,PLDM,12,1
+Push-T,Generalization,21,PLDM,12,1
+Push-T,Generalization,22,PLDM,13,1
+Push-T,Generalization,23,PLDM,15,1
+Push-T,Generalization,24,PLDM,15,1
+Push-T,Generalization,25,PLDM,0,0
+Push-T,Generalization,26,PLDM,0,0
+Push-T,Generalization,27,PLDM,12,1
+Push-T,Generalization,28,PLDM,13,1
+Push-T,Generalization,29,PLDM,11,1
+Push-T,Generalization,30,PLDM,0,0
+Push-T,Generalization,31,PLDM,27,1
+Push-T,Generalization,32,PLDM,0,0
+Push-T,Generalization,33,PLDM,0,0
+Push-T,Generalization,34,PLDM,0,0
+Push-T,Generalization,35,PLDM,30,1
+Push-T,Generalization,36,PLDM,11,1
+Push-T,Generalization,37,PLDM,0,0
+Push-T,Generalization,38,PLDM,15,1
+Push-T,Generalization,39,PLDM,0,0
+Push-T,Generalization,40,PLDM,14,1
+Push-T,Generalization,41,PLDM,14,1
+Push-T,Generalization,42,PLDM,15,1
+Push-T,Generalization,43,PLDM,0,0
+Push-T,Generalization,44,PLDM,0,0
+Push-T,Generalization,45,PLDM,12,1
+Push-T,Generalization,46,PLDM,0,0
+Push-T,Generalization,47,PLDM,11,1
+Push-T,Generalization,48,PLDM,13,1
+Push-T,Generalization,49,PLDM,15,1
+Push-T,Generalization,50,PLDM,11,1
+Push-T,Generalization,51,PLDM,14,1
+Push-T,Generalization,52,PLDM,15,1
+Push-T,Generalization,53,PLDM,15,1
+Push-T,Generalization,54,PLDM,0,0
+Push-T,Generalization,55,PLDM,13,1
+Push-T,Generalization,56,PLDM,13,1
+Push-T,Generalization,57,PLDM,15,1
+Push-T,Generalization,58,PLDM,17,1
+Push-T,Generalization,59,PLDM,25,1
+Push-T,Generalization,60,PLDM,11,1
+Push-T,Generalization,61,PLDM,27,1
+Push-T,Generalization,62,PLDM,0,0
+Push-T,Generalization,63,PLDM,15,1
+Push-T,Generalization,64,PLDM,12,1
+Push-T,Generalization,65,PLDM,8,1
+Push-T,Generalization,66,PLDM,7,1
+Push-T,Generalization,67,PLDM,0,0
+Push-T,Generalization,68,PLDM,0,0
+Push-T,Generalization,69,PLDM,0,0
+Push-T,Generalization,70,PLDM,10,1
+Push-T,Generalization,71,PLDM,16,1
+Push-T,Generalization,72,PLDM,15,1
+Push-T,Generalization,73,PLDM,0,0
+Push-T,Generalization,74,PLDM,0,0
+Push-T,Generalization,75,PLDM,14,1
+Push-T,Generalization,76,PLDM,16,1
+Push-T,Generalization,77,PLDM,13,1
+Push-T,Generalization,78,PLDM,0,0
+Push-T,Generalization,79,PLDM,0,0
+Push-T,Generalization,80,PLDM,13,1
+Push-T,Generalization,81,PLDM,15,1
+Push-T,Generalization,82,PLDM,14,1
+Push-T,Generalization,83,PLDM,0,0
+Push-T,Generalization,84,PLDM,0,0
+Push-T,Generalization,85,PLDM,30,1
+Push-T,Generalization,86,PLDM,0,0
+Push-T,Generalization,87,PLDM,15,1
+Push-T,Generalization,88,PLDM,18,1
+Push-T,Generalization,89,PLDM,14,1
+Push-T,Generalization,90,PLDM,0,0
+Push-T,Generalization,91,PLDM,13,1
+Push-T,Generalization,92,PLDM,0,0
+Push-T,Generalization,93,PLDM,30,1
+Push-T,Generalization,94,PLDM,25,1
+Push-T,Generalization,95,PLDM,0,0
+Push-T,Generalization,96,PLDM,13,1
+Push-T,Generalization,97,PLDM,14,1
+Push-T,Generalization,98,PLDM,0,0
+Push-T,Generalization,99,PLDM,0,0
+Push-T,Generalization,100,PLDM,10,1
+Push-T,Generalization,1,LeWM,11,1
+Push-T,Generalization,2,LeWM,0,0
+Push-T,Generalization,3,LeWM,15,1
+Push-T,Generalization,4,LeWM,0,0
+Push-T,Generalization,5,LeWM,0,0
+Push-T,Generalization,6,LeWM,13,1
+Push-T,Generalization,7,LeWM,0,0
+Push-T,Generalization,8,LeWM,17,1
+Push-T,Generalization,9,LeWM,29,1
+Push-T,Generalization,10,LeWM,0,0
+Push-T,Generalization,11,LeWM,0,0
+Push-T,Generalization,12,LeWM,13,1
+Push-T,Generalization,13,LeWM,10,1
+Push-T,Generalization,14,LeWM,14,1
+Push-T,Generalization,15,LeWM,14,1
+Push-T,Generalization,16,LeWM,22,1
+Push-T,Generalization,17,LeWM,0,0
+Push-T,Generalization,18,LeWM,0,0
+Push-T,Generalization,19,LeWM,15,1
+Push-T,Generalization,20,LeWM,14,1
+Push-T,Generalization,21,LeWM,15,1
+Push-T,Generalization,22,LeWM,24,1
+Push-T,Generalization,23,LeWM,30,1
+Push-T,Generalization,24,LeWM,30,1
+Push-T,Generalization,25,LeWM,15,1
+Push-T,Generalization,26,LeWM,30,1
+Push-T,Generalization,27,LeWM,0,0
+Push-T,Generalization,28,LeWM,15,1
+Push-T,Generalization,29,LeWM,15,1
+Push-T,Generalization,30,LeWM,0,0
+Push-T,Generalization,31,LeWM,25,1
+Push-T,Generalization,32,LeWM,30,1
+Push-T,Generalization,33,LeWM,12,1
+Push-T,Generalization,34,LeWM,0,0
+Push-T,Generalization,35,LeWM,15,1
+Push-T,Generalization,36,LeWM,15,1
+Push-T,Generalization,37,LeWM,0,0
+Push-T,Generalization,38,LeWM,15,1
+Push-T,Generalization,39,LeWM,15,1
+Push-T,Generalization,40,LeWM,13,1
+Push-T,Generalization,41,LeWM,26,1
+Push-T,Generalization,42,LeWM,23,1
+Push-T,Generalization,43,LeWM,14,1
+Push-T,Generalization,44,LeWM,28,1
+Push-T,Generalization,45,LeWM,0,0
+Push-T,Generalization,46,LeWM,30,1
+Push-T,Generalization,47,LeWM,11,1
+Push-T,Generalization,48,LeWM,0,0
+Push-T,Generalization,49,LeWM,0,0
+Push-T,Generalization,50,LeWM,12,1
+Push-T,Generalization,51,LeWM,0,0
+Push-T,Generalization,52,LeWM,13,1
+Push-T,Generalization,53,LeWM,10,1
+Push-T,Generalization,54,LeWM,0,0
+Push-T,Generalization,55,LeWM,13,1
+Push-T,Generalization,56,LeWM,15,1
+Push-T,Generalization,57,LeWM,15,1
+Push-T,Generalization,58,LeWM,15,1
+Push-T,Generalization,59,LeWM,12,1
+Push-T,Generalization,60,LeWM,11,1
+Push-T,Generalization,61,LeWM,15,1
+Push-T,Generalization,62,LeWM,16,1
+Push-T,Generalization,63,LeWM,14,1
+Push-T,Generalization,64,LeWM,15,1
+Push-T,Generalization,65,LeWM,11,1
+Push-T,Generalization,66,LeWM,6,1
+Push-T,Generalization,67,LeWM,14,1
+Push-T,Generalization,68,LeWM,0,0
+Push-T,Generalization,69,LeWM,12,1
+Push-T,Generalization,70,LeWM,13,1
+Push-T,Generalization,71,LeWM,15,1
+Push-T,Generalization,72,LeWM,14,1
+Push-T,Generalization,73,LeWM,14,1
+Push-T,Generalization,74,LeWM,0,0
+Push-T,Generalization,75,LeWM,29,1
+Push-T,Generalization,76,LeWM,15,1
+Push-T,Generalization,77,LeWM,12,1
+Push-T,Generalization,78,LeWM,15,1
+Push-T,Generalization,79,LeWM,27,1
+Push-T,Generalization,80,LeWM,15,1
+Push-T,Generalization,81,LeWM,29,1
+Push-T,Generalization,82,LeWM,16,1
+Push-T,Generalization,83,LeWM,0,0
+Push-T,Generalization,84,LeWM,0,0
+Push-T,Generalization,85,LeWM,13,1
+Push-T,Generalization,86,LeWM,14,1
+Push-T,Generalization,87,LeWM,16,1
+Push-T,Generalization,88,LeWM,30,1
+Push-T,Generalization,89,LeWM,15,1
+Push-T,Generalization,90,LeWM,16,1
+Push-T,Generalization,91,LeWM,13,1
+Push-T,Generalization,92,LeWM,0,0
+Push-T,Generalization,93,LeWM,29,1
+Push-T,Generalization,94,LeWM,29,1
+Push-T,Generalization,95,LeWM,29,1
+Push-T,Generalization,96,LeWM,27,1
+Push-T,Generalization,97,LeWM,0,0
+Push-T,Generalization,98,LeWM,13,1
+Push-T,Generalization,99,LeWM,15,1
+Push-T,Generalization,100,LeWM,16,1
+Push-T,Generalization,1,SM E1,14,1
+Push-T,Generalization,2,SM E1,0,0
+Push-T,Generalization,3,SM E1,11,1
+Push-T,Generalization,4,SM E1,30,1
+Push-T,Generalization,5,SM E1,16,1
+Push-T,Generalization,6,SM E1,0,0
+Push-T,Generalization,7,SM E1,0,0
+Push-T,Generalization,8,SM E1,14,1
+Push-T,Generalization,9,SM E1,16,1
+Push-T,Generalization,10,SM E1,0,0
+Push-T,Generalization,11,SM E1,0,0
+Push-T,Generalization,12,SM E1,0,0
+Push-T,Generalization,13,SM E1,0,0
+Push-T,Generalization,14,SM E1,15,1
+Push-T,Generalization,15,SM E1,0,0
+Push-T,Generalization,16,SM E1,15,1
+Push-T,Generalization,17,SM E1,15,1
+Push-T,Generalization,18,SM E1,0,0
+Push-T,Generalization,19,SM E1,15,1
+Push-T,Generalization,20,SM E1,14,1
+Push-T,Generalization,21,SM E1,0,0
+Push-T,Generalization,22,SM E1,13,1
+Push-T,Generalization,23,SM E1,13,1
+Push-T,Generalization,24,SM E1,15,1
+Push-T,Generalization,25,SM E1,14,1
+Push-T,Generalization,26,SM E1,0,0
+Push-T,Generalization,27,SM E1,0,0
+Push-T,Generalization,28,SM E1,16,1
+Push-T,Generalization,29,SM E1,11,1
+Push-T,Generalization,30,SM E1,12,1
+Push-T,Generalization,31,SM E1,0,0
+Push-T,Generalization,32,SM E1,12,1
+Push-T,Generalization,33,SM E1,0,0
+Push-T,Generalization,34,SM E1,0,0
+Push-T,Generalization,35,SM E1,0,0
+Push-T,Generalization,36,SM E1,25,1
+Push-T,Generalization,37,SM E1,12,1
+Push-T,Generalization,38,SM E1,16,1
+Push-T,Generalization,39,SM E1,0,0
+Push-T,Generalization,40,SM E1,15,1
+Push-T,Generalization,41,SM E1,14,1
+Push-T,Generalization,42,SM E1,0,0
+Push-T,Generalization,43,SM E1,0,0
+Push-T,Generalization,44,SM E1,15,1
+Push-T,Generalization,45,SM E1,18,1
+Push-T,Generalization,46,SM E1,13,1
+Push-T,Generalization,47,SM E1,15,1
+Push-T,Generalization,48,SM E1,12,1
+Push-T,Generalization,49,SM E1,29,1
+Push-T,Generalization,50,SM E1,13,1
+Push-T,Generalization,51,SM E1,0,0
+Push-T,Generalization,52,SM E1,22,1
+Push-T,Generalization,53,SM E1,12,1
+Push-T,Generalization,54,SM E1,12,1
+Push-T,Generalization,55,SM E1,27,1
+Push-T,Generalization,56,SM E1,29,1
+Push-T,Generalization,57,SM E1,28,1
+Push-T,Generalization,58,SM E1,0,0
+Push-T,Generalization,59,SM E1,16,1
+Push-T,Generalization,60,SM E1,14,1
+Push-T,Generalization,61,SM E1,14,1
+Push-T,Generalization,62,SM E1,15,1
+Push-T,Generalization,63,SM E1,15,1
+Push-T,Generalization,64,SM E1,14,1
+Push-T,Generalization,65,SM E1,0,0
+Push-T,Generalization,66,SM E1,12,1
+Push-T,Generalization,67,SM E1,15,1
+Push-T,Generalization,68,SM E1,29,1
+Push-T,Generalization,69,SM E1,14,1
+Push-T,Generalization,70,SM E1,0,0
+Push-T,Generalization,71,SM E1,15,1
+Push-T,Generalization,72,SM E1,29,1
+Push-T,Generalization,73,SM E1,0,0
+Push-T,Generalization,74,SM E1,14,1
+Push-T,Generalization,75,SM E1,15,1
+Push-T,Generalization,76,SM E1,29,1
+Push-T,Generalization,77,SM E1,13,1
+Push-T,Generalization,78,SM E1,14,1
+Push-T,Generalization,79,SM E1,0,0
+Push-T,Generalization,80,SM E1,0,0
+Push-T,Generalization,81,SM E1,14,1
+Push-T,Generalization,82,SM E1,16,1
+Push-T,Generalization,83,SM E1,16,1
+Push-T,Generalization,84,SM E1,0,0
+Push-T,Generalization,85,SM E1,27,1
+Push-T,Generalization,86,SM E1,0,0
+Push-T,Generalization,87,SM E1,13,1
+Push-T,Generalization,88,SM E1,28,1
+Push-T,Generalization,89,SM E1,15,1
+Push-T,Generalization,90,SM E1,0,0
+Push-T,Generalization,91,SM E1,14,1
+Push-T,Generalization,92,SM E1,0,0
+Push-T,Generalization,93,SM E1,14,1
+Push-T,Generalization,94,SM E1,30,1
+Push-T,Generalization,95,SM E1,18,1
+Push-T,Generalization,96,SM E1,14,1
+Push-T,Generalization,97,SM E1,29,1
+Push-T,Generalization,98,SM E1,13,1
+Push-T,Generalization,99,SM E1,0,0
+Push-T,Generalization,100,SM E1,15,1
+Push-T,Generalization,1,SM E2,13,1
+Push-T,Generalization,2,SM E2,30,1
+Push-T,Generalization,3,SM E2,11,1
+Push-T,Generalization,4,SM E2,0,0
+Push-T,Generalization,5,SM E2,13,1
+Push-T,Generalization,6,SM E2,15,1
+Push-T,Generalization,7,SM E2,0,0
+Push-T,Generalization,8,SM E2,14,1
+Push-T,Generalization,9,SM E2,15,1
+Push-T,Generalization,10,SM E2,28,1
+Push-T,Generalization,11,SM E2,15,1
+Push-T,Generalization,12,SM E2,0,0
+Push-T,Generalization,13,SM E2,13,1
+Push-T,Generalization,14,SM E2,0,0
+Push-T,Generalization,15,SM E2,30,1
+Push-T,Generalization,16,SM E2,15,1
+Push-T,Generalization,17,SM E2,0,0
+Push-T,Generalization,18,SM E2,0,0
+Push-T,Generalization,19,SM E2,0,0
+Push-T,Generalization,20,SM E2,13,1
+Push-T,Generalization,21,SM E2,0,0
+Push-T,Generalization,22,SM E2,13,1
+Push-T,Generalization,23,SM E2,14,1
+Push-T,Generalization,24,SM E2,14,1
+Push-T,Generalization,25,SM E2,14,1
+Push-T,Generalization,26,SM E2,0,0
+Push-T,Generalization,27,SM E2,0,0
+Push-T,Generalization,28,SM E2,16,1
+Push-T,Generalization,29,SM E2,11,1
+Push-T,Generalization,30,SM E2,30,1
+Push-T,Generalization,31,SM E2,29,1
+Push-T,Generalization,32,SM E2,12,1
+Push-T,Generalization,33,SM E2,13,1
+Push-T,Generalization,34,SM E2,15,1
+Push-T,Generalization,35,SM E2,0,0
+Push-T,Generalization,36,SM E2,14,1
+Push-T,Generalization,37,SM E2,0,0
+Push-T,Generalization,38,SM E2,30,1
+Push-T,Generalization,39,SM E2,16,1
+Push-T,Generalization,40,SM E2,15,1
+Push-T,Generalization,41,SM E2,0,0
+Push-T,Generalization,42,SM E2,30,1
+Push-T,Generalization,43,SM E2,0,0
+Push-T,Generalization,44,SM E2,15,1
+Push-T,Generalization,45,SM E2,16,1
+Push-T,Generalization,46,SM E2,16,1
+Push-T,Generalization,47,SM E2,0,0
+Push-T,Generalization,48,SM E2,14,1
+Push-T,Generalization,49,SM E2,29,1
+Push-T,Generalization,50,SM E2,12,1
+Push-T,Generalization,51,SM E2,30,1
+Push-T,Generalization,52,SM E2,15,1
+Push-T,Generalization,53,SM E2,15,1
+Push-T,Generalization,54,SM E2,14,1
+Push-T,Generalization,55,SM E2,15,1
+Push-T,Generalization,56,SM E2,28,1
+Push-T,Generalization,57,SM E2,16,1
+Push-T,Generalization,58,SM E2,0,0
+Push-T,Generalization,59,SM E2,30,1
+Push-T,Generalization,60,SM E2,14,1
+Push-T,Generalization,61,SM E2,14,1
+Push-T,Generalization,62,SM E2,14,1
+Push-T,Generalization,63,SM E2,15,1
+Push-T,Generalization,64,SM E2,14,1
+Push-T,Generalization,65,SM E2,15,1
+Push-T,Generalization,66,SM E2,25,1
+Push-T,Generalization,67,SM E2,14,1
+Push-T,Generalization,68,SM E2,0,0
+Push-T,Generalization,69,SM E2,14,1
+Push-T,Generalization,70,SM E2,10,1
+Push-T,Generalization,71,SM E2,15,1
+Push-T,Generalization,72,SM E2,29,1
+Push-T,Generalization,73,SM E2,0,0
+Push-T,Generalization,74,SM E2,0,0
+Push-T,Generalization,75,SM E2,15,1
+Push-T,Generalization,76,SM E2,16,1
+Push-T,Generalization,77,SM E2,14,1
+Push-T,Generalization,78,SM E2,30,1
+Push-T,Generalization,79,SM E2,0,0
+Push-T,Generalization,80,SM E2,0,0
+Push-T,Generalization,81,SM E2,15,1
+Push-T,Generalization,82,SM E2,16,1
+Push-T,Generalization,83,SM E2,0,0
+Push-T,Generalization,84,SM E2,15,1
+Push-T,Generalization,85,SM E2,16,1
+Push-T,Generalization,86,SM E2,0,0
+Push-T,Generalization,87,SM E2,12,1
+Push-T,Generalization,88,SM E2,30,1
+Push-T,Generalization,89,SM E2,0,0
+Push-T,Generalization,90,SM E2,0,0
+Push-T,Generalization,91,SM E2,14,1
+Push-T,Generalization,92,SM E2,0,0
+Push-T,Generalization,93,SM E2,14,1
+Push-T,Generalization,94,SM E2,17,1
+Push-T,Generalization,95,SM E2,14,1
+Push-T,Generalization,96,SM E2,14,1
+Push-T,Generalization,97,SM E2,15,1
+Push-T,Generalization,98,SM E2,14,1
+Push-T,Generalization,99,SM E2,0,0
+Push-T,Generalization,100,SM E2,15,1
+Two-Room,Generalization,1,Random,0,0
+Two-Room,Generalization,2,Random,0,0
+Two-Room,Generalization,3,Random,0,0
+Two-Room,Generalization,4,Random,0,0
+Two-Room,Generalization,5,Random,0,0
+Two-Room,Generalization,6,Random,0,0
+Two-Room,Generalization,7,Random,0,0
+Two-Room,Generalization,8,Random,0,0
+Two-Room,Generalization,9,Random,0,0
+Two-Room,Generalization,10,Random,0,0
+Two-Room,Generalization,11,Random,0,0
+Two-Room,Generalization,12,Random,0,0
+Two-Room,Generalization,13,Random,0,0
+Two-Room,Generalization,14,Random,0,0
+Two-Room,Generalization,15,Random,30,1
+Two-Room,Generalization,16,Random,0,0
+Two-Room,Generalization,17,Random,0,0
+Two-Room,Generalization,18,Random,0,0
+Two-Room,Generalization,19,Random,0,0
+Two-Room,Generalization,20,Random,0,0
+Two-Room,Generalization,21,Random,0,0
+Two-Room,Generalization,22,Random,12,1
+Two-Room,Generalization,23,Random,0,0
+Two-Room,Generalization,24,Random,0,0
+Two-Room,Generalization,25,Random,0,0
+Two-Room,Generalization,26,Random,0,0
+Two-Room,Generalization,27,Random,25,1
+Two-Room,Generalization,28,Random,0,0
+Two-Room,Generalization,29,Random,0,0
+Two-Room,Generalization,30,Random,0,0
+Two-Room,Generalization,31,Random,0,0
+Two-Room,Generalization,32,Random,48,1
+Two-Room,Generalization,33,Random,0,0
+Two-Room,Generalization,34,Random,0,0
+Two-Room,Generalization,35,Random,0,0
+Two-Room,Generalization,36,Random,0,0
+Two-Room,Generalization,37,Random,0,0
+Two-Room,Generalization,38,Random,0,0
+Two-Room,Generalization,39,Random,0,0
+Two-Room,Generalization,40,Random,0,0
+Two-Room,Generalization,41,Random,0,0
+Two-Room,Generalization,42,Random,48,1
+Two-Room,Generalization,43,Random,0,0
+Two-Room,Generalization,44,Random,0,0
+Two-Room,Generalization,45,Random,0,0
+Two-Room,Generalization,46,Random,0,0
+Two-Room,Generalization,47,Random,0,0
+Two-Room,Generalization,48,Random,37,1
+Two-Room,Generalization,49,Random,0,0
+Two-Room,Generalization,50,Random,0,0
+Two-Room,Generalization,51,Random,0,0
+Two-Room,Generalization,52,Random,0,0
+Two-Room,Generalization,53,Random,0,0
+Two-Room,Generalization,54,Random,0,0
+Two-Room,Generalization,55,Random,0,0
+Two-Room,Generalization,56,Random,0,0
+Two-Room,Generalization,57,Random,0,0
+Two-Room,Generalization,58,Random,0,0
+Two-Room,Generalization,59,Random,0,0
+Two-Room,Generalization,60,Random,0,0
+Two-Room,Generalization,61,Random,0,0
+Two-Room,Generalization,62,Random,0,0
+Two-Room,Generalization,63,Random,0,0
+Two-Room,Generalization,64,Random,0,0
+Two-Room,Generalization,65,Random,0,0
+Two-Room,Generalization,66,Random,0,0
+Two-Room,Generalization,67,Random,0,0
+Two-Room,Generalization,68,Random,0,0
+Two-Room,Generalization,69,Random,0,0
+Two-Room,Generalization,70,Random,0,0
+Two-Room,Generalization,71,Random,0,0
+Two-Room,Generalization,72,Random,0,0
+Two-Room,Generalization,73,Random,0,0
+Two-Room,Generalization,74,Random,0,0
+Two-Room,Generalization,75,Random,0,0
+Two-Room,Generalization,76,Random,0,0
+Two-Room,Generalization,77,Random,0,0
+Two-Room,Generalization,78,Random,0,0
+Two-Room,Generalization,79,Random,0,0
+Two-Room,Generalization,80,Random,0,0
+Two-Room,Generalization,81,Random,0,0
+Two-Room,Generalization,82,Random,0,0
+Two-Room,Generalization,83,Random,0,0
+Two-Room,Generalization,84,Random,0,0
+Two-Room,Generalization,85,Random,0,0
+Two-Room,Generalization,86,Random,0,0
+Two-Room,Generalization,87,Random,0,0
+Two-Room,Generalization,88,Random,0,0
+Two-Room,Generalization,89,Random,0,0
+Two-Room,Generalization,90,Random,0,0
+Two-Room,Generalization,91,Random,0,0
+Two-Room,Generalization,92,Random,0,0
+Two-Room,Generalization,93,Random,0,0
+Two-Room,Generalization,94,Random,0,0
+Two-Room,Generalization,95,Random,0,0
+Two-Room,Generalization,96,Random,0,0
+Two-Room,Generalization,97,Random,0,0
+Two-Room,Generalization,98,Random,0,0
+Two-Room,Generalization,99,Random,0,0
+Two-Room,Generalization,100,Random,0,0
+Two-Room,Generalization,1,GCBC,26,1
+Two-Room,Generalization,2,GCBC,21,1
+Two-Room,Generalization,3,GCBC,9,1
+Two-Room,Generalization,4,GCBC,34,1
+Two-Room,Generalization,5,GCBC,13,1
+Two-Room,Generalization,6,GCBC,14,1
+Two-Room,Generalization,7,GCBC,34,1
+Two-Room,Generalization,8,GCBC,29,1
+Two-Room,Generalization,9,GCBC,32,1
+Two-Room,Generalization,10,GCBC,36,1
+Two-Room,Generalization,11,GCBC,33,1
+Two-Room,Generalization,12,GCBC,8,1
+Two-Room,Generalization,13,GCBC,28,1
+Two-Room,Generalization,14,GCBC,26,1
+Two-Room,Generalization,15,GCBC,11,1
+Two-Room,Generalization,16,GCBC,18,1
+Two-Room,Generalization,17,GCBC,14,1
+Two-Room,Generalization,18,GCBC,21,1
+Two-Room,Generalization,19,GCBC,12,1
+Two-Room,Generalization,20,GCBC,25,1
+Two-Room,Generalization,21,GCBC,8,1
+Two-Room,Generalization,22,GCBC,8,1
+Two-Room,Generalization,23,GCBC,30,1
+Two-Room,Generalization,24,GCBC,32,1
+Two-Room,Generalization,25,GCBC,46,1
+Two-Room,Generalization,26,GCBC,26,1
+Two-Room,Generalization,27,GCBC,12,1
+Two-Room,Generalization,28,GCBC,22,1
+Two-Room,Generalization,29,GCBC,7,1
+Two-Room,Generalization,30,GCBC,31,1
+Two-Room,Generalization,31,GCBC,35,1
+Two-Room,Generalization,32,GCBC,10,1
+Two-Room,Generalization,33,GCBC,23,1
+Two-Room,Generalization,34,GCBC,9,1
+Two-Room,Generalization,35,GCBC,12,1
+Two-Room,Generalization,36,GCBC,11,1
+Two-Room,Generalization,37,GCBC,24,1
+Two-Room,Generalization,38,GCBC,22,1
+Two-Room,Generalization,39,GCBC,35,1
+Two-Room,Generalization,40,GCBC,35,1
+Two-Room,Generalization,41,GCBC,20,1
+Two-Room,Generalization,42,GCBC,9,1
+Two-Room,Generalization,43,GCBC,30,1
+Two-Room,Generalization,44,GCBC,28,1
+Two-Room,Generalization,45,GCBC,37,1
+Two-Room,Generalization,46,GCBC,16,1
+Two-Room,Generalization,47,GCBC,32,1
+Two-Room,Generalization,48,GCBC,7,1
+Two-Room,Generalization,49,GCBC,39,1
+Two-Room,Generalization,50,GCBC,21,1
+Two-Room,Generalization,51,GCBC,31,1
+Two-Room,Generalization,52,GCBC,41,1
+Two-Room,Generalization,53,GCBC,38,1
+Two-Room,Generalization,54,GCBC,37,1
+Two-Room,Generalization,55,GCBC,25,1
+Two-Room,Generalization,56,GCBC,40,1
+Two-Room,Generalization,57,GCBC,41,1
+Two-Room,Generalization,58,GCBC,21,1
+Two-Room,Generalization,59,GCBC,22,1
+Two-Room,Generalization,60,GCBC,35,1
+Two-Room,Generalization,61,GCBC,30,1
+Two-Room,Generalization,62,GCBC,33,1
+Two-Room,Generalization,63,GCBC,24,1
+Two-Room,Generalization,64,GCBC,37,1
+Two-Room,Generalization,65,GCBC,49,1
+Two-Room,Generalization,66,GCBC,40,1
+Two-Room,Generalization,67,GCBC,42,1
+Two-Room,Generalization,68,GCBC,25,1
+Two-Room,Generalization,69,GCBC,31,1
+Two-Room,Generalization,70,GCBC,26,1
+Two-Room,Generalization,71,GCBC,30,1
+Two-Room,Generalization,72,GCBC,20,1
+Two-Room,Generalization,73,GCBC,34,1
+Two-Room,Generalization,74,GCBC,25,1
+Two-Room,Generalization,75,GCBC,39,1
+Two-Room,Generalization,76,GCBC,33,1
+Two-Room,Generalization,77,GCBC,40,1
+Two-Room,Generalization,78,GCBC,37,1
+Two-Room,Generalization,79,GCBC,36,1
+Two-Room,Generalization,80,GCBC,40,1
+Two-Room,Generalization,81,GCBC,37,1
+Two-Room,Generalization,82,GCBC,35,1
+Two-Room,Generalization,83,GCBC,37,1
+Two-Room,Generalization,84,GCBC,37,1
+Two-Room,Generalization,85,GCBC,38,1
+Two-Room,Generalization,86,GCBC,0,0
+Two-Room,Generalization,87,GCBC,33,1
+Two-Room,Generalization,88,GCBC,36,1
+Two-Room,Generalization,89,GCBC,36,1
+Two-Room,Generalization,90,GCBC,33,1
+Two-Room,Generalization,91,GCBC,36,1
+Two-Room,Generalization,92,GCBC,19,1
+Two-Room,Generalization,93,GCBC,0,0
+Two-Room,Generalization,94,GCBC,36,1
+Two-Room,Generalization,95,GCBC,36,1
+Two-Room,Generalization,96,GCBC,38,1
+Two-Room,Generalization,97,GCBC,35,1
+Two-Room,Generalization,98,GCBC,38,1
+Two-Room,Generalization,99,GCBC,24,1
+Two-Room,Generalization,100,GCBC,45,1
+Two-Room,Generalization,1,GCIQL,11,1
+Two-Room,Generalization,2,GCIQL,11,1
+Two-Room,Generalization,3,GCIQL,4,1
+Two-Room,Generalization,4,GCIQL,19,1
+Two-Room,Generalization,5,GCIQL,7,1
+Two-Room,Generalization,6,GCIQL,5,1
+Two-Room,Generalization,7,GCIQL,16,1
+Two-Room,Generalization,8,GCIQL,13,1
+Two-Room,Generalization,9,GCIQL,17,1
+Two-Room,Generalization,10,GCIQL,17,1
+Two-Room,Generalization,11,GCIQL,16,1
+Two-Room,Generalization,12,GCIQL,5,1
+Two-Room,Generalization,13,GCIQL,13,1
+Two-Room,Generalization,14,GCIQL,12,1
+Two-Room,Generalization,15,GCIQL,5,1
+Two-Room,Generalization,16,GCIQL,10,1
+Two-Room,Generalization,17,GCIQL,7,1
+Two-Room,Generalization,18,GCIQL,10,1
+Two-Room,Generalization,19,GCIQL,6,1
+Two-Room,Generalization,20,GCIQL,12,1
+Two-Room,Generalization,21,GCIQL,3,1
+Two-Room,Generalization,22,GCIQL,5,1
+Two-Room,Generalization,23,GCIQL,15,1
+Two-Room,Generalization,24,GCIQL,15,1
+Two-Room,Generalization,25,GCIQL,21,1
+Two-Room,Generalization,26,GCIQL,12,1
+Two-Room,Generalization,27,GCIQL,7,1
+Two-Room,Generalization,28,GCIQL,12,1
+Two-Room,Generalization,29,GCIQL,4,1
+Two-Room,Generalization,30,GCIQL,15,1
+Two-Room,Generalization,31,GCIQL,17,1
+Two-Room,Generalization,32,GCIQL,6,1
+Two-Room,Generalization,33,GCIQL,12,1
+Two-Room,Generalization,34,GCIQL,4,1
+Two-Room,Generalization,35,GCIQL,6,1
+Two-Room,Generalization,36,GCIQL,5,1
+Two-Room,Generalization,37,GCIQL,12,1
+Two-Room,Generalization,38,GCIQL,8,1
+Two-Room,Generalization,39,GCIQL,19,1
+Two-Room,Generalization,40,GCIQL,17,1
+Two-Room,Generalization,41,GCIQL,10,1
+Two-Room,Generalization,42,GCIQL,4,1
+Two-Room,Generalization,43,GCIQL,13,1
+Two-Room,Generalization,44,GCIQL,14,1
+Two-Room,Generalization,45,GCIQL,16,1
+Two-Room,Generalization,46,GCIQL,9,1
+Two-Room,Generalization,47,GCIQL,14,1
+Two-Room,Generalization,48,GCIQL,4,1
+Two-Room,Generalization,49,GCIQL,19,1
+Two-Room,Generalization,50,GCIQL,10,1
+Two-Room,Generalization,51,GCIQL,12,1
+Two-Room,Generalization,52,GCIQL,17,1
+Two-Room,Generalization,53,GCIQL,15,1
+Two-Room,Generalization,54,GCIQL,15,1
+Two-Room,Generalization,55,GCIQL,11,1
+Two-Room,Generalization,56,GCIQL,17,1
+Two-Room,Generalization,57,GCIQL,17,1
+Two-Room,Generalization,58,GCIQL,8,1
+Two-Room,Generalization,59,GCIQL,9,1
+Two-Room,Generalization,60,GCIQL,15,1
+Two-Room,Generalization,61,GCIQL,12,1
+Two-Room,Generalization,62,GCIQL,14,1
+Two-Room,Generalization,63,GCIQL,10,1
+Two-Room,Generalization,64,GCIQL,18,1
+Two-Room,Generalization,65,GCIQL,20,1
+Two-Room,Generalization,66,GCIQL,16,1
+Two-Room,Generalization,67,GCIQL,15,1
+Two-Room,Generalization,68,GCIQL,9,1
+Two-Room,Generalization,69,GCIQL,12,1
+Two-Room,Generalization,70,GCIQL,13,1
+Two-Room,Generalization,71,GCIQL,12,1
+Two-Room,Generalization,72,GCIQL,8,1
+Two-Room,Generalization,73,GCIQL,14,1
+Two-Room,Generalization,74,GCIQL,10,1
+Two-Room,Generalization,75,GCIQL,15,1
+Two-Room,Generalization,76,GCIQL,13,1
+Two-Room,Generalization,77,GCIQL,17,1
+Two-Room,Generalization,78,GCIQL,16,1
+Two-Room,Generalization,79,GCIQL,16,1
+Two-Room,Generalization,80,GCIQL,18,1
+Two-Room,Generalization,81,GCIQL,16,1
+Two-Room,Generalization,82,GCIQL,16,1
+Two-Room,Generalization,83,GCIQL,16,1
+Two-Room,Generalization,84,GCIQL,15,1
+Two-Room,Generalization,85,GCIQL,15,1
+Two-Room,Generalization,86,GCIQL,5,1
+Two-Room,Generalization,87,GCIQL,13,1
+Two-Room,Generalization,88,GCIQL,15,1
+Two-Room,Generalization,89,GCIQL,16,1
+Two-Room,Generalization,90,GCIQL,14,1
+Two-Room,Generalization,91,GCIQL,15,1
+Two-Room,Generalization,92,GCIQL,9,1
+Two-Room,Generalization,93,GCIQL,8,1
+Two-Room,Generalization,94,GCIQL,15,1
+Two-Room,Generalization,95,GCIQL,15,1
+Two-Room,Generalization,96,GCIQL,16,1
+Two-Room,Generalization,97,GCIQL,14,1
+Two-Room,Generalization,98,GCIQL,16,1
+Two-Room,Generalization,99,GCIQL,10,1
+Two-Room,Generalization,100,GCIQL,19,1
+Two-Room,Generalization,1,GCIVL,11,1
+Two-Room,Generalization,2,GCIVL,11,1
+Two-Room,Generalization,3,GCIVL,4,1
+Two-Room,Generalization,4,GCIVL,19,1
+Two-Room,Generalization,5,GCIVL,7,1
+Two-Room,Generalization,6,GCIVL,5,1
+Two-Room,Generalization,7,GCIVL,16,1
+Two-Room,Generalization,8,GCIVL,13,1
+Two-Room,Generalization,9,GCIVL,17,1
+Two-Room,Generalization,10,GCIVL,17,1
+Two-Room,Generalization,11,GCIVL,15,1
+Two-Room,Generalization,12,GCIVL,5,1
+Two-Room,Generalization,13,GCIVL,13,1
+Two-Room,Generalization,14,GCIVL,12,1
+Two-Room,Generalization,15,GCIVL,5,1
+Two-Room,Generalization,16,GCIVL,10,1
+Two-Room,Generalization,17,GCIVL,7,1
+Two-Room,Generalization,18,GCIVL,9,1
+Two-Room,Generalization,19,GCIVL,6,1
+Two-Room,Generalization,20,GCIVL,12,1
+Two-Room,Generalization,21,GCIVL,3,1
+Two-Room,Generalization,22,GCIVL,5,1
+Two-Room,Generalization,23,GCIVL,15,1
+Two-Room,Generalization,24,GCIVL,15,1
+Two-Room,Generalization,25,GCIVL,21,1
+Two-Room,Generalization,26,GCIVL,12,1
+Two-Room,Generalization,27,GCIVL,7,1
+Two-Room,Generalization,28,GCIVL,12,1
+Two-Room,Generalization,29,GCIVL,4,1
+Two-Room,Generalization,30,GCIVL,15,1
+Two-Room,Generalization,31,GCIVL,16,1
+Two-Room,Generalization,32,GCIVL,6,1
+Two-Room,Generalization,33,GCIVL,12,1
+Two-Room,Generalization,34,GCIVL,4,1
+Two-Room,Generalization,35,GCIVL,6,1
+Two-Room,Generalization,36,GCIVL,5,1
+Two-Room,Generalization,37,GCIVL,12,1
+Two-Room,Generalization,38,GCIVL,8,1
+Two-Room,Generalization,39,GCIVL,19,1
+Two-Room,Generalization,40,GCIVL,16,1
+Two-Room,Generalization,41,GCIVL,10,1
+Two-Room,Generalization,42,GCIVL,4,1
+Two-Room,Generalization,43,GCIVL,13,1
+Two-Room,Generalization,44,GCIVL,14,1
+Two-Room,Generalization,45,GCIVL,15,1
+Two-Room,Generalization,46,GCIVL,9,1
+Two-Room,Generalization,47,GCIVL,14,1
+Two-Room,Generalization,48,GCIVL,4,1
+Two-Room,Generalization,49,GCIVL,18,1
+Two-Room,Generalization,50,GCIVL,10,1
+Two-Room,Generalization,51,GCIVL,12,1
+Two-Room,Generalization,52,GCIVL,16,1
+Two-Room,Generalization,53,GCIVL,15,1
+Two-Room,Generalization,54,GCIVL,16,1
+Two-Room,Generalization,55,GCIVL,10,1
+Two-Room,Generalization,56,GCIVL,17,1
+Two-Room,Generalization,57,GCIVL,17,1
+Two-Room,Generalization,58,GCIVL,8,1
+Two-Room,Generalization,59,GCIVL,9,1
+Two-Room,Generalization,60,GCIVL,15,1
+Two-Room,Generalization,61,GCIVL,12,1
+Two-Room,Generalization,62,GCIVL,14,1
+Two-Room,Generalization,63,GCIVL,10,1
+Two-Room,Generalization,64,GCIVL,18,1
+Two-Room,Generalization,65,GCIVL,20,1
+Two-Room,Generalization,66,GCIVL,15,1
+Two-Room,Generalization,67,GCIVL,15,1
+Two-Room,Generalization,68,GCIVL,9,1
+Two-Room,Generalization,69,GCIVL,11,1
+Two-Room,Generalization,70,GCIVL,13,1
+Two-Room,Generalization,71,GCIVL,12,1
+Two-Room,Generalization,72,GCIVL,8,1
+Two-Room,Generalization,73,GCIVL,14,1
+Two-Room,Generalization,74,GCIVL,10,1
+Two-Room,Generalization,75,GCIVL,15,1
+Two-Room,Generalization,76,GCIVL,13,1
+Two-Room,Generalization,77,GCIVL,17,1
+Two-Room,Generalization,78,GCIVL,16,1
+Two-Room,Generalization,79,GCIVL,16,1
+Two-Room,Generalization,80,GCIVL,18,1
+Two-Room,Generalization,81,GCIVL,16,1
+Two-Room,Generalization,82,GCIVL,14,1
+Two-Room,Generalization,83,GCIVL,16,1
+Two-Room,Generalization,84,GCIVL,14,1
+Two-Room,Generalization,85,GCIVL,15,1
+Two-Room,Generalization,86,GCIVL,0,0
+Two-Room,Generalization,87,GCIVL,13,1
+Two-Room,Generalization,88,GCIVL,15,1
+Two-Room,Generalization,89,GCIVL,16,1
+Two-Room,Generalization,90,GCIVL,13,1
+Two-Room,Generalization,91,GCIVL,15,1
+Two-Room,Generalization,92,GCIVL,9,1
+Two-Room,Generalization,93,GCIVL,8,1
+Two-Room,Generalization,94,GCIVL,15,1
+Two-Room,Generalization,95,GCIVL,15,1
+Two-Room,Generalization,96,GCIVL,16,1
+Two-Room,Generalization,97,GCIVL,14,1
+Two-Room,Generalization,98,GCIVL,16,1
+Two-Room,Generalization,99,GCIVL,10,1
+Two-Room,Generalization,100,GCIVL,18,1
+Two-Room,Generalization,1,PLDM,20,1
+Two-Room,Generalization,2,PLDM,20,1
+Two-Room,Generalization,3,PLDM,10,1
+Two-Room,Generalization,4,PLDM,0,0
+Two-Room,Generalization,5,PLDM,7,1
+Two-Room,Generalization,6,PLDM,15,1
+Two-Room,Generalization,7,PLDM,0,0
+Two-Room,Generalization,8,PLDM,22,1
+Two-Room,Generalization,9,PLDM,0,0
+Two-Room,Generalization,10,PLDM,33,1
+Two-Room,Generalization,11,PLDM,22,1
+Two-Room,Generalization,12,PLDM,9,1
+Two-Room,Generalization,13,PLDM,0,0
+Two-Room,Generalization,14,PLDM,18,1
+Two-Room,Generalization,15,PLDM,9,1
+Two-Room,Generalization,16,PLDM,0,0
+Two-Room,Generalization,17,PLDM,11,1
+Two-Room,Generalization,18,PLDM,17,1
+Two-Room,Generalization,19,PLDM,20,1
+Two-Room,Generalization,20,PLDM,22,1
+Two-Room,Generalization,21,PLDM,22,1
+Two-Room,Generalization,22,PLDM,15,1
+Two-Room,Generalization,23,PLDM,0,0
+Two-Room,Generalization,24,PLDM,0,0
+Two-Room,Generalization,25,PLDM,0,0
+Two-Room,Generalization,26,PLDM,24,1
+Two-Room,Generalization,27,PLDM,20,1
+Two-Room,Generalization,28,PLDM,42,1
+Two-Room,Generalization,29,PLDM,18,1
+Two-Room,Generalization,30,PLDM,0,0
+Two-Room,Generalization,31,PLDM,23,1
+Two-Room,Generalization,32,PLDM,21,1
+Two-Room,Generalization,33,PLDM,0,0
+Two-Room,Generalization,34,PLDM,22,1
+Two-Room,Generalization,35,PLDM,14,1
+Two-Room,Generalization,36,PLDM,17,1
+Two-Room,Generalization,37,PLDM,0,0
+Two-Room,Generalization,38,PLDM,15,1
+Two-Room,Generalization,39,PLDM,0,0
+Two-Room,Generalization,40,PLDM,22,1
+Two-Room,Generalization,41,PLDM,0,0
+Two-Room,Generalization,42,PLDM,6,1
+Two-Room,Generalization,43,PLDM,44,1
+Two-Room,Generalization,44,PLDM,0,0
+Two-Room,Generalization,45,PLDM,0,0
+Two-Room,Generalization,46,PLDM,13,1
+Two-Room,Generalization,47,PLDM,0,0
+Two-Room,Generalization,48,PLDM,16,1
+Two-Room,Generalization,49,PLDM,0,0
+Two-Room,Generalization,50,PLDM,13,1
+Two-Room,Generalization,51,PLDM,0,0
+Two-Room,Generalization,52,PLDM,48,1
+Two-Room,Generalization,53,PLDM,46,1
+Two-Room,Generalization,54,PLDM,0,0
+Two-Room,Generalization,55,PLDM,0,0
+Two-Room,Generalization,56,PLDM,0,0
+Two-Room,Generalization,57,PLDM,0,0
+Two-Room,Generalization,58,PLDM,0,0
+Two-Room,Generalization,59,PLDM,24,1
+Two-Room,Generalization,60,PLDM,0,0
+Two-Room,Generalization,61,PLDM,19,1
+Two-Room,Generalization,62,PLDM,0,0
+Two-Room,Generalization,63,PLDM,21,1
+Two-Room,Generalization,64,PLDM,0,0
+Two-Room,Generalization,65,PLDM,0,0
+Two-Room,Generalization,66,PLDM,0,0
+Two-Room,Generalization,67,PLDM,0,0
+Two-Room,Generalization,68,PLDM,21,1
+Two-Room,Generalization,69,PLDM,45,1
+Two-Room,Generalization,70,PLDM,19,1
+Two-Room,Generalization,71,PLDM,0,0
+Two-Room,Generalization,72,PLDM,22,1
+Two-Room,Generalization,73,PLDM,0,0
+Two-Room,Generalization,74,PLDM,0,0
+Two-Room,Generalization,75,PLDM,0,0
+Two-Room,Generalization,76,PLDM,41,1
+Two-Room,Generalization,77,PLDM,40,1
+Two-Room,Generalization,78,PLDM,0,0
+Two-Room,Generalization,79,PLDM,0,0
+Two-Room,Generalization,80,PLDM,0,0
+Two-Room,Generalization,81,PLDM,0,0
+Two-Room,Generalization,82,PLDM,0,0
+Two-Room,Generalization,83,PLDM,0,0
+Two-Room,Generalization,84,PLDM,0,0
+Two-Room,Generalization,85,PLDM,0,0
+Two-Room,Generalization,86,PLDM,47,1
+Two-Room,Generalization,87,PLDM,0,0
+Two-Room,Generalization,88,PLDM,0,0
+Two-Room,Generalization,89,PLDM,0,0
+Two-Room,Generalization,90,PLDM,0,0
+Two-Room,Generalization,91,PLDM,0,0
+Two-Room,Generalization,92,PLDM,10,1
+Two-Room,Generalization,93,PLDM,20,1
+Two-Room,Generalization,94,PLDM,0,0
+Two-Room,Generalization,95,PLDM,0,0
+Two-Room,Generalization,96,PLDM,0,0
+Two-Room,Generalization,97,PLDM,0,0
+Two-Room,Generalization,98,PLDM,0,0
+Two-Room,Generalization,99,PLDM,0,0
+Two-Room,Generalization,100,PLDM,0,0
+Two-Room,Generalization,1,LeWM,18,1
+Two-Room,Generalization,2,LeWM,0,0
+Two-Room,Generalization,3,LeWM,7,1
+Two-Room,Generalization,4,LeWM,0,0
+Two-Room,Generalization,5,LeWM,19,1
+Two-Room,Generalization,6,LeWM,8,1
+Two-Room,Generalization,7,LeWM,0,0
+Two-Room,Generalization,8,LeWM,22,1
+Two-Room,Generalization,9,LeWM,0,0
+Two-Room,Generalization,10,LeWM,41,1
+Two-Room,Generalization,11,LeWM,0,0
+Two-Room,Generalization,12,LeWM,21,1
+Two-Room,Generalization,13,LeWM,0,0
+Two-Room,Generalization,14,LeWM,20,1
+Two-Room,Generalization,15,LeWM,16,1
+Two-Room,Generalization,16,LeWM,0,0
+Two-Room,Generalization,17,LeWM,15,1
+Two-Room,Generalization,18,LeWM,16,1
+Two-Room,Generalization,19,LeWM,14,1
+Two-Room,Generalization,20,LeWM,39,1
+Two-Room,Generalization,21,LeWM,7,1
+Two-Room,Generalization,22,LeWM,11,1
+Two-Room,Generalization,23,LeWM,0,0
+Two-Room,Generalization,24,LeWM,0,0
+Two-Room,Generalization,25,LeWM,0,0
+Two-Room,Generalization,26,LeWM,18,1
+Two-Room,Generalization,27,LeWM,13,1
+Two-Room,Generalization,28,LeWM,0,0
+Two-Room,Generalization,29,LeWM,18,1
+Two-Room,Generalization,30,LeWM,0,0
+Two-Room,Generalization,31,LeWM,0,0
+Two-Room,Generalization,32,LeWM,18,1
+Two-Room,Generalization,33,LeWM,0,0
+Two-Room,Generalization,34,LeWM,14,1
+Two-Room,Generalization,35,LeWM,22,1
+Two-Room,Generalization,36,LeWM,14,1
+Two-Room,Generalization,37,LeWM,0,0
+Two-Room,Generalization,38,LeWM,0,0
+Two-Room,Generalization,39,LeWM,0,0
+Two-Room,Generalization,40,LeWM,0,0
+Two-Room,Generalization,41,LeWM,0,0
+Two-Room,Generalization,42,LeWM,9,1
+Two-Room,Generalization,43,LeWM,0,0
+Two-Room,Generalization,44,LeWM,0,0
+Two-Room,Generalization,45,LeWM,0,0
+Two-Room,Generalization,46,LeWM,0,0
+Two-Room,Generalization,47,LeWM,0,0
+Two-Room,Generalization,48,LeWM,8,1
+Two-Room,Generalization,49,LeWM,0,0
+Two-Room,Generalization,50,LeWM,18,1
+Two-Room,Generalization,51,LeWM,35,1
+Two-Room,Generalization,52,LeWM,0,0
+Two-Room,Generalization,53,LeWM,32,1
+Two-Room,Generalization,54,LeWM,0,0
+Two-Room,Generalization,55,LeWM,0,0
+Two-Room,Generalization,56,LeWM,0,0
+Two-Room,Generalization,57,LeWM,0,0
+Two-Room,Generalization,58,LeWM,23,1
+Two-Room,Generalization,59,LeWM,23,1
+Two-Room,Generalization,60,LeWM,0,0
+Two-Room,Generalization,61,LeWM,0,0
+Two-Room,Generalization,62,LeWM,22,1
+Two-Room,Generalization,63,LeWM,23,1
+Two-Room,Generalization,64,LeWM,0,0
+Two-Room,Generalization,65,LeWM,0,0
+Two-Room,Generalization,66,LeWM,0,0
+Two-Room,Generalization,67,LeWM,47,1
+Two-Room,Generalization,68,LeWM,23,1
+Two-Room,Generalization,69,LeWM,42,1
+Two-Room,Generalization,70,LeWM,22,1
+Two-Room,Generalization,71,LeWM,28,1
+Two-Room,Generalization,72,LeWM,0,0
+Two-Room,Generalization,73,LeWM,0,0
+Two-Room,Generalization,74,LeWM,13,1
+Two-Room,Generalization,75,LeWM,0,0
+Two-Room,Generalization,76,LeWM,22,1
+Two-Room,Generalization,77,LeWM,43,1
+Two-Room,Generalization,78,LeWM,0,0
+Two-Room,Generalization,79,LeWM,0,0
+Two-Room,Generalization,80,LeWM,0,0
+Two-Room,Generalization,81,LeWM,0,0
+Two-Room,Generalization,82,LeWM,0,0
+Two-Room,Generalization,83,LeWM,0,0
+Two-Room,Generalization,84,LeWM,26,1
+Two-Room,Generalization,85,LeWM,47,1
+Two-Room,Generalization,86,LeWM,14,1
+Two-Room,Generalization,87,LeWM,0,0
+Two-Room,Generalization,88,LeWM,0,0
+Two-Room,Generalization,89,LeWM,44,1
+Two-Room,Generalization,90,LeWM,0,0
+Two-Room,Generalization,91,LeWM,0,0
+Two-Room,Generalization,92,LeWM,20,1
+Two-Room,Generalization,93,LeWM,21,1
+Two-Room,Generalization,94,LeWM,0,0
+Two-Room,Generalization,95,LeWM,28,1
+Two-Room,Generalization,96,LeWM,0,0
+Two-Room,Generalization,97,LeWM,0,0
+Two-Room,Generalization,98,LeWM,20,1
+Two-Room,Generalization,99,LeWM,0,0
+Two-Room,Generalization,100,LeWM,43,1
+Two-Room,Generalization,1,SM E1,14,1
+Two-Room,Generalization,2,SM E1,15,1
+Two-Room,Generalization,3,SM E1,7,1
+Two-Room,Generalization,4,SM E1,0,0
+Two-Room,Generalization,5,SM E1,21,1
+Two-Room,Generalization,6,SM E1,11,1
+Two-Room,Generalization,7,SM E1,0,0
+Two-Room,Generalization,8,SM E1,22,1
+Two-Room,Generalization,9,SM E1,0,0
+Two-Room,Generalization,10,SM E1,19,1
+Two-Room,Generalization,11,SM E1,24,1
+Two-Room,Generalization,12,SM E1,24,1
+Two-Room,Generalization,13,SM E1,19,1
+Two-Room,Generalization,14,SM E1,20,1
+Two-Room,Generalization,15,SM E1,19,1
+Two-Room,Generalization,16,SM E1,13,1
+Two-Room,Generalization,17,SM E1,7,1
+Two-Room,Generalization,18,SM E1,17,1
+Two-Room,Generalization,19,SM E1,17,1
+Two-Room,Generalization,20,SM E1,23,1
+Two-Room,Generalization,21,SM E1,14,1
+Two-Room,Generalization,22,SM E1,11,1
+Two-Room,Generalization,23,SM E1,23,1
+Two-Room,Generalization,24,SM E1,48,1
+Two-Room,Generalization,25,SM E1,21,1
+Two-Room,Generalization,26,SM E1,23,1
+Two-Room,Generalization,27,SM E1,13,1
+Two-Room,Generalization,28,SM E1,24,1
+Two-Room,Generalization,29,SM E1,22,1
+Two-Room,Generalization,30,SM E1,15,1
+Two-Room,Generalization,31,SM E1,19,1
+Two-Room,Generalization,32,SM E1,22,1
+Two-Room,Generalization,33,SM E1,0,0
+Two-Room,Generalization,34,SM E1,8,1
+Two-Room,Generalization,35,SM E1,20,1
+Two-Room,Generalization,36,SM E1,17,1
+Two-Room,Generalization,37,SM E1,16,1
+Two-Room,Generalization,38,SM E1,21,1
+Two-Room,Generalization,39,SM E1,0,0
+Two-Room,Generalization,40,SM E1,23,1
+Two-Room,Generalization,41,SM E1,15,1
+Two-Room,Generalization,42,SM E1,8,1
+Two-Room,Generalization,43,SM E1,20,1
+Two-Room,Generalization,44,SM E1,24,1
+Two-Room,Generalization,45,SM E1,0,0
+Two-Room,Generalization,46,SM E1,11,1
+Two-Room,Generalization,47,SM E1,0,0
+Two-Room,Generalization,48,SM E1,12,1
+Two-Room,Generalization,49,SM E1,0,0
+Two-Room,Generalization,50,SM E1,22,1
+Two-Room,Generalization,51,SM E1,24,1
+Two-Room,Generalization,52,SM E1,24,1
+Two-Room,Generalization,53,SM E1,23,1
+Two-Room,Generalization,54,SM E1,0,0
+Two-Room,Generalization,55,SM E1,23,1
+Two-Room,Generalization,56,SM E1,22,1
+Two-Room,Generalization,57,SM E1,0,0
+Two-Room,Generalization,58,SM E1,22,1
+Two-Room,Generalization,59,SM E1,24,1
+Two-Room,Generalization,60,SM E1,0,0
+Two-Room,Generalization,61,SM E1,24,1
+Two-Room,Generalization,62,SM E1,20,1
+Two-Room,Generalization,63,SM E1,23,1
+Two-Room,Generalization,64,SM E1,50,1
+Two-Room,Generalization,65,SM E1,23,1
+Two-Room,Generalization,66,SM E1,24,1
+Two-Room,Generalization,67,SM E1,22,1
+Two-Room,Generalization,68,SM E1,22,1
+Two-Room,Generalization,69,SM E1,23,1
+Two-Room,Generalization,70,SM E1,22,1
+Two-Room,Generalization,71,SM E1,22,1
+Two-Room,Generalization,72,SM E1,22,1
+Two-Room,Generalization,73,SM E1,0,0
+Two-Room,Generalization,74,SM E1,17,1
+Two-Room,Generalization,75,SM E1,0,0
+Two-Room,Generalization,76,SM E1,23,1
+Two-Room,Generalization,77,SM E1,23,1
+Two-Room,Generalization,78,SM E1,23,1
+Two-Room,Generalization,79,SM E1,0,0
+Two-Room,Generalization,80,SM E1,0,0
+Two-Room,Generalization,81,SM E1,23,1
+Two-Room,Generalization,82,SM E1,24,1
+Two-Room,Generalization,83,SM E1,22,1
+Two-Room,Generalization,84,SM E1,22,1
+Two-Room,Generalization,85,SM E1,22,1
+Two-Room,Generalization,86,SM E1,22,1
+Two-Room,Generalization,87,SM E1,23,1
+Two-Room,Generalization,88,SM E1,23,1
+Two-Room,Generalization,89,SM E1,22,1
+Two-Room,Generalization,90,SM E1,48,1
+Two-Room,Generalization,91,SM E1,22,1
+Two-Room,Generalization,92,SM E1,19,1
+Two-Room,Generalization,93,SM E1,21,1
+Two-Room,Generalization,94,SM E1,24,1
+Two-Room,Generalization,95,SM E1,23,1
+Two-Room,Generalization,96,SM E1,49,1
+Two-Room,Generalization,97,SM E1,0,0
+Two-Room,Generalization,98,SM E1,22,1
+Two-Room,Generalization,99,SM E1,22,1
+Two-Room,Generalization,100,SM E1,24,1
+Two-Room,Generalization,1,SM E2,16,1
+Two-Room,Generalization,2,SM E2,17,1
+Two-Room,Generalization,3,SM E2,7,1
+Two-Room,Generalization,4,SM E2,0,0
+Two-Room,Generalization,5,SM E2,22,1
+Two-Room,Generalization,6,SM E2,10,1
+Two-Room,Generalization,7,SM E2,0,0
+Two-Room,Generalization,8,SM E2,22,1
+Two-Room,Generalization,9,SM E2,0,0
+Two-Room,Generalization,10,SM E2,18,1
+Two-Room,Generalization,11,SM E2,22,1
+Two-Room,Generalization,12,SM E2,23,1
+Two-Room,Generalization,13,SM E2,19,1
+Two-Room,Generalization,14,SM E2,19,1
+Two-Room,Generalization,15,SM E2,22,1
+Two-Room,Generalization,16,SM E2,10,1
+Two-Room,Generalization,17,SM E2,9,1
+Two-Room,Generalization,18,SM E2,18,1
+Two-Room,Generalization,19,SM E2,10,1
+Two-Room,Generalization,20,SM E2,23,1
+Two-Room,Generalization,21,SM E2,20,1
+Two-Room,Generalization,22,SM E2,7,1
+Two-Room,Generalization,23,SM E2,24,1
+Two-Room,Generalization,24,SM E2,21,1
+Two-Room,Generalization,25,SM E2,21,1
+Two-Room,Generalization,26,SM E2,24,1
+Two-Room,Generalization,27,SM E2,15,1
+Two-Room,Generalization,28,SM E2,23,1
+Two-Room,Generalization,29,SM E2,18,1
+Two-Room,Generalization,30,SM E2,24,1
+Two-Room,Generalization,31,SM E2,19,1
+Two-Room,Generalization,32,SM E2,6,1
+Two-Room,Generalization,33,SM E2,14,1
+Two-Room,Generalization,34,SM E2,13,1
+Two-Room,Generalization,35,SM E2,22,1
+Two-Room,Generalization,36,SM E2,16,1
+Two-Room,Generalization,37,SM E2,15,1
+Two-Room,Generalization,38,SM E2,22,1
+Two-Room,Generalization,39,SM E2,0,0
+Two-Room,Generalization,40,SM E2,23,1
+Two-Room,Generalization,41,SM E2,22,1
+Two-Room,Generalization,42,SM E2,11,1
+Two-Room,Generalization,43,SM E2,14,1
+Two-Room,Generalization,44,SM E2,25,1
+Two-Room,Generalization,45,SM E2,0,0
+Two-Room,Generalization,46,SM E2,24,1
+Two-Room,Generalization,47,SM E2,15,1
+Two-Room,Generalization,48,SM E2,12,1
+Two-Room,Generalization,49,SM E2,0,0
+Two-Room,Generalization,50,SM E2,22,1
+Two-Room,Generalization,51,SM E2,24,1
+Two-Room,Generalization,52,SM E2,24,1
+Two-Room,Generalization,53,SM E2,23,1
+Two-Room,Generalization,54,SM E2,0,0
+Two-Room,Generalization,55,SM E2,22,1
+Two-Room,Generalization,56,SM E2,22,1
+Two-Room,Generalization,57,SM E2,0,0
+Two-Room,Generalization,58,SM E2,23,1
+Two-Room,Generalization,59,SM E2,23,1
+Two-Room,Generalization,60,SM E2,0,0
+Two-Room,Generalization,61,SM E2,23,1
+Two-Room,Generalization,62,SM E2,23,1
+Two-Room,Generalization,63,SM E2,23,1
+Two-Room,Generalization,64,SM E2,24,1
+Two-Room,Generalization,65,SM E2,23,1
+Two-Room,Generalization,66,SM E2,23,1
+Two-Room,Generalization,67,SM E2,22,1
+Two-Room,Generalization,68,SM E2,23,1
+Two-Room,Generalization,69,SM E2,24,1
+Two-Room,Generalization,70,SM E2,23,1
+Two-Room,Generalization,71,SM E2,22,1
+Two-Room,Generalization,72,SM E2,22,1
+Two-Room,Generalization,73,SM E2,23,1
+Two-Room,Generalization,74,SM E2,12,1
+Two-Room,Generalization,75,SM E2,0,0
+Two-Room,Generalization,76,SM E2,23,1
+Two-Room,Generalization,77,SM E2,23,1
+Two-Room,Generalization,78,SM E2,23,1
+Two-Room,Generalization,79,SM E2,0,0
+Two-Room,Generalization,80,SM E2,23,1
+Two-Room,Generalization,81,SM E2,0,0
+Two-Room,Generalization,82,SM E2,22,1
+Two-Room,Generalization,83,SM E2,23,1
+Two-Room,Generalization,84,SM E2,22,1
+Two-Room,Generalization,85,SM E2,22,1
+Two-Room,Generalization,86,SM E2,19,1
+Two-Room,Generalization,87,SM E2,23,1
+Two-Room,Generalization,88,SM E2,22,1
+Two-Room,Generalization,89,SM E2,23,1
+Two-Room,Generalization,90,SM E2,23,1
+Two-Room,Generalization,91,SM E2,22,1
+Two-Room,Generalization,92,SM E2,16,1
+Two-Room,Generalization,93,SM E2,22,1
+Two-Room,Generalization,94,SM E2,24,1
+Two-Room,Generalization,95,SM E2,23,1
+Two-Room,Generalization,96,SM E2,0,0
+Two-Room,Generalization,97,SM E2,23,1
+Two-Room,Generalization,98,SM E2,23,1
+Two-Room,Generalization,99,SM E2,23,1
+Two-Room,Generalization,100,SM E2,23,1
+Reacher,Generalization,1,Random,0,0
+Reacher,Generalization,2,Random,0,0
+Reacher,Generalization,3,Random,0,0
+Reacher,Generalization,4,Random,0,0
+Reacher,Generalization,5,Random,1,1
+Reacher,Generalization,6,Random,0,0
+Reacher,Generalization,7,Random,0,0
+Reacher,Generalization,8,Random,32,1
+Reacher,Generalization,9,Random,0,0
+Reacher,Generalization,10,Random,0,0
+Reacher,Generalization,11,Random,0,0
+Reacher,Generalization,12,Random,0,0
+Reacher,Generalization,13,Random,0,0
+Reacher,Generalization,14,Random,0,0
+Reacher,Generalization,15,Random,0,0
+Reacher,Generalization,16,Random,0,0
+Reacher,Generalization,17,Random,0,0
+Reacher,Generalization,18,Random,0,0
+Reacher,Generalization,19,Random,0,0
+Reacher,Generalization,20,Random,0,0
+Reacher,Generalization,21,Random,0,0
+Reacher,Generalization,22,Random,0,0
+Reacher,Generalization,23,Random,0,0
+Reacher,Generalization,24,Random,0,0
+Reacher,Generalization,25,Random,0,0
+Reacher,Generalization,26,Random,0,0
+Reacher,Generalization,27,Random,0,0
+Reacher,Generalization,28,Random,5,1
+Reacher,Generalization,29,Random,0,0
+Reacher,Generalization,30,Random,0,0
+Reacher,Generalization,31,Random,4,1
+Reacher,Generalization,32,Random,0,0
+Reacher,Generalization,33,Random,0,0
+Reacher,Generalization,34,Random,0,0
+Reacher,Generalization,35,Random,0,0
+Reacher,Generalization,36,Random,0,0
+Reacher,Generalization,37,Random,0,0
+Reacher,Generalization,38,Random,0,0
+Reacher,Generalization,39,Random,0,0
+Reacher,Generalization,40,Random,0,0
+Reacher,Generalization,41,Random,15,1
+Reacher,Generalization,42,Random,0,0
+Reacher,Generalization,43,Random,0,0
+Reacher,Generalization,44,Random,0,0
+Reacher,Generalization,45,Random,0,0
+Reacher,Generalization,46,Random,0,0
+Reacher,Generalization,47,Random,0,0
+Reacher,Generalization,48,Random,0,0
+Reacher,Generalization,49,Random,6,1
+Reacher,Generalization,50,Random,2,1
+Reacher,Generalization,51,Random,0,0
+Reacher,Generalization,52,Random,0,0
+Reacher,Generalization,53,Random,0,0
+Reacher,Generalization,54,Random,0,0
+Reacher,Generalization,55,Random,0,0
+Reacher,Generalization,56,Random,0,0
+Reacher,Generalization,57,Random,0,0
+Reacher,Generalization,58,Random,0,0
+Reacher,Generalization,59,Random,43,1
+Reacher,Generalization,60,Random,0,0
+Reacher,Generalization,61,Random,17,1
+Reacher,Generalization,62,Random,0,0
+Reacher,Generalization,63,Random,0,0
+Reacher,Generalization,64,Random,0,0
+Reacher,Generalization,65,Random,0,0
+Reacher,Generalization,66,Random,0,0
+Reacher,Generalization,67,Random,0,0
+Reacher,Generalization,68,Random,0,0
+Reacher,Generalization,69,Random,0,0
+Reacher,Generalization,70,Random,0,0
+Reacher,Generalization,71,Random,0,0
+Reacher,Generalization,72,Random,0,0
+Reacher,Generalization,73,Random,0,0
+Reacher,Generalization,74,Random,0,0
+Reacher,Generalization,75,Random,0,0
+Reacher,Generalization,76,Random,0,0
+Reacher,Generalization,77,Random,0,0
+Reacher,Generalization,78,Random,0,0
+Reacher,Generalization,79,Random,0,0
+Reacher,Generalization,80,Random,0,0
+Reacher,Generalization,81,Random,0,0
+Reacher,Generalization,82,Random,12,1
+Reacher,Generalization,83,Random,0,0
+Reacher,Generalization,84,Random,0,0
+Reacher,Generalization,85,Random,7,1
+Reacher,Generalization,86,Random,0,0
+Reacher,Generalization,87,Random,0,0
+Reacher,Generalization,88,Random,0,0
+Reacher,Generalization,89,Random,0,0
+Reacher,Generalization,90,Random,0,0
+Reacher,Generalization,91,Random,0,0
+Reacher,Generalization,92,Random,0,0
+Reacher,Generalization,93,Random,0,0
+Reacher,Generalization,94,Random,1,1
+Reacher,Generalization,95,Random,0,0
+Reacher,Generalization,96,Random,0,0
+Reacher,Generalization,97,Random,0,0
+Reacher,Generalization,98,Random,0,0
+Reacher,Generalization,99,Random,0,0
+Reacher,Generalization,100,Random,0,0
+Reacher,Generalization,1,PLDM,24,1
+Reacher,Generalization,2,PLDM,23,1
+Reacher,Generalization,3,PLDM,25,1
+Reacher,Generalization,4,PLDM,0,0
+Reacher,Generalization,5,PLDM,3,1
+Reacher,Generalization,6,PLDM,14,1
+Reacher,Generalization,7,PLDM,26,1
+Reacher,Generalization,8,PLDM,25,1
+Reacher,Generalization,9,PLDM,50,1
+Reacher,Generalization,10,PLDM,25,1
+Reacher,Generalization,11,PLDM,25,1
+Reacher,Generalization,12,PLDM,25,1
+Reacher,Generalization,13,PLDM,25,1
+Reacher,Generalization,14,PLDM,23,1
+Reacher,Generalization,15,PLDM,24,1
+Reacher,Generalization,16,PLDM,1,1
+Reacher,Generalization,17,PLDM,25,1
+Reacher,Generalization,18,PLDM,19,1
+Reacher,Generalization,19,PLDM,25,1
+Reacher,Generalization,20,PLDM,25,1
+Reacher,Generalization,21,PLDM,25,1
+Reacher,Generalization,22,PLDM,24,1
+Reacher,Generalization,23,PLDM,11,1
+Reacher,Generalization,24,PLDM,25,1
+Reacher,Generalization,25,PLDM,24,1
+Reacher,Generalization,26,PLDM,20,1
+Reacher,Generalization,27,PLDM,16,1
+Reacher,Generalization,28,PLDM,22,1
+Reacher,Generalization,29,PLDM,25,1
+Reacher,Generalization,30,PLDM,23,1
+Reacher,Generalization,31,PLDM,23,1
+Reacher,Generalization,32,PLDM,36,1
+Reacher,Generalization,33,PLDM,25,1
+Reacher,Generalization,34,PLDM,21,1
+Reacher,Generalization,35,PLDM,25,1
+Reacher,Generalization,36,PLDM,48,1
+Reacher,Generalization,37,PLDM,25,1
+Reacher,Generalization,38,PLDM,25,1
+Reacher,Generalization,39,PLDM,23,1
+Reacher,Generalization,40,PLDM,26,1
+Reacher,Generalization,41,PLDM,6,1
+Reacher,Generalization,42,PLDM,19,1
+Reacher,Generalization,43,PLDM,0,0
+Reacher,Generalization,44,PLDM,15,1
+Reacher,Generalization,45,PLDM,25,1
+Reacher,Generalization,46,PLDM,21,1
+Reacher,Generalization,47,PLDM,25,1
+Reacher,Generalization,48,PLDM,24,1
+Reacher,Generalization,49,PLDM,24,1
+Reacher,Generalization,50,PLDM,3,1
+Reacher,Generalization,51,PLDM,7,1
+Reacher,Generalization,52,PLDM,0,0
+Reacher,Generalization,53,PLDM,25,1
+Reacher,Generalization,54,PLDM,25,1
+Reacher,Generalization,55,PLDM,23,1
+Reacher,Generalization,56,PLDM,24,1
+Reacher,Generalization,57,PLDM,26,1
+Reacher,Generalization,58,PLDM,23,1
+Reacher,Generalization,59,PLDM,18,1
+Reacher,Generalization,60,PLDM,22,1
+Reacher,Generalization,61,PLDM,25,1
+Reacher,Generalization,62,PLDM,30,1
+Reacher,Generalization,63,PLDM,24,1
+Reacher,Generalization,64,PLDM,24,1
+Reacher,Generalization,65,PLDM,22,1
+Reacher,Generalization,66,PLDM,49,1
+Reacher,Generalization,67,PLDM,25,1
+Reacher,Generalization,68,PLDM,25,1
+Reacher,Generalization,69,PLDM,25,1
+Reacher,Generalization,70,PLDM,23,1
+Reacher,Generalization,71,PLDM,25,1
+Reacher,Generalization,72,PLDM,25,1
+Reacher,Generalization,73,PLDM,23,1
+Reacher,Generalization,74,PLDM,25,1
+Reacher,Generalization,75,PLDM,23,1
+Reacher,Generalization,76,PLDM,25,1
+Reacher,Generalization,77,PLDM,23,1
+Reacher,Generalization,78,PLDM,24,1
+Reacher,Generalization,79,PLDM,25,1
+Reacher,Generalization,80,PLDM,24,1
+Reacher,Generalization,81,PLDM,14,1
+Reacher,Generalization,82,PLDM,23,1
+Reacher,Generalization,83,PLDM,25,1
+Reacher,Generalization,84,PLDM,24,1
+Reacher,Generalization,85,PLDM,25,1
+Reacher,Generalization,86,PLDM,50,1
+Reacher,Generalization,87,PLDM,24,1
+Reacher,Generalization,88,PLDM,50,1
+Reacher,Generalization,89,PLDM,25,1
+Reacher,Generalization,90,PLDM,24,1
+Reacher,Generalization,91,PLDM,14,1
+Reacher,Generalization,92,PLDM,23,1
+Reacher,Generalization,93,PLDM,24,1
+Reacher,Generalization,94,PLDM,3,1
+Reacher,Generalization,95,PLDM,12,1
+Reacher,Generalization,96,PLDM,25,1
+Reacher,Generalization,97,PLDM,25,1
+Reacher,Generalization,98,PLDM,25,1
+Reacher,Generalization,99,PLDM,25,1
+Reacher,Generalization,100,PLDM,23,1
+Reacher,Generalization,1,LeWM,23,1
+Reacher,Generalization,2,LeWM,22,1
+Reacher,Generalization,3,LeWM,23,1
+Reacher,Generalization,4,LeWM,36,1
+Reacher,Generalization,5,LeWM,1,1
+Reacher,Generalization,6,LeWM,23,1
+Reacher,Generalization,7,LeWM,26,1
+Reacher,Generalization,8,LeWM,25,1
+Reacher,Generalization,9,LeWM,26,1
+Reacher,Generalization,10,LeWM,25,1
+Reacher,Generalization,11,LeWM,25,1
+Reacher,Generalization,12,LeWM,46,1
+Reacher,Generalization,13,LeWM,26,1
+Reacher,Generalization,14,LeWM,26,1
+Reacher,Generalization,15,LeWM,0,0
+Reacher,Generalization,16,LeWM,1,1
+Reacher,Generalization,17,LeWM,25,1
+Reacher,Generalization,18,LeWM,20,1
+Reacher,Generalization,19,LeWM,25,1
+Reacher,Generalization,20,LeWM,25,1
+Reacher,Generalization,21,LeWM,25,1
+Reacher,Generalization,22,LeWM,24,1
+Reacher,Generalization,23,LeWM,7,1
+Reacher,Generalization,24,LeWM,25,1
+Reacher,Generalization,25,LeWM,25,1
+Reacher,Generalization,26,LeWM,18,1
+Reacher,Generalization,27,LeWM,16,1
+Reacher,Generalization,28,LeWM,15,1
+Reacher,Generalization,29,LeWM,25,1
+Reacher,Generalization,30,LeWM,24,1
+Reacher,Generalization,31,LeWM,23,1
+Reacher,Generalization,32,LeWM,25,1
+Reacher,Generalization,33,LeWM,24,1
+Reacher,Generalization,34,LeWM,24,1
+Reacher,Generalization,35,LeWM,25,1
+Reacher,Generalization,36,LeWM,0,0
+Reacher,Generalization,37,LeWM,22,1
+Reacher,Generalization,38,LeWM,25,1
+Reacher,Generalization,39,LeWM,25,1
+Reacher,Generalization,40,LeWM,23,1
+Reacher,Generalization,41,LeWM,9,1
+Reacher,Generalization,42,LeWM,23,1
+Reacher,Generalization,43,LeWM,24,1
+Reacher,Generalization,44,LeWM,25,1
+Reacher,Generalization,45,LeWM,26,1
+Reacher,Generalization,46,LeWM,19,1
+Reacher,Generalization,47,LeWM,25,1
+Reacher,Generalization,48,LeWM,20,1
+Reacher,Generalization,49,LeWM,48,1
+Reacher,Generalization,50,LeWM,3,1
+Reacher,Generalization,51,LeWM,22,1
+Reacher,Generalization,52,LeWM,22,1
+Reacher,Generalization,53,LeWM,25,1
+Reacher,Generalization,54,LeWM,25,1
+Reacher,Generalization,55,LeWM,24,1
+Reacher,Generalization,56,LeWM,47,1
+Reacher,Generalization,57,LeWM,23,1
+Reacher,Generalization,58,LeWM,25,1
+Reacher,Generalization,59,LeWM,17,1
+Reacher,Generalization,60,LeWM,19,1
+Reacher,Generalization,61,LeWM,25,1
+Reacher,Generalization,62,LeWM,24,1
+Reacher,Generalization,63,LeWM,23,1
+Reacher,Generalization,64,LeWM,23,1
+Reacher,Generalization,65,LeWM,23,1
+Reacher,Generalization,66,LeWM,7,1
+Reacher,Generalization,67,LeWM,25,1
+Reacher,Generalization,68,LeWM,43,1
+Reacher,Generalization,69,LeWM,49,1
+Reacher,Generalization,70,LeWM,25,1
+Reacher,Generalization,71,LeWM,23,1
+Reacher,Generalization,72,LeWM,25,1
+Reacher,Generalization,73,LeWM,24,1
+Reacher,Generalization,74,LeWM,24,1
+Reacher,Generalization,75,LeWM,24,1
+Reacher,Generalization,76,LeWM,0,0
+Reacher,Generalization,77,LeWM,50,1
+Reacher,Generalization,78,LeWM,25,1
+Reacher,Generalization,79,LeWM,25,1
+Reacher,Generalization,80,LeWM,15,1
+Reacher,Generalization,81,LeWM,15,1
+Reacher,Generalization,82,LeWM,24,1
+Reacher,Generalization,83,LeWM,26,1
+Reacher,Generalization,84,LeWM,25,1
+Reacher,Generalization,85,LeWM,25,1
+Reacher,Generalization,86,LeWM,25,1
+Reacher,Generalization,87,LeWM,24,1
+Reacher,Generalization,88,LeWM,26,1
+Reacher,Generalization,89,LeWM,25,1
+Reacher,Generalization,90,LeWM,23,1
+Reacher,Generalization,91,LeWM,13,1
+Reacher,Generalization,92,LeWM,17,1
+Reacher,Generalization,93,LeWM,21,1
+Reacher,Generalization,94,LeWM,1,1
+Reacher,Generalization,95,LeWM,10,1
+Reacher,Generalization,96,LeWM,25,1
+Reacher,Generalization,97,LeWM,25,1
+Reacher,Generalization,98,LeWM,23,1
+Reacher,Generalization,99,LeWM,22,1
+Reacher,Generalization,100,LeWM,21,1
+Reacher,Generalization,1,SM E1,25,1
+Reacher,Generalization,2,SM E1,24,1
+Reacher,Generalization,3,SM E1,25,1
+Reacher,Generalization,4,SM E1,15,1
+Reacher,Generalization,5,SM E1,1,1
+Reacher,Generalization,6,SM E1,20,1
+Reacher,Generalization,7,SM E1,44,1
+Reacher,Generalization,8,SM E1,25,1
+Reacher,Generalization,9,SM E1,0,0
+Reacher,Generalization,10,SM E1,22,1
+Reacher,Generalization,11,SM E1,26,1
+Reacher,Generalization,12,SM E1,19,1
+Reacher,Generalization,13,SM E1,24,1
+Reacher,Generalization,14,SM E1,49,1
+Reacher,Generalization,15,SM E1,48,1
+Reacher,Generalization,16,SM E1,1,1
+Reacher,Generalization,17,SM E1,12,1
+Reacher,Generalization,18,SM E1,20,1
+Reacher,Generalization,19,SM E1,25,1
+Reacher,Generalization,20,SM E1,50,1
+Reacher,Generalization,21,SM E1,26,1
+Reacher,Generalization,22,SM E1,21,1
+Reacher,Generalization,23,SM E1,24,1
+Reacher,Generalization,24,SM E1,43,1
+Reacher,Generalization,25,SM E1,23,1
+Reacher,Generalization,26,SM E1,25,1
+Reacher,Generalization,27,SM E1,0,0
+Reacher,Generalization,28,SM E1,16,1
+Reacher,Generalization,29,SM E1,23,1
+Reacher,Generalization,30,SM E1,8,1
+Reacher,Generalization,31,SM E1,25,1
+Reacher,Generalization,32,SM E1,24,1
+Reacher,Generalization,33,SM E1,24,1
+Reacher,Generalization,34,SM E1,21,1
+Reacher,Generalization,35,SM E1,30,1
+Reacher,Generalization,36,SM E1,24,1
+Reacher,Generalization,37,SM E1,25,1
+Reacher,Generalization,38,SM E1,25,1
+Reacher,Generalization,39,SM E1,15,1
+Reacher,Generalization,40,SM E1,21,1
+Reacher,Generalization,41,SM E1,21,1
+Reacher,Generalization,42,SM E1,0,0
+Reacher,Generalization,43,SM E1,25,1
+Reacher,Generalization,44,SM E1,23,1
+Reacher,Generalization,45,SM E1,24,1
+Reacher,Generalization,46,SM E1,21,1
+Reacher,Generalization,47,SM E1,25,1
+Reacher,Generalization,48,SM E1,26,1
+Reacher,Generalization,49,SM E1,49,1
+Reacher,Generalization,50,SM E1,1,1
+Reacher,Generalization,51,SM E1,22,1
+Reacher,Generalization,52,SM E1,23,1
+Reacher,Generalization,53,SM E1,28,1
+Reacher,Generalization,54,SM E1,23,1
+Reacher,Generalization,55,SM E1,26,1
+Reacher,Generalization,56,SM E1,15,1
+Reacher,Generalization,57,SM E1,24,1
+Reacher,Generalization,58,SM E1,23,1
+Reacher,Generalization,59,SM E1,11,1
+Reacher,Generalization,60,SM E1,42,1
+Reacher,Generalization,61,SM E1,24,1
+Reacher,Generalization,62,SM E1,24,1
+Reacher,Generalization,63,SM E1,43,1
+Reacher,Generalization,64,SM E1,23,1
+Reacher,Generalization,65,SM E1,25,1
+Reacher,Generalization,66,SM E1,0,0
+Reacher,Generalization,67,SM E1,20,1
+Reacher,Generalization,68,SM E1,0,0
+Reacher,Generalization,69,SM E1,47,1
+Reacher,Generalization,70,SM E1,25,1
+Reacher,Generalization,71,SM E1,4,1
+Reacher,Generalization,72,SM E1,5,1
+Reacher,Generalization,73,SM E1,30,1
+Reacher,Generalization,74,SM E1,0,0
+Reacher,Generalization,75,SM E1,25,1
+Reacher,Generalization,76,SM E1,35,1
+Reacher,Generalization,77,SM E1,24,1
+Reacher,Generalization,78,SM E1,25,1
+Reacher,Generalization,79,SM E1,24,1
+Reacher,Generalization,80,SM E1,24,1
+Reacher,Generalization,81,SM E1,25,1
+Reacher,Generalization,82,SM E1,26,1
+Reacher,Generalization,83,SM E1,47,1
+Reacher,Generalization,84,SM E1,21,1
+Reacher,Generalization,85,SM E1,25,1
+Reacher,Generalization,86,SM E1,0,0
+Reacher,Generalization,87,SM E1,50,1
+Reacher,Generalization,88,SM E1,24,1
+Reacher,Generalization,89,SM E1,25,1
+Reacher,Generalization,90,SM E1,25,1
+Reacher,Generalization,91,SM E1,49,1
+Reacher,Generalization,92,SM E1,24,1
+Reacher,Generalization,93,SM E1,17,1
+Reacher,Generalization,94,SM E1,4,1
+Reacher,Generalization,95,SM E1,15,1
+Reacher,Generalization,96,SM E1,26,1
+Reacher,Generalization,97,SM E1,24,1
+Reacher,Generalization,98,SM E1,22,1
+Reacher,Generalization,99,SM E1,23,1
+Reacher,Generalization,100,SM E1,50,1
+Reacher,Generalization,1,SM E2,25,1
+Reacher,Generalization,2,SM E2,17,1
+Reacher,Generalization,3,SM E2,24,1
+Reacher,Generalization,4,SM E2,21,1
+Reacher,Generalization,5,SM E2,1,1
+Reacher,Generalization,6,SM E2,0,0
+Reacher,Generalization,7,SM E2,25,1
+Reacher,Generalization,8,SM E2,24,1
+Reacher,Generalization,9,SM E2,26,1
+Reacher,Generalization,10,SM E2,2,1
+Reacher,Generalization,11,SM E2,25,1
+Reacher,Generalization,12,SM E2,23,1
+Reacher,Generalization,13,SM E2,26,1
+Reacher,Generalization,14,SM E2,25,1
+Reacher,Generalization,15,SM E2,0,0
+Reacher,Generalization,16,SM E2,1,1
+Reacher,Generalization,17,SM E2,27,1
+Reacher,Generalization,18,SM E2,25,1
+Reacher,Generalization,19,SM E2,25,1
+Reacher,Generalization,20,SM E2,26,1
+Reacher,Generalization,21,SM E2,25,1
+Reacher,Generalization,22,SM E2,21,1
+Reacher,Generalization,23,SM E2,26,1
+Reacher,Generalization,24,SM E2,0,0
+Reacher,Generalization,25,SM E2,25,1
+Reacher,Generalization,26,SM E2,25,1
+Reacher,Generalization,27,SM E2,0,0
+Reacher,Generalization,28,SM E2,23,1
+Reacher,Generalization,29,SM E2,25,1
+Reacher,Generalization,30,SM E2,25,1
+Reacher,Generalization,31,SM E2,26,1
+Reacher,Generalization,32,SM E2,28,1
+Reacher,Generalization,33,SM E2,30,1
+Reacher,Generalization,34,SM E2,0,0
+Reacher,Generalization,35,SM E2,0,0
+Reacher,Generalization,36,SM E2,26,1
+Reacher,Generalization,37,SM E2,24,1
+Reacher,Generalization,38,SM E2,26,1
+Reacher,Generalization,39,SM E2,25,1
+Reacher,Generalization,40,SM E2,26,1
+Reacher,Generalization,41,SM E2,23,1
+Reacher,Generalization,42,SM E2,23,1
+Reacher,Generalization,43,SM E2,18,1
+Reacher,Generalization,44,SM E2,30,1
+Reacher,Generalization,45,SM E2,30,1
+Reacher,Generalization,46,SM E2,24,1
+Reacher,Generalization,47,SM E2,26,1
+Reacher,Generalization,48,SM E2,25,1
+Reacher,Generalization,49,SM E2,0,0
+Reacher,Generalization,50,SM E2,1,1
+Reacher,Generalization,51,SM E2,50,1
+Reacher,Generalization,52,SM E2,23,1
+Reacher,Generalization,53,SM E2,49,1
+Reacher,Generalization,54,SM E2,23,1
+Reacher,Generalization,55,SM E2,23,1
+Reacher,Generalization,56,SM E2,21,1
+Reacher,Generalization,57,SM E2,23,1
+Reacher,Generalization,58,SM E2,50,1
+Reacher,Generalization,59,SM E2,10,1
+Reacher,Generalization,60,SM E2,11,1
+Reacher,Generalization,61,SM E2,24,1
+Reacher,Generalization,62,SM E2,25,1
+Reacher,Generalization,63,SM E2,24,1
+Reacher,Generalization,64,SM E2,25,1
+Reacher,Generalization,65,SM E2,27,1
+Reacher,Generalization,66,SM E2,20,1
+Reacher,Generalization,67,SM E2,19,1
+Reacher,Generalization,68,SM E2,5,1
+Reacher,Generalization,69,SM E2,26,1
+Reacher,Generalization,70,SM E2,26,1
+Reacher,Generalization,71,SM E2,4,1
+Reacher,Generalization,72,SM E2,25,1
+Reacher,Generalization,73,SM E2,25,1
+Reacher,Generalization,74,SM E2,46,1
+Reacher,Generalization,75,SM E2,21,1
+Reacher,Generalization,76,SM E2,29,1
+Reacher,Generalization,77,SM E2,16,1
+Reacher,Generalization,78,SM E2,19,1
+Reacher,Generalization,79,SM E2,25,1
+Reacher,Generalization,80,SM E2,24,1
+Reacher,Generalization,81,SM E2,22,1
+Reacher,Generalization,82,SM E2,23,1
+Reacher,Generalization,83,SM E2,0,0
+Reacher,Generalization,84,SM E2,22,1
+Reacher,Generalization,85,SM E2,26,1
+Reacher,Generalization,86,SM E2,24,1
+Reacher,Generalization,87,SM E2,24,1
+Reacher,Generalization,88,SM E2,24,1
+Reacher,Generalization,89,SM E2,26,1
+Reacher,Generalization,90,SM E2,24,1
+Reacher,Generalization,91,SM E2,0,0
+Reacher,Generalization,92,SM E2,24,1
+Reacher,Generalization,93,SM E2,28,1
+Reacher,Generalization,94,SM E2,1,1
+Reacher,Generalization,95,SM E2,50,1
+Reacher,Generalization,96,SM E2,25,1
+Reacher,Generalization,97,SM E2,24,1
+Reacher,Generalization,98,SM E2,20,1
+Reacher,Generalization,99,SM E2,24,1
+Reacher,Generalization,100,SM E2,24,1
+Cube,Generalization,1,Random,3,1
+Cube,Generalization,2,Random,0,0
+Cube,Generalization,3,Random,0,0
+Cube,Generalization,4,Random,0,0
+Cube,Generalization,5,Random,0,0
+Cube,Generalization,6,Random,0,0
+Cube,Generalization,7,Random,0,0
+Cube,Generalization,8,Random,0,0
+Cube,Generalization,9,Random,0,0
+Cube,Generalization,10,Random,0,0
+Cube,Generalization,11,Random,0,0
+Cube,Generalization,12,Random,0,0
+Cube,Generalization,13,Random,0,0
+Cube,Generalization,14,Random,0,0
+Cube,Generalization,15,Random,4,1
+Cube,Generalization,16,Random,0,0
+Cube,Generalization,17,Random,0,0
+Cube,Generalization,18,Random,0,0
+Cube,Generalization,19,Random,0,0
+Cube,Generalization,20,Random,0,0
+Cube,Generalization,21,Random,0,0
+Cube,Generalization,22,Random,0,0
+Cube,Generalization,23,Random,1,1
+Cube,Generalization,24,Random,0,0
+Cube,Generalization,25,Random,0,0
+Cube,Generalization,26,Random,0,0
+Cube,Generalization,27,Random,0,0
+Cube,Generalization,28,Random,4,1
+Cube,Generalization,29,Random,0,0
+Cube,Generalization,30,Random,0,0
+Cube,Generalization,31,Random,0,0
+Cube,Generalization,32,Random,0,0
+Cube,Generalization,33,Random,0,0
+Cube,Generalization,34,Random,0,0
+Cube,Generalization,35,Random,0,0
+Cube,Generalization,36,Random,0,0
+Cube,Generalization,37,Random,0,0
+Cube,Generalization,38,Random,0,0
+Cube,Generalization,39,Random,2,1
+Cube,Generalization,40,Random,5,1
+Cube,Generalization,41,Random,0,0
+Cube,Generalization,42,Random,5,1
+Cube,Generalization,43,Random,0,0
+Cube,Generalization,44,Random,0,0
+Cube,Generalization,45,Random,0,0
+Cube,Generalization,46,Random,0,0
+Cube,Generalization,47,Random,0,0
+Cube,Generalization,48,Random,0,0
+Cube,Generalization,49,Random,0,0
+Cube,Generalization,50,Random,0,0
+Cube,Generalization,51,Random,5,1
+Cube,Generalization,52,Random,2,1
+Cube,Generalization,53,Random,0,0
+Cube,Generalization,54,Random,0,0
+Cube,Generalization,55,Random,0,0
+Cube,Generalization,56,Random,0,0
+Cube,Generalization,57,Random,0,0
+Cube,Generalization,58,Random,0,0
+Cube,Generalization,59,Random,0,0
+Cube,Generalization,60,Random,0,0
+Cube,Generalization,61,Random,0,0
+Cube,Generalization,62,Random,0,0
+Cube,Generalization,63,Random,0,0
+Cube,Generalization,64,Random,0,0
+Cube,Generalization,65,Random,0,0
+Cube,Generalization,66,Random,0,0
+Cube,Generalization,67,Random,0,0
+Cube,Generalization,68,Random,0,0
+Cube,Generalization,69,Random,0,0
+Cube,Generalization,70,Random,0,0
+Cube,Generalization,71,Random,0,0
+Cube,Generalization,72,Random,0,0
+Cube,Generalization,73,Random,0,0
+Cube,Generalization,74,Random,0,0
+Cube,Generalization,75,Random,0,0
+Cube,Generalization,76,Random,0,0
+Cube,Generalization,77,Random,0,0
+Cube,Generalization,78,Random,0,0
+Cube,Generalization,79,Random,0,0
+Cube,Generalization,80,Random,0,0
+Cube,Generalization,81,Random,10,1
+Cube,Generalization,82,Random,0,0
+Cube,Generalization,83,Random,0,0
+Cube,Generalization,84,Random,4,1
+Cube,Generalization,85,Random,0,0
+Cube,Generalization,86,Random,0,0
+Cube,Generalization,87,Random,0,0
+Cube,Generalization,88,Random,0,0
+Cube,Generalization,89,Random,1,1
+Cube,Generalization,90,Random,0,0
+Cube,Generalization,91,Random,0,0
+Cube,Generalization,92,Random,0,0
+Cube,Generalization,93,Random,0,0
+Cube,Generalization,94,Random,6,1
+Cube,Generalization,95,Random,0,0
+Cube,Generalization,96,Random,0,0
+Cube,Generalization,97,Random,5,1
+Cube,Generalization,98,Random,0,0
+Cube,Generalization,99,Random,0,0
+Cube,Generalization,100,Random,0,0
+Cube,Generalization,1,GCBC,7,1
+Cube,Generalization,2,GCBC,22,1
+Cube,Generalization,3,GCBC,8,1
+Cube,Generalization,4,GCBC,20,1
+Cube,Generalization,5,GCBC,29,1
+Cube,Generalization,6,GCBC,18,1
+Cube,Generalization,7,GCBC,24,1
+Cube,Generalization,8,GCBC,27,1
+Cube,Generalization,9,GCBC,10,1
+Cube,Generalization,10,GCBC,23,1
+Cube,Generalization,11,GCBC,19,1
+Cube,Generalization,12,GCBC,26,1
+Cube,Generalization,13,GCBC,21,1
+Cube,Generalization,14,GCBC,26,1
+Cube,Generalization,15,GCBC,7,1
+Cube,Generalization,16,GCBC,23,1
+Cube,Generalization,17,GCBC,21,1
+Cube,Generalization,18,GCBC,23,1
+Cube,Generalization,19,GCBC,21,1
+Cube,Generalization,20,GCBC,19,1
+Cube,Generalization,21,GCBC,20,1
+Cube,Generalization,22,GCBC,26,1
+Cube,Generalization,23,GCBC,1,1
+Cube,Generalization,24,GCBC,19,1
+Cube,Generalization,25,GCBC,23,1
+Cube,Generalization,26,GCBC,20,1
+Cube,Generalization,27,GCBC,22,1
+Cube,Generalization,28,GCBC,12,1
+Cube,Generalization,29,GCBC,7,1
+Cube,Generalization,30,GCBC,0,0
+Cube,Generalization,31,GCBC,21,1
+Cube,Generalization,32,GCBC,23,1
+Cube,Generalization,33,GCBC,0,0
+Cube,Generalization,34,GCBC,31,1
+Cube,Generalization,35,GCBC,20,1
+Cube,Generalization,36,GCBC,21,1
+Cube,Generalization,37,GCBC,14,1
+Cube,Generalization,38,GCBC,0,0
+Cube,Generalization,39,GCBC,2,1
+Cube,Generalization,40,GCBC,11,1
+Cube,Generalization,41,GCBC,24,1
+Cube,Generalization,42,GCBC,19,1
+Cube,Generalization,43,GCBC,0,0
+Cube,Generalization,44,GCBC,23,1
+Cube,Generalization,45,GCBC,24,1
+Cube,Generalization,46,GCBC,22,1
+Cube,Generalization,47,GCBC,19,1
+Cube,Generalization,48,GCBC,23,1
+Cube,Generalization,49,GCBC,19,1
+Cube,Generalization,50,GCBC,22,1
+Cube,Generalization,51,GCBC,3,1
+Cube,Generalization,52,GCBC,2,1
+Cube,Generalization,53,GCBC,5,1
+Cube,Generalization,54,GCBC,22,1
+Cube,Generalization,55,GCBC,0,0
+Cube,Generalization,56,GCBC,21,1
+Cube,Generalization,57,GCBC,22,1
+Cube,Generalization,58,GCBC,22,1
+Cube,Generalization,59,GCBC,25,1
+Cube,Generalization,60,GCBC,26,1
+Cube,Generalization,61,GCBC,20,1
+Cube,Generalization,62,GCBC,27,1
+Cube,Generalization,63,GCBC,20,1
+Cube,Generalization,64,GCBC,36,1
+Cube,Generalization,65,GCBC,18,1
+Cube,Generalization,66,GCBC,27,1
+Cube,Generalization,67,GCBC,0,0
+Cube,Generalization,68,GCBC,20,1
+Cube,Generalization,69,GCBC,20,1
+Cube,Generalization,70,GCBC,24,1
+Cube,Generalization,71,GCBC,25,1
+Cube,Generalization,72,GCBC,25,1
+Cube,Generalization,73,GCBC,27,1
+Cube,Generalization,74,GCBC,9,1
+Cube,Generalization,75,GCBC,26,1
+Cube,Generalization,76,GCBC,24,1
+Cube,Generalization,77,GCBC,0,0
+Cube,Generalization,78,GCBC,19,1
+Cube,Generalization,79,GCBC,1,1
+Cube,Generalization,80,GCBC,8,1
+Cube,Generalization,81,GCBC,20,1
+Cube,Generalization,82,GCBC,26,1
+Cube,Generalization,83,GCBC,21,1
+Cube,Generalization,84,GCBC,3,1
+Cube,Generalization,85,GCBC,9,1
+Cube,Generalization,86,GCBC,16,1
+Cube,Generalization,87,GCBC,21,1
+Cube,Generalization,88,GCBC,6,1
+Cube,Generalization,89,GCBC,1,1
+Cube,Generalization,90,GCBC,26,1
+Cube,Generalization,91,GCBC,11,1
+Cube,Generalization,92,GCBC,22,1
+Cube,Generalization,93,GCBC,22,1
+Cube,Generalization,94,GCBC,7,1
+Cube,Generalization,95,GCBC,27,1
+Cube,Generalization,96,GCBC,4,1
+Cube,Generalization,97,GCBC,4,1
+Cube,Generalization,98,GCBC,24,1
+Cube,Generalization,99,GCBC,21,1
+Cube,Generalization,100,GCBC,25,1
+Cube,Generalization,1,GCIQL,7,1
+Cube,Generalization,2,GCIQL,18,1
+Cube,Generalization,3,GCIQL,8,1
+Cube,Generalization,4,GCIQL,22,1
+Cube,Generalization,5,GCIQL,26,1
+Cube,Generalization,6,GCIQL,17,1
+Cube,Generalization,7,GCIQL,20,1
+Cube,Generalization,8,GCIQL,24,1
+Cube,Generalization,9,GCIQL,19,1
+Cube,Generalization,10,GCIQL,0,0
+Cube,Generalization,11,GCIQL,19,1
+Cube,Generalization,12,GCIQL,23,1
+Cube,Generalization,13,GCIQL,21,1
+Cube,Generalization,14,GCIQL,0,0
+Cube,Generalization,15,GCIQL,9,1
+Cube,Generalization,16,GCIQL,27,1
+Cube,Generalization,17,GCIQL,17,1
+Cube,Generalization,18,GCIQL,20,1
+Cube,Generalization,19,GCIQL,21,1
+Cube,Generalization,20,GCIQL,19,1
+Cube,Generalization,21,GCIQL,19,1
+Cube,Generalization,22,GCIQL,23,1
+Cube,Generalization,23,GCIQL,1,1
+Cube,Generalization,24,GCIQL,16,1
+Cube,Generalization,25,GCIQL,14,1
+Cube,Generalization,26,GCIQL,21,1
+Cube,Generalization,27,GCIQL,22,1
+Cube,Generalization,28,GCIQL,0,0
+Cube,Generalization,29,GCIQL,8,1
+Cube,Generalization,30,GCIQL,23,1
+Cube,Generalization,31,GCIQL,21,1
+Cube,Generalization,32,GCIQL,19,1
+Cube,Generalization,33,GCIQL,18,1
+Cube,Generalization,34,GCIQL,26,1
+Cube,Generalization,35,GCIQL,0,0
+Cube,Generalization,36,GCIQL,21,1
+Cube,Generalization,37,GCIQL,14,1
+Cube,Generalization,38,GCIQL,0,0
+Cube,Generalization,39,GCIQL,2,1
+Cube,Generalization,40,GCIQL,0,0
+Cube,Generalization,41,GCIQL,24,1
+Cube,Generalization,42,GCIQL,20,1
+Cube,Generalization,43,GCIQL,21,1
+Cube,Generalization,44,GCIQL,22,1
+Cube,Generalization,45,GCIQL,24,1
+Cube,Generalization,46,GCIQL,18,1
+Cube,Generalization,47,GCIQL,19,1
+Cube,Generalization,48,GCIQL,22,1
+Cube,Generalization,49,GCIQL,0,0
+Cube,Generalization,50,GCIQL,23,1
+Cube,Generalization,51,GCIQL,4,1
+Cube,Generalization,52,GCIQL,2,1
+Cube,Generalization,53,GCIQL,6,1
+Cube,Generalization,54,GCIQL,20,1
+Cube,Generalization,55,GCIQL,23,1
+Cube,Generalization,56,GCIQL,20,1
+Cube,Generalization,57,GCIQL,20,1
+Cube,Generalization,58,GCIQL,18,1
+Cube,Generalization,59,GCIQL,23,1
+Cube,Generalization,60,GCIQL,27,1
+Cube,Generalization,61,GCIQL,20,1
+Cube,Generalization,62,GCIQL,31,1
+Cube,Generalization,63,GCIQL,19,1
+Cube,Generalization,64,GCIQL,33,1
+Cube,Generalization,65,GCIQL,17,1
+Cube,Generalization,66,GCIQL,0,0
+Cube,Generalization,67,GCIQL,0,0
+Cube,Generalization,68,GCIQL,17,1
+Cube,Generalization,69,GCIQL,18,1
+Cube,Generalization,70,GCIQL,23,1
+Cube,Generalization,71,GCIQL,25,1
+Cube,Generalization,72,GCIQL,24,1
+Cube,Generalization,73,GCIQL,22,1
+Cube,Generalization,74,GCIQL,9,1
+Cube,Generalization,75,GCIQL,18,1
+Cube,Generalization,76,GCIQL,24,1
+Cube,Generalization,77,GCIQL,0,0
+Cube,Generalization,78,GCIQL,17,1
+Cube,Generalization,79,GCIQL,1,1
+Cube,Generalization,80,GCIQL,8,1
+Cube,Generalization,81,GCIQL,0,0
+Cube,Generalization,82,GCIQL,22,1
+Cube,Generalization,83,GCIQL,20,1
+Cube,Generalization,84,GCIQL,3,1
+Cube,Generalization,85,GCIQL,8,1
+Cube,Generalization,86,GCIQL,23,1
+Cube,Generalization,87,GCIQL,0,0
+Cube,Generalization,88,GCIQL,6,1
+Cube,Generalization,89,GCIQL,1,1
+Cube,Generalization,90,GCIQL,0,0
+Cube,Generalization,91,GCIQL,0,0
+Cube,Generalization,92,GCIQL,0,0
+Cube,Generalization,93,GCIQL,21,1
+Cube,Generalization,94,GCIQL,0,0
+Cube,Generalization,95,GCIQL,0,0
+Cube,Generalization,96,GCIQL,4,1
+Cube,Generalization,97,GCIQL,5,1
+Cube,Generalization,98,GCIQL,19,1
+Cube,Generalization,99,GCIQL,22,1
+Cube,Generalization,100,GCIQL,22,1
+Cube,Generalization,1,GCIVL,7,1
+Cube,Generalization,2,GCIVL,21,1
+Cube,Generalization,3,GCIVL,8,1
+Cube,Generalization,4,GCIVL,23,1
+Cube,Generalization,5,GCIVL,28,1
+Cube,Generalization,6,GCIVL,17,1
+Cube,Generalization,7,GCIVL,20,1
+Cube,Generalization,8,GCIVL,23,1
+Cube,Generalization,9,GCIVL,0,0
+Cube,Generalization,10,GCIVL,20,1
+Cube,Generalization,11,GCIVL,20,1
+Cube,Generalization,12,GCIVL,24,1
+Cube,Generalization,13,GCIVL,21,1
+Cube,Generalization,14,GCIVL,0,0
+Cube,Generalization,15,GCIVL,0,0
+Cube,Generalization,16,GCIVL,26,1
+Cube,Generalization,17,GCIVL,17,1
+Cube,Generalization,18,GCIVL,20,1
+Cube,Generalization,19,GCIVL,21,1
+Cube,Generalization,20,GCIVL,19,1
+Cube,Generalization,21,GCIVL,16,1
+Cube,Generalization,22,GCIVL,25,1
+Cube,Generalization,23,GCIVL,1,1
+Cube,Generalization,24,GCIVL,19,1
+Cube,Generalization,25,GCIVL,15,1
+Cube,Generalization,26,GCIVL,20,1
+Cube,Generalization,27,GCIVL,31,1
+Cube,Generalization,28,GCIVL,14,1
+Cube,Generalization,29,GCIVL,9,1
+Cube,Generalization,30,GCIVL,24,1
+Cube,Generalization,31,GCIVL,0,0
+Cube,Generalization,32,GCIVL,20,1
+Cube,Generalization,33,GCIVL,19,1
+Cube,Generalization,34,GCIVL,24,1
+Cube,Generalization,35,GCIVL,0,0
+Cube,Generalization,36,GCIVL,22,1
+Cube,Generalization,37,GCIVL,15,1
+Cube,Generalization,38,GCIVL,0,0
+Cube,Generalization,39,GCIVL,2,1
+Cube,Generalization,40,GCIVL,0,0
+Cube,Generalization,41,GCIVL,0,0
+Cube,Generalization,42,GCIVL,0,0
+Cube,Generalization,43,GCIVL,0,0
+Cube,Generalization,44,GCIVL,20,1
+Cube,Generalization,45,GCIVL,22,1
+Cube,Generalization,46,GCIVL,18,1
+Cube,Generalization,47,GCIVL,16,1
+Cube,Generalization,48,GCIVL,23,1
+Cube,Generalization,49,GCIVL,21,1
+Cube,Generalization,50,GCIVL,22,1
+Cube,Generalization,51,GCIVL,4,1
+Cube,Generalization,52,GCIVL,3,1
+Cube,Generalization,53,GCIVL,5,1
+Cube,Generalization,54,GCIVL,20,1
+Cube,Generalization,55,GCIVL,23,1
+Cube,Generalization,56,GCIVL,18,1
+Cube,Generalization,57,GCIVL,16,1
+Cube,Generalization,58,GCIVL,20,1
+Cube,Generalization,59,GCIVL,23,1
+Cube,Generalization,60,GCIVL,23,1
+Cube,Generalization,61,GCIVL,21,1
+Cube,Generalization,62,GCIVL,28,1
+Cube,Generalization,63,GCIVL,19,1
+Cube,Generalization,64,GCIVL,0,0
+Cube,Generalization,65,GCIVL,18,1
+Cube,Generalization,66,GCIVL,0,0
+Cube,Generalization,67,GCIVL,0,0
+Cube,Generalization,68,GCIVL,18,1
+Cube,Generalization,69,GCIVL,21,1
+Cube,Generalization,70,GCIVL,23,1
+Cube,Generalization,71,GCIVL,26,1
+Cube,Generalization,72,GCIVL,0,0
+Cube,Generalization,73,GCIVL,28,1
+Cube,Generalization,74,GCIVL,11,1
+Cube,Generalization,75,GCIVL,20,1
+Cube,Generalization,76,GCIVL,23,1
+Cube,Generalization,77,GCIVL,27,1
+Cube,Generalization,78,GCIVL,0,0
+Cube,Generalization,79,GCIVL,1,1
+Cube,Generalization,80,GCIVL,8,1
+Cube,Generalization,81,GCIVL,20,1
+Cube,Generalization,82,GCIVL,24,1
+Cube,Generalization,83,GCIVL,21,1
+Cube,Generalization,84,GCIVL,5,1
+Cube,Generalization,85,GCIVL,10,1
+Cube,Generalization,86,GCIVL,16,1
+Cube,Generalization,87,GCIVL,16,1
+Cube,Generalization,88,GCIVL,6,1
+Cube,Generalization,89,GCIVL,1,1
+Cube,Generalization,90,GCIVL,0,0
+Cube,Generalization,91,GCIVL,0,0
+Cube,Generalization,92,GCIVL,22,1
+Cube,Generalization,93,GCIVL,27,1
+Cube,Generalization,94,GCIVL,0,0
+Cube,Generalization,95,GCIVL,25,1
+Cube,Generalization,96,GCIVL,4,1
+Cube,Generalization,97,GCIVL,5,1
+Cube,Generalization,98,GCIVL,20,1
+Cube,Generalization,99,GCIVL,20,1
+Cube,Generalization,100,GCIVL,23,1
+Cube,Generalization,1,PLDM,5,1
+Cube,Generalization,2,PLDM,0,0
+Cube,Generalization,3,PLDM,7,1
+Cube,Generalization,4,PLDM,0,0
+Cube,Generalization,5,PLDM,0,0
+Cube,Generalization,6,PLDM,2,1
+Cube,Generalization,7,PLDM,0,0
+Cube,Generalization,8,PLDM,0,0
+Cube,Generalization,9,PLDM,0,0
+Cube,Generalization,10,PLDM,0,0
+Cube,Generalization,11,PLDM,6,1
+Cube,Generalization,12,PLDM,0,0
+Cube,Generalization,13,PLDM,0,0
+Cube,Generalization,14,PLDM,0,0
+Cube,Generalization,15,PLDM,4,1
+Cube,Generalization,16,PLDM,0,0
+Cube,Generalization,17,PLDM,0,0
+Cube,Generalization,18,PLDM,0,0
+Cube,Generalization,19,PLDM,16,1
+Cube,Generalization,20,PLDM,0,0
+Cube,Generalization,21,PLDM,0,0
+Cube,Generalization,22,PLDM,0,0
+Cube,Generalization,23,PLDM,1,1
+Cube,Generalization,24,PLDM,0,0
+Cube,Generalization,25,PLDM,45,1
+Cube,Generalization,26,PLDM,0,0
+Cube,Generalization,27,PLDM,0,0
+Cube,Generalization,28,PLDM,0,0
+Cube,Generalization,29,PLDM,0,0
+Cube,Generalization,30,PLDM,0,0
+Cube,Generalization,31,PLDM,0,0
+Cube,Generalization,32,PLDM,0,0
+Cube,Generalization,33,PLDM,0,0
+Cube,Generalization,34,PLDM,0,0
+Cube,Generalization,35,PLDM,0,0
+Cube,Generalization,36,PLDM,0,0
+Cube,Generalization,37,PLDM,0,0
+Cube,Generalization,38,PLDM,0,0
+Cube,Generalization,39,PLDM,0,0
+Cube,Generalization,40,PLDM,4,1
+Cube,Generalization,41,PLDM,0,0
+Cube,Generalization,42,PLDM,20,1
+Cube,Generalization,43,PLDM,0,0
+Cube,Generalization,44,PLDM,0,0
+Cube,Generalization,45,PLDM,0,0
+Cube,Generalization,46,PLDM,0,0
+Cube,Generalization,47,PLDM,0,0
+Cube,Generalization,48,PLDM,0,0
+Cube,Generalization,49,PLDM,0,0
+Cube,Generalization,50,PLDM,0,0
+Cube,Generalization,51,PLDM,6,1
+Cube,Generalization,52,PLDM,5,1
+Cube,Generalization,53,PLDM,6,1
+Cube,Generalization,54,PLDM,0,0
+Cube,Generalization,55,PLDM,0,0
+Cube,Generalization,56,PLDM,4,1
+Cube,Generalization,57,PLDM,0,0
+Cube,Generalization,58,PLDM,0,0
+Cube,Generalization,59,PLDM,0,0
+Cube,Generalization,60,PLDM,0,0
+Cube,Generalization,61,PLDM,0,0
+Cube,Generalization,62,PLDM,0,0
+Cube,Generalization,63,PLDM,0,0
+Cube,Generalization,64,PLDM,0,0
+Cube,Generalization,65,PLDM,0,0
+Cube,Generalization,66,PLDM,0,0
+Cube,Generalization,67,PLDM,0,0
+Cube,Generalization,68,PLDM,0,0
+Cube,Generalization,69,PLDM,0,0
+Cube,Generalization,70,PLDM,0,0
+Cube,Generalization,71,PLDM,0,0
+Cube,Generalization,72,PLDM,0,0
+Cube,Generalization,73,PLDM,0,0
+Cube,Generalization,74,PLDM,5,1
+Cube,Generalization,75,PLDM,0,0
+Cube,Generalization,76,PLDM,0,0
+Cube,Generalization,77,PLDM,0,0
+Cube,Generalization,78,PLDM,0,0
+Cube,Generalization,79,PLDM,2,1
+Cube,Generalization,80,PLDM,4,1
+Cube,Generalization,81,PLDM,0,0
+Cube,Generalization,82,PLDM,0,0
+Cube,Generalization,83,PLDM,0,0
+Cube,Generalization,84,PLDM,2,1
+Cube,Generalization,85,PLDM,0,0
+Cube,Generalization,86,PLDM,0,0
+Cube,Generalization,87,PLDM,0,0
+Cube,Generalization,88,PLDM,10,1
+Cube,Generalization,89,PLDM,1,1
+Cube,Generalization,90,PLDM,0,0
+Cube,Generalization,91,PLDM,3,1
+Cube,Generalization,92,PLDM,0,0
+Cube,Generalization,93,PLDM,0,0
+Cube,Generalization,94,PLDM,0,0
+Cube,Generalization,95,PLDM,0,0
+Cube,Generalization,96,PLDM,0,0
+Cube,Generalization,97,PLDM,6,1
+Cube,Generalization,98,PLDM,0,0
+Cube,Generalization,99,PLDM,50,1
+Cube,Generalization,100,PLDM,0,0
+Cube,Generalization,1,LeWM,4,1
+Cube,Generalization,2,LeWM,0,0
+Cube,Generalization,3,LeWM,0,0
+Cube,Generalization,4,LeWM,0,0
+Cube,Generalization,5,LeWM,0,0
+Cube,Generalization,6,LeWM,19,1
+Cube,Generalization,7,LeWM,0,0
+Cube,Generalization,8,LeWM,0,0
+Cube,Generalization,9,LeWM,24,1
+Cube,Generalization,10,LeWM,0,0
+Cube,Generalization,11,LeWM,5,1
+Cube,Generalization,12,LeWM,24,1
+Cube,Generalization,13,LeWM,0,0
+Cube,Generalization,14,LeWM,0,0
+Cube,Generalization,15,LeWM,4,1
+Cube,Generalization,16,LeWM,22,1
+Cube,Generalization,17,LeWM,12,1
+Cube,Generalization,18,LeWM,27,1
+Cube,Generalization,19,LeWM,18,1
+Cube,Generalization,20,LeWM,5,1
+Cube,Generalization,21,LeWM,0,0
+Cube,Generalization,22,LeWM,0,0
+Cube,Generalization,23,LeWM,1,1
+Cube,Generalization,24,LeWM,0,0
+Cube,Generalization,25,LeWM,25,1
+Cube,Generalization,26,LeWM,24,1
+Cube,Generalization,27,LeWM,0,0
+Cube,Generalization,28,LeWM,31,1
+Cube,Generalization,29,LeWM,6,1
+Cube,Generalization,30,LeWM,0,0
+Cube,Generalization,31,LeWM,0,0
+Cube,Generalization,32,LeWM,0,0
+Cube,Generalization,33,LeWM,0,0
+Cube,Generalization,34,LeWM,0,0
+Cube,Generalization,35,LeWM,0,0
+Cube,Generalization,36,LeWM,0,0
+Cube,Generalization,37,LeWM,18,1
+Cube,Generalization,38,LeWM,0,0
+Cube,Generalization,39,LeWM,3,1
+Cube,Generalization,40,LeWM,0,0
+Cube,Generalization,41,LeWM,0,0
+Cube,Generalization,42,LeWM,16,1
+Cube,Generalization,43,LeWM,0,0
+Cube,Generalization,44,LeWM,0,0
+Cube,Generalization,45,LeWM,0,0
+Cube,Generalization,46,LeWM,0,0
+Cube,Generalization,47,LeWM,0,0
+Cube,Generalization,48,LeWM,0,0
+Cube,Generalization,49,LeWM,0,0
+Cube,Generalization,50,LeWM,0,0
+Cube,Generalization,51,LeWM,2,1
+Cube,Generalization,52,LeWM,4,1
+Cube,Generalization,53,LeWM,3,1
+Cube,Generalization,54,LeWM,0,0
+Cube,Generalization,55,LeWM,24,1
+Cube,Generalization,56,LeWM,6,1
+Cube,Generalization,57,LeWM,0,0
+Cube,Generalization,58,LeWM,0,0
+Cube,Generalization,59,LeWM,0,0
+Cube,Generalization,60,LeWM,0,0
+Cube,Generalization,61,LeWM,0,0
+Cube,Generalization,62,LeWM,0,0
+Cube,Generalization,63,LeWM,23,1
+Cube,Generalization,64,LeWM,0,0
+Cube,Generalization,65,LeWM,0,0
+Cube,Generalization,66,LeWM,0,0
+Cube,Generalization,67,LeWM,23,1
+Cube,Generalization,68,LeWM,0,0
+Cube,Generalization,69,LeWM,0,0
+Cube,Generalization,70,LeWM,0,0
+Cube,Generalization,71,LeWM,24,1
+Cube,Generalization,72,LeWM,0,0
+Cube,Generalization,73,LeWM,0,0
+Cube,Generalization,74,LeWM,4,1
+Cube,Generalization,75,LeWM,0,0
+Cube,Generalization,76,LeWM,0,0
+Cube,Generalization,77,LeWM,0,0
+Cube,Generalization,78,LeWM,22,1
+Cube,Generalization,79,LeWM,2,1
+Cube,Generalization,80,LeWM,3,1
+Cube,Generalization,81,LeWM,0,0
+Cube,Generalization,82,LeWM,0,0
+Cube,Generalization,83,LeWM,0,0
+Cube,Generalization,84,LeWM,2,1
+Cube,Generalization,85,LeWM,0,0
+Cube,Generalization,86,LeWM,20,1
+Cube,Generalization,87,LeWM,17,1
+Cube,Generalization,88,LeWM,8,1
+Cube,Generalization,89,LeWM,1,1
+Cube,Generalization,90,LeWM,0,0
+Cube,Generalization,91,LeWM,15,1
+Cube,Generalization,92,LeWM,0,0
+Cube,Generalization,93,LeWM,0,0
+Cube,Generalization,94,LeWM,3,1
+Cube,Generalization,95,LeWM,0,0
+Cube,Generalization,96,LeWM,4,1
+Cube,Generalization,97,LeWM,0,0
+Cube,Generalization,98,LeWM,21,1
+Cube,Generalization,99,LeWM,25,1
+Cube,Generalization,100,LeWM,0,0
+Cube,Generalization,1,SM E1,11,1
+Cube,Generalization,2,SM E1,22,1
+Cube,Generalization,3,SM E1,15,1
+Cube,Generalization,4,SM E1,18,1
+Cube,Generalization,5,SM E1,0,0
+Cube,Generalization,6,SM E1,8,1
+Cube,Generalization,7,SM E1,0,0
+Cube,Generalization,8,SM E1,28,1
+Cube,Generalization,9,SM E1,19,1
+Cube,Generalization,10,SM E1,19,1
+Cube,Generalization,11,SM E1,13,1
+Cube,Generalization,12,SM E1,24,1
+Cube,Generalization,13,SM E1,25,1
+Cube,Generalization,14,SM E1,0,0
+Cube,Generalization,15,SM E1,5,1
+Cube,Generalization,16,SM E1,23,1
+Cube,Generalization,17,SM E1,18,1
+Cube,Generalization,18,SM E1,23,1
+Cube,Generalization,19,SM E1,15,1
+Cube,Generalization,20,SM E1,18,1
+Cube,Generalization,21,SM E1,23,1
+Cube,Generalization,22,SM E1,0,0
+Cube,Generalization,23,SM E1,1,1
+Cube,Generalization,24,SM E1,21,1
+Cube,Generalization,25,SM E1,15,1
+Cube,Generalization,26,SM E1,24,1
+Cube,Generalization,27,SM E1,0,0
+Cube,Generalization,28,SM E1,11,1
+Cube,Generalization,29,SM E1,16,1
+Cube,Generalization,30,SM E1,24,1
+Cube,Generalization,31,SM E1,23,1
+Cube,Generalization,32,SM E1,0,0
+Cube,Generalization,33,SM E1,22,1
+Cube,Generalization,34,SM E1,0,0
+Cube,Generalization,35,SM E1,22,1
+Cube,Generalization,36,SM E1,20,1
+Cube,Generalization,37,SM E1,36,1
+Cube,Generalization,38,SM E1,24,1
+Cube,Generalization,39,SM E1,6,1
+Cube,Generalization,40,SM E1,8,1
+Cube,Generalization,41,SM E1,24,1
+Cube,Generalization,42,SM E1,21,1
+Cube,Generalization,43,SM E1,24,1
+Cube,Generalization,44,SM E1,23,1
+Cube,Generalization,45,SM E1,24,1
+Cube,Generalization,46,SM E1,19,1
+Cube,Generalization,47,SM E1,4,1
+Cube,Generalization,48,SM E1,27,1
+Cube,Generalization,49,SM E1,17,1
+Cube,Generalization,50,SM E1,24,1
+Cube,Generalization,51,SM E1,3,1
+Cube,Generalization,52,SM E1,7,1
+Cube,Generalization,53,SM E1,10,1
+Cube,Generalization,54,SM E1,21,1
+Cube,Generalization,55,SM E1,21,1
+Cube,Generalization,56,SM E1,4,1
+Cube,Generalization,57,SM E1,13,1
+Cube,Generalization,58,SM E1,0,0
+Cube,Generalization,59,SM E1,0,0
+Cube,Generalization,60,SM E1,23,1
+Cube,Generalization,61,SM E1,21,1
+Cube,Generalization,62,SM E1,25,1
+Cube,Generalization,63,SM E1,23,1
+Cube,Generalization,64,SM E1,0,0
+Cube,Generalization,65,SM E1,21,1
+Cube,Generalization,66,SM E1,24,1
+Cube,Generalization,67,SM E1,0,0
+Cube,Generalization,68,SM E1,21,1
+Cube,Generalization,69,SM E1,0,0
+Cube,Generalization,70,SM E1,16,1
+Cube,Generalization,71,SM E1,18,1
+Cube,Generalization,72,SM E1,0,0
+Cube,Generalization,73,SM E1,23,1
+Cube,Generalization,74,SM E1,13,1
+Cube,Generalization,75,SM E1,24,1
+Cube,Generalization,76,SM E1,0,0
+Cube,Generalization,77,SM E1,25,1
+Cube,Generalization,78,SM E1,22,1
+Cube,Generalization,79,SM E1,2,1
+Cube,Generalization,80,SM E1,8,1
+Cube,Generalization,81,SM E1,21,1
+Cube,Generalization,82,SM E1,0,0
+Cube,Generalization,83,SM E1,0,0
+Cube,Generalization,84,SM E1,4,1
+Cube,Generalization,85,SM E1,23,1
+Cube,Generalization,86,SM E1,0,0
+Cube,Generalization,87,SM E1,22,1
+Cube,Generalization,88,SM E1,15,1
+Cube,Generalization,89,SM E1,1,1
+Cube,Generalization,90,SM E1,25,1
+Cube,Generalization,91,SM E1,12,1
+Cube,Generalization,92,SM E1,26,1
+Cube,Generalization,93,SM E1,19,1
+Cube,Generalization,94,SM E1,7,1
+Cube,Generalization,95,SM E1,22,1
+Cube,Generalization,96,SM E1,6,1
+Cube,Generalization,97,SM E1,0,0
+Cube,Generalization,98,SM E1,21,1
+Cube,Generalization,99,SM E1,20,1
+Cube,Generalization,100,SM E1,23,1
+Cube,Generalization,1,SM E2,17,1
+Cube,Generalization,2,SM E2,23,1
+Cube,Generalization,3,SM E2,16,1
+Cube,Generalization,4,SM E2,18,1
+Cube,Generalization,5,SM E2,0,0
+Cube,Generalization,6,SM E2,6,1
+Cube,Generalization,7,SM E2,17,1
+Cube,Generalization,8,SM E2,24,1
+Cube,Generalization,9,SM E2,17,1
+Cube,Generalization,10,SM E2,16,1
+Cube,Generalization,11,SM E2,14,1
+Cube,Generalization,12,SM E2,40,1
+Cube,Generalization,13,SM E2,0,0
+Cube,Generalization,14,SM E2,24,1
+Cube,Generalization,15,SM E2,5,1
+Cube,Generalization,16,SM E2,24,1
+Cube,Generalization,17,SM E2,17,1
+Cube,Generalization,18,SM E2,23,1
+Cube,Generalization,19,SM E2,10,1
+Cube,Generalization,20,SM E2,11,1
+Cube,Generalization,21,SM E2,23,1
+Cube,Generalization,22,SM E2,0,0
+Cube,Generalization,23,SM E2,1,1
+Cube,Generalization,24,SM E2,20,1
+Cube,Generalization,25,SM E2,21,1
+Cube,Generalization,26,SM E2,23,1
+Cube,Generalization,27,SM E2,0,0
+Cube,Generalization,28,SM E2,13,1
+Cube,Generalization,29,SM E2,13,1
+Cube,Generalization,30,SM E2,24,1
+Cube,Generalization,31,SM E2,0,0
+Cube,Generalization,32,SM E2,23,1
+Cube,Generalization,33,SM E2,22,1
+Cube,Generalization,34,SM E2,0,0
+Cube,Generalization,35,SM E2,22,1
+Cube,Generalization,36,SM E2,0,0
+Cube,Generalization,37,SM E2,24,1
+Cube,Generalization,38,SM E2,21,1
+Cube,Generalization,39,SM E2,5,1
+Cube,Generalization,40,SM E2,17,1
+Cube,Generalization,41,SM E2,23,1
+Cube,Generalization,42,SM E2,21,1
+Cube,Generalization,43,SM E2,25,1
+Cube,Generalization,44,SM E2,0,0
+Cube,Generalization,45,SM E2,26,1
+Cube,Generalization,46,SM E2,20,1
+Cube,Generalization,47,SM E2,0,0
+Cube,Generalization,48,SM E2,0,0
+Cube,Generalization,49,SM E2,0,0
+Cube,Generalization,50,SM E2,40,1
+Cube,Generalization,51,SM E2,3,1
+Cube,Generalization,52,SM E2,6,1
+Cube,Generalization,53,SM E2,9,1
+Cube,Generalization,54,SM E2,19,1
+Cube,Generalization,55,SM E2,21,1
+Cube,Generalization,56,SM E2,7,1
+Cube,Generalization,57,SM E2,13,1
+Cube,Generalization,58,SM E2,0,0
+Cube,Generalization,59,SM E2,0,0
+Cube,Generalization,60,SM E2,23,1
+Cube,Generalization,61,SM E2,0,0
+Cube,Generalization,62,SM E2,24,1
+Cube,Generalization,63,SM E2,23,1
+Cube,Generalization,64,SM E2,0,0
+Cube,Generalization,65,SM E2,0,0
+Cube,Generalization,66,SM E2,25,1
+Cube,Generalization,67,SM E2,20,1
+Cube,Generalization,68,SM E2,19,1
+Cube,Generalization,69,SM E2,19,1
+Cube,Generalization,70,SM E2,18,1
+Cube,Generalization,71,SM E2,17,1
+Cube,Generalization,72,SM E2,0,0
+Cube,Generalization,73,SM E2,24,1
+Cube,Generalization,74,SM E2,13,1
+Cube,Generalization,75,SM E2,23,1
+Cube,Generalization,76,SM E2,0,0
+Cube,Generalization,77,SM E2,34,1
+Cube,Generalization,78,SM E2,24,1
+Cube,Generalization,79,SM E2,0,0
+Cube,Generalization,80,SM E2,9,1
+Cube,Generalization,81,SM E2,21,1
+Cube,Generalization,82,SM E2,26,1
+Cube,Generalization,83,SM E2,25,1
+Cube,Generalization,84,SM E2,5,1
+Cube,Generalization,85,SM E2,0,0
+Cube,Generalization,86,SM E2,23,1
+Cube,Generalization,87,SM E2,23,1
+Cube,Generalization,88,SM E2,12,1
+Cube,Generalization,89,SM E2,1,1
+Cube,Generalization,90,SM E2,23,1
+Cube,Generalization,91,SM E2,32,1
+Cube,Generalization,92,SM E2,42,1
+Cube,Generalization,93,SM E2,0,0
+Cube,Generalization,94,SM E2,3,1
+Cube,Generalization,95,SM E2,22,1
+Cube,Generalization,96,SM E2,4,1
+Cube,Generalization,97,SM E2,3,1
+Cube,Generalization,98,SM E2,21,1
+Cube,Generalization,99,SM E2,20,1
+Cube,Generalization,100,SM E2,23,1

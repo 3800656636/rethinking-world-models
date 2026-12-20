@@ -1,0 +1,59 @@
+task,split,model,n,successes,success_pct
+Push-T,Original,Random,100,8,8
+Push-T,Original,GCBC,100,82,82
+Push-T,Original,GCIQL,100,59,59
+Push-T,Original,GCIVL,100,73,73
+Push-T,Original,PLDM,100,98,98
+Push-T,Original,LeWM,100,96,96
+Push-T,Original,SM E1,100,86,86
+Push-T,Original,SM E2,100,87,87
+Two-Room,Original,Random,100,18,18
+Two-Room,Original,GCBC,100,100,100
+Two-Room,Original,GCIQL,100,100,100
+Two-Room,Original,GCIVL,100,100,100
+Two-Room,Original,PLDM,100,88,88
+Two-Room,Original,LeWM,100,84,84
+Two-Room,Original,SM E1,100,99,99
+Two-Room,Original,SM E2,100,99,99
+Reacher,Original,Random,50,3,6
+Reacher,Original,PLDM,50,48,96
+Reacher,Original,LeWM,50,50,100
+Reacher,Original,SM E1,50,45,90
+Reacher,Original,SM E2,50,49,98
+Cube,Original,Random,50,23,46
+Cube,Original,GCBC,50,49,98
+Cube,Original,GCIQL,50,47,94
+Cube,Original,GCIVL,50,45,90
+Cube,Original,PLDM,50,30,60
+Cube,Original,LeWM,50,39,78
+Cube,Original,SM E1,50,45,90
+Cube,Original,SM E2,50,43,86
+Push-T,Generalization,Random,100,1,1
+Push-T,Generalization,GCBC,100,12,12
+Push-T,Generalization,GCIQL,100,14,14
+Push-T,Generalization,GCIVL,100,29,29
+Push-T,Generalization,PLDM,100,65,65
+Push-T,Generalization,LeWM,100,77,77
+Push-T,Generalization,SM E1,100,69,69
+Push-T,Generalization,SM E2,100,73,73
+Two-Room,Generalization,Random,100,6,6
+Two-Room,Generalization,GCBC,100,98,98
+Two-Room,Generalization,GCIQL,100,100,100
+Two-Room,Generalization,GCIVL,100,99,99
+Two-Room,Generalization,PLDM,100,47,47
+Two-Room,Generalization,LeWM,100,48,48
+Two-Room,Generalization,SM E1,100,84,84
+Two-Room,Generalization,SM E2,100,87,87
+Reacher,Generalization,Random,100,12,12
+Reacher,Generalization,PLDM,100,97,97
+Reacher,Generalization,LeWM,100,97,97
+Reacher,Generalization,SM E1,100,93,93
+Reacher,Generalization,SM E2,100,91,91
+Cube,Generalization,Random,100,14,14
+Cube,Generalization,GCBC,100,93,93
+Cube,Generalization,GCIQL,100,83,83
+Cube,Generalization,GCIVL,100,82,82
+Cube,Generalization,PLDM,100,23,23
+Cube,Generalization,LeWM,100,41,41
+Cube,Generalization,SM E1,100,82,82
+Cube,Generalization,SM E2,100,79,79

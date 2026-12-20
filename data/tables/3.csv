@@ -1,0 +1,9 @@
+ID,Variant,Orig.,Gen.,Long
+A0,Full model,84%,73%,69.44%
+A1,No recursion,83%,55%,47.22%
+A2,No memory,87%,64%,61.11%
+A3,No compressor,81%,67%,58.33%
+A4,No comparator,83%,69%,55.56%
+A5,Static gates,85%,72%,63.89%
+A6,No pred. feedback,82%,60%,50.00%
+A7,No prop. feedback,83%,66%,52.78%

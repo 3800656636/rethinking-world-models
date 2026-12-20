@@ -1,0 +1,10 @@
+* -text
+*.py text eol=lf
+*.md text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.pdf binary
+*.png binary
+*.zip binary
+*.csv whitespace=cr-at-eol

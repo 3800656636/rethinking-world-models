@@ -1,0 +1,21 @@
+Hyperparameter,Value
+Optimizer,AdamW
+Batch size,128
+Base learning rate,6× 10^-4
+Visual encoder rate multiplier,0.15
+"AdamW (β_1,β_2)","0.9, 0.98"
+Weight decay,0.02
+Gradient norm clipping,1.0
+Warmup,150 steps
+Schedule,Cosine annealing
+EMA update coefficient,0.004
+Training seed,3072
+Prediction horizon,5
+Internal rounds,5
+Prediction loss weight,1.0
+Masked prediction weight,0.3
+Hinge loss weight,0.5
+Gate imitation weight,0.25
+Relative margin,0.02
+Gate temperature ρ,0.03
+Stabilizer ε,10^-6

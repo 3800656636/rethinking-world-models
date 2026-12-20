@@ -1,0 +1,9 @@
+Experiment,GPU,Model,Push-T success
+Four environments,RTX 4090 D,SM E1,69%
+Four environments,RTX 4090 D,SM E2,73%
+Four environments,RTX 4090 D,LeWM,77%
+Push-T ablations,RTX 5090,SM A0,73%
+Proposition interventions,RTX 4090 D,Full model,69%
+Width and depth,RTX 5060 Laptop,SM E1,76%
+Shared representation,RTX 4090 D,LeWM,76%
+Shared representation,RTX 4090 D,SM FT3,88%

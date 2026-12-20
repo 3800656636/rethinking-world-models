@@ -1,0 +1,5 @@
+Gates,Next-step MSE,Learned gates win
+Learned,0.2915,—
+Training-set means,0.3052,73.25%
+Uniform random,0.3009,72.75%
+Shuffled across tasks,0.2972,68.50%

@@ -1,0 +1,10 @@
+Branch,Operation,Output
+Main,"7×7 Conv, stride 7, BN, SiLU",32×32×80
+Main,"3×3 Conv, stride 2, BN, SiLU",16×16×152
+Main,"3×3 Conv, stride 2, BN, SiLU",8×8×192
+Main,"Spatial residual block, bottleneck 48",8×8×192
+Main,1×1 Conv,8×8×12
+Local,"7×7 Conv, stride 7, BN, SiLU",32×32×80
+Local,4×4 MaxPool,8×8×80
+Local,1×1 Conv,8×8×12
+Merge,"Channel concatenation, non-affine BN",8×8×24

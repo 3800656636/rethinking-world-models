@@ -1,0 +1,4 @@
+Condition,Gen.,Long,Replay MSE
+Full model,69%,63.89%,0.6647
+Fixed,40%,25.00%,1.5310
+Shuffled,9%,2.78%,2.3646
