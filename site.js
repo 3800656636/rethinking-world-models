@@ -7,23 +7,48 @@ const percent=a=>Math.round(count(a)*100/a.length)+'%';
 const text=(key,s)=>$(key).textContent=s;
 const resolve=k=>({e1:'SM E1',e2:'SM E2',lewm:'LeWM'})[k];
 const hit=n=>n?'Hit at '+n:'No hit';
-let timer=null,poster=true;
+let timer=null,poster=true,generation=0;
+const cache=new Map();
+function loadFrame(src){
+ if(!cache.has(src)){
+  const im=new Image();
+  im.src=src;
+  cache.set(src,im.decode().then(()=>im).catch(()=>{cache.delete(src);return null}));
+ }
+ return cache.get(src)
+}
+function pair(n,m,t){
+ const dir='data/cube/'+n+'/';
+ return Promise.all([m,'lewm'].map(k=>loadFrame(dir+(t?k+'_'+t:'start')+'.png')))
+}
 for(const n of D.order)opt($('case'),'#'+String(n).padStart(3,'0'),n);
-function pause(){clearInterval(timer);timer=null;text('play','▶ Play')}
-function render(){
+function pause(){generation++;clearTimeout(timer);timer=null;text('play','▶ Play')}
+async function render(){
+ const seq=++generation;
  const n=$('case').value,m=$('epoch').value,t=+$('time').value,dir='data/cube/'+n+'/';
  const v=D.cube[n],a=v[resolve(m)],b=v.LeWM;
- const frame=k=>dir+(t?k+'_'+t:'start')+'.png';
- $('sm').src=frame(m);$('le').src=frame('lewm');
+ const [images,goal]=await Promise.all([pair(n,m,t),loadFrame(dir+'goal.png')]);
+ if(seq!==generation)return;
+ if(!images[0]||!images[1]||!goal){pause();text('step','Retry playback');return}
+ $('sm').src=images[0].getAttribute('src');$('le').src=images[1].getAttribute('src');$('goal').src=goal.getAttribute('src');
  text('smd',(a[t]*100).toFixed(1)+' cm');text('led',(b[t]*100).toFixed(1)+' cm');
  text('step','Step '+t+' / 50');
  $('cursor').setAttribute('x1',46+t*14.4);$('cursor').setAttribute('x2',46+t*14.4);
+ if(timer!==null){
+  if(t===50){pause();return}
+  for(let j=t+1;j<=Math.min(t+4,50);j++)pair(n,m,j);
+  timer=setTimeout(async()=>{
+   await pair(n,m,t+1);
+   if(seq!==generation)return;
+   $('time').stepUp();render()
+  },180)
+ }
 }
 function scene(){
  pause();
  const n=$('case').value,k=$('epoch').value,m=resolve(k),dir='data/cube/'+n+'/';
  $('trace').href=dir+'trace.json';$('trace').download='cube-'+n+'.json';
- $('goal').src=dir+'goal.png';text('smname',m);
+ cache.clear();text('smname',m);
  text('smhit',hit(scores('Cube')[m][n-1]));text('lehit',hit(scores('Cube').LeWM[n-1]));
  const a=D.cube[n][m],b=D.cube[n].LeWM,max=Math.ceil(Math.max(...a,...b)*10)*10;
  const y=d=>82-72*d*100/max;
@@ -34,10 +59,9 @@ function scene(){
 $('time').oninput=()=>{poster=false;pause();render()};
 $('epoch').onchange=scene;$('case').onchange=()=>{poster=false;$('time').value=0;scene()};
 $('play').onclick=()=>{
- if(timer!==null)return pause();
+ if(timer!==null){pause();render();return}
  if(poster||+$('time').value===50)$('time').value=0;poster=false;
- render();text('play','Ⅱ Pause');
- timer=setInterval(()=>{$('time').stepUp();render();if(+$('time').value===50)pause()},180);
+ timer=0;text('play','Ⅱ Pause');render();
 };
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
 scene();
